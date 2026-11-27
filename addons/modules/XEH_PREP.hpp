@@ -25,6 +25,7 @@ PREP_PRIVATE(moduleFadeScreen);
 PREP_PRIVATE(moduleHealingArea);
 PREP_PRIVATE(moduleInfantrySpawner);
 PREP_PRIVATE(infantrySpawner_taskPatrol);
+PREP_PRIVATE(infantrySpawner_buildWaypoints);
 PREP_PRIVATE(moduleIntroText);
 PREP_PRIVATE(moduleInventorySync);
 PREP_PRIVATE(moduleLightningStorm);

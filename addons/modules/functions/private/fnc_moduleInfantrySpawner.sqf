@@ -40,10 +40,8 @@ private _waitForFullSquad = _module getVariable "WaitForFullSquad";
 private _unitLogic = _module getVariable "UnitLogic";
 private _expression = compile (_module getVariable ["Expression", ""]);
 private _deactivationRadius = _module getVariable "DeactivationRadius";
-private _connectedWaypointModules = synchronizedObjects _module select {_x isKindOf "MEH_ModuleSpawnerWaypoint"};
-
-[_module, _position, _area, _minimumRadius, _side, _unitList, _unitLimit, _unitsPerSquad, _unitRespawnTime, _respawnTickets, _waitForFullSquad, _unitLogic, _expression, _deactivationRadius, _connectedWaypointModules] spawn {
-    params ["_module", "_position", "_area", "_minimumRadius", "_side", "_unitList", "_unitLimit", "_unitsPerSquad", "_unitRespawnTime", "_respawnTickets", "_waitForFullSquad", "_unitLogic", "_expression", "_deactivationRadius", "_connectedWaypointModules"];
+[_module, _position, _area, _minimumRadius, _side, _unitList, _unitLimit, _unitsPerSquad, _unitRespawnTime, _respawnTickets, _waitForFullSquad, _unitLogic, _expression, _deactivationRadius] spawn {
+    params ["_module", "_position", "_area", "_minimumRadius", "_side", "_unitList", "_unitLimit", "_unitsPerSquad", "_unitRespawnTime", "_respawnTickets", "_waitForFullSquad", "_unitLogic", "_expression", "_deactivationRadius"];
     private _activeUnits = [];
     private _unitRespawnTimeLeft = 0;
 
@@ -113,19 +111,7 @@ private _connectedWaypointModules = synchronizedObjects _module select {_x isKin
                 } forEach units _group;
             };
             case 2: {
-                private _wpData = createHashMap;
-                {
-                    (_x getVariable [QGVAR(SpawnerWP_WPData), []]) params ["_index", "_wpPos", "_wpType"];
-                    if (_index < 0) then {continue};
-                    private _wps = _wpData getOrDefault [_index, [], true];
-                    _wps pushBack [_wpPos, _wpType];
-                } forEach _connectedWaypointModules;
-                {
-                    (selectRandom _y) params ["_wpPos", "_wpType"];
-                    private _wp = _group addWaypoint [_wpPos, -1, _x];
-                    _wp setWaypointType _wpType;
-                } forEach _wpData;
-                _waypoints = waypoints _group;
+                _waypoints = [_group, _module] call FUNC(infantrySpawner_buildWaypoints);
             };
         };
         [_group, _waypoints] call _expression;

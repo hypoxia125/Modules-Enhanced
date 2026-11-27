@@ -6,66 +6,22 @@ Author: Hypoxic
 Public: False - Requires internal data
 
 Description:
-    Function that the module calls upon initialization.
+    Validates synchronized spawner waypoint connections in 3DEN.
 ---------------------------------------------------------------------------- */
 
 #include "script_component.hpp"
 
-// Parameters
-//------------------------------------------------------------------------------------------------
-params [
-    ["_mode", "", [""]],
-    ["_input", [], [[]]]
-];
-_input params [
-    ["_module", objNull, [objNull]],
-    ["_isActivated", false, [true]],
-    ["_isCuratorPlaced", false, [true]]
-];
+params [["_mode", "", [""]], ["_input", [], [[]]]];
+_input params [["_module", objNull, [objNull]]];
 
-// Pre-Execution Checks
-//------------------------------------------------------------------------------------------------
-if (!isServer) exitWith {};
+if (!is3DEN || {_mode != "connectionChanged3DEN"}) exitWith {};
 
-// Variables
-//------------------------------------------------------------------------------------------------
-private _position = getPosATL _module;
-private _waypointTypeNum = _module getVariable "WaypointType";
-private _waypointIndex = _module getVariable ["WaypointIndex", 0];
-
-// Functions
-//------------------------------------------------------------------------------------------------
-if (isNil QFUNC(SpawnerWP_GetWaypointType)) then {
-    FUNC(SpawnerWP_GetWaypointType) = compileFinal {
-        params ["_typeNumber"];
-
-        // Return
-        switch _typeNumber do {
-            case 0: { "MOVE" };
-            case 1: { "SAD" };
-            case 2: { "SENTRY" };
-
-            default { "MOVE" };
-        };
-    };
+private _synced = get3DENConnections _module apply {_x#1};
+private _invalid = _synced select {
+    !(_x isKindOf "MEH_ModuleSpawnerWaypoint") &&
+    {!(_x isKindOf "MEH_ModuleInfantrySpawner")}
 };
-
-// Code Start
-//------------------------------------------------------------------------------------------------
-switch _mode do {
-    case "attributesChanged3DNE";
-    case "registeredToWorld3DEN";
-    case "init": {
-        // Get waypoint type
-        private _wpType = [_waypointTypeNum] call FUNC(SpawnerWP_GetWaypointType);
-
-        // Set data
-        private _wpData = [
-            _waypointIndex,
-            _position,
-            _wpType
-        ];
-
-        _module setVariable [QGVAR(SpawnerWP_WPData), _wpData, true];
-    };
+if (_invalid isNotEqualTo []) then {
+    [typeOf _module] call EFUNC(Error,invalidSync);
+    remove3DENConnection ["Sync", _invalid, _module];
 };

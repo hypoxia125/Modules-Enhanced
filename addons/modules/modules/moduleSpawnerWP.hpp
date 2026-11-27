@@ -34,12 +34,13 @@ class MEH_ModuleSpawnerWaypoint: MEH_ModuleBase {
             };
         };
 
-        class WaypointIndex: Edit {
-            property = QGVAR(ModuleSpawnerWaypoint_WaypointIndex);
-            displayName = "Waypoint Index";
-            tooltip = "The waypoint's position in the list of waypoints. If the same number is assigned to multiple modules, one of those modules is randomly selected.";
-            defaultValue = 0;
+        class Chance: Edit {
+            property = QGVAR(ModuleSpawnerWaypoint_Chance);
+            displayName = "Branch Chance";
+            tooltip = "Relative weight (0-100) when multiple waypoints are connected to the previous module. For example, 75 and 25 give a 75% / 25% split. Zero excludes this branch.";
+            defaultValue = 100;
             typeName = "NUMBER";
+            validate = "NUMBER";
         };
 
         class ModuleDescription: ModuleDescription {};
@@ -47,7 +48,7 @@ class MEH_ModuleSpawnerWaypoint: MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Acts as a waypoint position for a connected spawner.",
+            "Sync the spawner to its first waypoint(s), then sync each waypoint to the next. Branches choose one next waypoint per spawned group, weighted by Branch Chance. Chains end at a waypoint without another unvisited connection.",
             "",
             CSTRING(ModuleDescription_TriggerActivated_False),
             CSTRING(ModuleDescription_Repeatable_False)
