@@ -12,6 +12,8 @@ Description:
 #include "script_component.hpp"
 
 #define TICKRATE 1
+#define BUILDING_POSITION_MAX_ATTEMPTS 1000
+#define BUILDING_POSITION_MIN_UNIT_DISTANCE 3
 
 params [["_mode", "", [""]], ["_input", [], [[]]]];
 _input params [
@@ -102,9 +104,9 @@ private _deactivationRadius = _module getVariable "DeactivationRadius";
                 {
                     private _unit = _x;
                     private _pos = getPosASL _unit;
-                    for "_i" from 1 to 1000 do {
+                    for "_i" from 1 to BUILDING_POSITION_MAX_ATTEMPTS do {
                         private _candidate = selectRandom _positions;
-                        if (allUnits findIf {_x distance _candidate <= 3} == -1) exitWith {_pos = _candidate};
+                        if (allUnits findIf {_x distance _candidate <= BUILDING_POSITION_MIN_UNIT_DISTANCE} == -1) exitWith {_pos = _candidate};
                     };
                     _unit setPosASL _pos;
                     _unit disableAI "PATH";

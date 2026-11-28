@@ -1,6 +1,8 @@
 #include "script_component.hpp"
 
 #define CLAMP(value,lower,upper) lower max (value min upper)
+#define MARKER_SPACING 5
+#define SPHERE_SAMPLE_COUNT 500
 
 params ["_module", "_area", "_formula", "_k", "_visualizeRadius"];
 private _previous = _module getVariable [QGVAR(CommunicationJammer_3DENMarkers), []];
@@ -42,7 +44,7 @@ private _levels = switch _visualizeRadius do {
     private _positions = [];
     switch _visualizeRadius do {
         case 1: {
-            private _count = 2 * pi * _distance / 5;
+            private _count = 2 * pi * _distance / MARKER_SPACING;
             for "_i" from 0 to (_count - 1) do {
                 private _angle = _i * 360 / _count;
                 _positions pushBack [(_center#0) + _distance * cos _angle, (_center#1) + _distance * sin _angle, _center#2];
@@ -51,8 +53,8 @@ private _levels = switch _visualizeRadius do {
         case 2: {_positions pushBack _center};
         case 3: {
             private _phi = (1 + sqrt 5) / 2;
-            for "_i" from 0 to 499 do {
-                private _z = 1 - (2 * _i) / 499;
+            for "_i" from 0 to (SPHERE_SAMPLE_COUNT - 1) do {
+                private _z = 1 - (2 * _i) / (SPHERE_SAMPLE_COUNT - 1);
                 private _radiusAtHeight = sqrt (1 - _z^2);
                 private _theta = deg (2 * pi * _i / _phi);
                 _positions pushBack [

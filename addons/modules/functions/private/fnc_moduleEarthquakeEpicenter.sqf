@@ -11,6 +11,9 @@ Description:
 
 #include "script_component.hpp"
 
+#define SHAKE_POWER_LOG_SCALE 19
+#define SHAKE_FREQUENCY_LOG_SCALE 99
+
 params [["_mode", "", [""]], ["_input", [], [[]]]];
 _input params [
     ["_module", objNull, [objNull]],
@@ -46,8 +49,8 @@ private _soundParams = switch _magnitude do {
 _soundParams params ["_soundPath", "_duration"];
 
 if (hasInterface) then {
-    private _power = 19 * log _magnitude + 1;
-    private _frequency = 99 * log _magnitude + 1;
+    private _power = SHAKE_POWER_LOG_SCALE * log _magnitude + 1;
+    private _frequency = SHAKE_FREQUENCY_LOG_SCALE * log _magnitude + 1;
     private _distance = player distance (ASLToAGL getPosASL _module);
     private _coef = 1 - (log (1 + _distance / (worldSize / 2)) / log 2);
     _power = _power * _coef;

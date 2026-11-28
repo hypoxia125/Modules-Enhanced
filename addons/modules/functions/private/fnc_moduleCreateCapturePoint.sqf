@@ -1,5 +1,7 @@
 #include "script_component.hpp"
 
+#define SYSTEM_INIT_TIMEOUT 10
+
 params [["_mode", "", [""]], ["_input", [], [[]]]];
 _input params [
     ["_module", objNull, [objNull]],
@@ -77,13 +79,13 @@ if (isNil QGVAR(CapturePointSystem_AllAreas)) then {GVAR(CapturePointSystem_AllA
 GVAR(CapturePointSystem_AllAreas) pushBackUnique _area;
 if (!isServer) exitWith {};
 
-private _timeOut = 10;
+private _timeOut = SYSTEM_INIT_TIMEOUT;
 while {_timeOut > 0 && {isNil QGVAR(CapturePointSystemModules)}} do {
     _timeOut = _timeOut - 1;
     sleep 1;
 };
 if (isNil QGVAR(CapturePointSystemModules)) exitWith {
-    ERROR("MEH_Modules_fnc_moduleCreateCapturePoint:: CapturePointSystem not found after waiting 10 seconds!");
+    ERROR_1("MEH_Modules_fnc_moduleCreateCapturePoint:: CapturePointSystem not found after waiting %1 seconds!",SYSTEM_INIT_TIMEOUT);
 };
 
 if (!_isActivated) exitWith {

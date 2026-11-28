@@ -11,6 +11,9 @@ Description:
 
 #include "script_component.hpp"
 
+#define INSTANT_FADE_DURATION 1e-10
+#define FALLBACK_AMMO_COUNT 1e6
+
 // Parameters
 //------------------------------------------------------------------------------------------------
 params [
@@ -58,7 +61,7 @@ if (isNil QFUNC(mpsync_blankScreen)) then {
                     uiNamespace setVariable [QGVAR(mpsync_blankScreen), _layer];
                 };
 
-                _layer cutText [_text, "BLACK OUT", 1e-10, true, true];
+                _layer cutText [_text, "BLACK OUT", INSTANT_FADE_DURATION, true, true];
             };
         };
     };
@@ -270,7 +273,7 @@ if (isNil QFUNC(mpsync_playerLMB)) then {
                 _unit setAmmo [currentWeapon _unit, 0];
             };
             case "enable": {
-                private _savedAmmo = _unit getVariable [QGVAR(mpsync_playerCurrentAmmo), 1e6];
+                private _savedAmmo = _unit getVariable [QGVAR(mpsync_playerCurrentAmmo), FALLBACK_AMMO_COUNT];
                 _unit setAmmo [currentWeapon _unit, _savedAmmo];
                 _unit setVariable [QGVAR(mpsync_playerCurrentAmmo), nil];
             };
