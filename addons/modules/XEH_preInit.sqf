@@ -1,5 +1,9 @@
 #include "script_component.hpp"
 
+#define THROW_FORWARD_FORCE 10000
+#define THROW_UPWARD_FORCE 3000
+#define RAGDOLL_FORWARD_FORCE 10
+
 #include "XEH_PREP.hpp"
 
 // CreateRemoteTarget
@@ -220,7 +224,7 @@
 [QGVAR(throwUnit), {
     params ["_unit", "_force"];
 
-    private _forceVector = _unit vectorModelToWorld [0,10000,3000];
+    private _forceVector = _unit vectorModelToWorld [0,THROW_FORWARD_FORCE,THROW_UPWARD_FORCE];
     _unit addForce [_forceVector, [0,0,0], false];
 
     _player switchCamera "EXTERNAL";
@@ -229,7 +233,7 @@
 [QGVAR(startRagdoll), {
     params ["_unit"];
 
-    _unit addForce [_unit vectorModelToWorld [0,10,0], [0,0,0], false];
+    _unit addForce [_unit vectorModelToWorld [0,RAGDOLL_FORWARD_FORCE,0], [0,0,0], false];
 }] call CBA_fnc_addEventHandler;
 
 [QGVAR(setRocketAnimation), {

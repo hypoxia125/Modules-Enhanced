@@ -11,6 +11,8 @@ Description:
 
 #include "script_component.hpp"
 
+#define MEDIUM_WOOD_SMOKE_DROP_INTERVAL 0.1
+
 // Parameters
 //------------------------------------------------------------------------------------------------
 params [
@@ -95,7 +97,7 @@ private _createSmoke = {
             _particleCircle = [0, [0, 0, 0]];
             _particleRandom = [_particleTime/2, [0.25*_effectSize, 0.25*_effectSize, 0*_effectSize], [0.2, 0.2, 0], 0, 0.25, [0, 0, 0, 0.1], 0, 0];
             _particleParams = [["\A3\data_f\ParticleEffects\Universal\Universal_02", 8, 3, 1], "", "Billboard", 1, _particleTime, [0, 0, 0], [0, 0, 2.5*_particleSpeed], 0, 10, 7.9*_particleLifting, 0.066*_windEffect, [2*_particleSize, 6* _particleSize, 12], [[0.5*_colorRed, 0.5*_colorGreen, 0.5*_colorBlue, 0.3*_colorAlpha], [0.75*_colorRed, 0.75*_colorGreen, 0.75*_colorBlue, 0.15*_colorAlpha], [1*_colorRed, 1*_colorGreen, 1*_colorBlue, 0*_colorAlpha]], [0.125], 1, 0.08*_effectExpansion, "", "", ""];
-            _particleDropInterval = 0.1;
+            _particleDropInterval = MEDIUM_WOOD_SMOKE_DROP_INTERVAL;
         };
         case 6: {
             // Large Wood Smoke - Modified From Zeus Enhanced

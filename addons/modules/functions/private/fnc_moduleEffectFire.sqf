@@ -11,6 +11,12 @@ Description:
 
 #include "script_component.hpp"
 
+#define FIRE_DAMAGE_SCALE 0.6
+#define FIRE_DAMAGE_SECONDARY_SCALE 0.25
+#define FIRE_DAMAGE_PARAMETER 0.1
+#define BASE_LIGHT_INTENSITY 50
+#define LIGHT_INTENSITY_PER_SIZE 400
+
 // Parameters
 //------------------------------------------------------------------------------------------------
 params [
@@ -110,13 +116,13 @@ private _createFire = {
     _emitter setParticleParams _particleParams;
     _emitter setParticleRandom _particleRandom;
     _emitter setDropInterval (1 / _particleDensity);
-    if (!is3DEN && {_fireDamage > 0}) then {_emitter setParticleFire [0.6*_fireDamage, 0.25*_fireDamage, 0.1]};
+    if (!is3DEN && {_fireDamage > 0}) then {_emitter setParticleFire [FIRE_DAMAGE_SCALE*_fireDamage, FIRE_DAMAGE_SECONDARY_SCALE*_fireDamage, FIRE_DAMAGE_PARAMETER]};
 
     // light
     private _lightSize = (_particleSize + _effectSize) / 2;
     _light = "#lightpoint" createVehicleLocal _pos;
     _light setPos [_pos select 0, _pos select 1, (_pos select 2) + 0.5];
-    _light setLightIntensity (50 + 400 * _lightSize);
+    _light setLightIntensity (BASE_LIGHT_INTENSITY + LIGHT_INTENSITY_PER_SIZE * _lightSize);
     _light setLightColor [1, 0.65, 0.4];
     _light setLightAmbient [0.15, 0.05, 0];
     _light setLightAttenuation [0, 0, 0, 1];

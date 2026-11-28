@@ -8,6 +8,9 @@
 #include "script_component.hpp"
 
 #define TICKRATE 0.1
+#define LAUNCH_VELOCITY 900
+#define DEPLOY_TIMEOUT 20
+#define DEPLOY_CHECK_INTERVAL 0.025
 
 params [
     ["_origin", [], [[], objNull]],
@@ -60,14 +63,14 @@ private _stopWithObject = !isNull _lifetimeObject;
         private _pitch = 90 - random _launchDispersion;
         _round setDir _dir;
         [_round, _pitch, 0] call BIS_fnc_setPitchBank;
-        _round setVelocityModelSpace [0, 900, 0];
+        _round setVelocityModelSpace [0, LAUNCH_VELOCITY, 0];
         _flaresShot = _flaresShot + 1;
 
         [_round, _flareDeployHeight_Min, _flareDeployHeight_Max] spawn {
             params ["_round", "_min", "_max"];
             private _height = [_min, _max] call BIS_fnc_randomInt;
-            private _deadline = time + 20;
-            waitUntil {sleep 0.025; !alive _round || {getPosATL _round # 2 >= _height} || {time >= _deadline}};
+            private _deadline = time + DEPLOY_TIMEOUT;
+            waitUntil {sleep DEPLOY_CHECK_INTERVAL; !alive _round || {getPosATL _round # 2 >= _height} || {time >= _deadline}};
             if (alive _round && {time < _deadline}) then {
                 _round setVelocityModelSpace [0, -1, 0];
             };
