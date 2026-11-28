@@ -1,48 +1,48 @@
 class CfgFactionClasses {
     class MEH {
-        displayName = ECSTRING(Main,ModulesEnhanced); // Todo: Localize String
+        displayName = ECSTRING(Main,ModulesEnhanced);
         side = 7;
     };
     class MEH_Effects {
-        displayName = "Modules Enhanced - Effects";
+        displayName = CSTRING(Category_Effects);
         side = 7;
     };
     class MEH_Logistics {
-        displayName = "Modules Enhanced - Logistics";
+        displayName = CSTRING(Category_Logistics);
         side = 7;
     };
     class MEH_PlayerAndAI {
-        displayName = "Modules Enhanced - Players & AI";
+        displayName = CSTRING(Category_PlayerAndAI);
         side = 7;
     };
     class MEH_MultiplayerSystems {
-        displayName = "Modules Enhanced - Multiplayer Systems";
+        displayName = CSTRING(Category_MultiplayerSystems);
         side = 7;
     };
     class MEH_Explosives {
-        displayName = "Modules Enhanced - Explosives";
+        displayName = CSTRING(Category_Explosives);
         side = 7;
     };
     class MEH_Misc {
-        displayName = "Modules Enhanced - Misc";
+        displayName = CSTRING(Category_Misc);
         side = 7;
     };
     class MEH_Spawners {
-        displayName = "Modules Enhanced - Spawners";
+        displayName = CSTRING(Category_Spawners);
         side = 7;
     };
     class MEH_Earthquakes {
-        displayName = "Modules Enhanced - Earthquakes";
+        displayName = CSTRING(Category_Earthquakes);
         side = 7;
     };
 
     class MEH_Cinematics {
-        displayName = "Modules Enhanced - Cinematics";
+        displayName = CSTRING(Category_Cinematics);
         side = 7;
     };
 
     class MEH_GamemodeHelpers {
-        displayName = "Modules Enhanced - Gamemode Helpers";
+        displayName = CSTRING(Category_GamemodeHelpers);
         side = 7;
     };
 };

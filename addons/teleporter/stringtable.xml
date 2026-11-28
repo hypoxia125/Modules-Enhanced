@@ -3,12 +3,44 @@
     <Package name="teleporter">
         <Key ID="STR_MEH_Teleporter_NoAvailableVehicleSlots">
             <English>No Vehicle Slots Available</English>
+            <Czech>Ve vozidle nejsou volná místa</Czech>
+            <French>Aucune place disponible dans le véhicule</French>
+            <Spanish>No hay plazas disponibles en el vehículo</Spanish>
+            <Italian>Nessun posto disponibile nel veicolo</Italian>
+            <Polish>Brak wolnych miejsc w pojeździe</Polish>
+            <Portuguese>Não há vagas disponíveis no veículo</Portuguese>
+            <Russian>В транспорте нет свободных мест</Russian>
+            <German>Keine freien Plätze im Fahrzeug</German>
+            <Korean>차량에 빈자리가 없습니다</Korean>
+            <Japanese>車両に空席がありません</Japanese>
+            <Chinese>載具中沒有空位</Chinese>
+            <Chinesesimp>载具中没有空位</Chinesesimp>
+            <Turkish>Araçta boş yer yok</Turkish>
         </Key>
         <Key ID="STR_MEH_Teleporter_OpenTeleportMenu">
             <English>Open Travel Menu</English>
+            <Czech>Otevřít nabídku cestování</Czech>
+            <French>Ouvrir le menu de voyage</French>
+            <Spanish>Abrir menú de viaje</Spanish>
+            <Italian>Apri menu di viaggio</Italian>
+            <Polish>Otwórz menu podróży</Polish>
+            <Portuguese>Abrir menu de viagem</Portuguese>
+            <Russian>Открыть меню перемещения</Russian>
+            <German>Reisemenü öffnen</German>
+            <Korean>이동 메뉴 열기</Korean>
+            <Japanese>移動メニューを開く</Japanese>
+            <Chinese>開啟旅行選單</Chinese>
+            <Chinesesimp>打开旅行菜单</Chinesesimp>
+            <Turkish>Yolculuk menüsünü aç</Turkish>
         </Key>
         <Key ID="STR_MEH_Teleporter_TeleportMenu_AvailableLocations">
             <English>Available Locations</English>
+        </Key>
+        <Key ID="STR_MEH_Teleporter_TeleportMenu_Cancel">
+            <English>Cancel</English>
+        </Key>
+        <Key ID="STR_MEH_Teleporter_TeleportMenu_Confirm">
+            <English>Confirm</English>
         </Key>
         <Key ID="STR_MEH_Teleporter_TeleportMenu_CurrentGrid">
             <English>Current Grid:</English>
@@ -22,6 +54,22 @@
         <Key ID="STR_MEH_Teleporter_TeleportMenu_Distance">
             <English>Travel Distance:</English>
         </Key>
+        <Key ID="STR_MEH_Teleporter_TeleportMenu_DistanceValue">
+            <English>%1 meters</English>
+            <Czech>%1 metrů</Czech>
+            <French>%1 mètres</French>
+            <Spanish>%1 metros</Spanish>
+            <Italian>%1 metri</Italian>
+            <Polish>%1 metrów</Polish>
+            <Portuguese>%1 metros</Portuguese>
+            <Russian>%1 м</Russian>
+            <German>%1 Meter</German>
+            <Korean>%1미터</Korean>
+            <Japanese>%1メートル</Japanese>
+            <Chinese>%1 公尺</Chinese>
+            <Chinesesimp>%1 米</Chinesesimp>
+            <Turkish>%1 metre</Turkish>
+        </Key>
         <Key ID="STR_MEH_Teleporter_TeleportMenu_Marker_CurrentPos">
             <English>Current Position</English>
         </Key>
@@ -34,11 +82,24 @@
         <Key ID="STR_MEH_Teleporter_TeleportMenu_NA">
             <English>N/A</English>
         </Key>
+        <Key ID="STR_MEH_Teleporter_TeleportMenu_TimeValue">
+            <English>%1 seconds</English>
+            <Czech>%1 sekund</Czech>
+            <French>%1 secondes</French>
+            <Spanish>%1 segundos</Spanish>
+            <Italian>%1 secondi</Italian>
+            <Polish>%1 sekund</Polish>
+            <Portuguese>%1 segundos</Portuguese>
+            <Russian>%1 с</Russian>
+            <German>%1 Sekunden</German>
+            <Korean>%1초</Korean>
+            <Japanese>%1秒</Japanese>
+            <Chinese>%1 秒</Chinese>
+            <Chinesesimp>%1 秒</Chinesesimp>
+            <Turkish>%1 saniye</Turkish>
+        </Key>
         <Key ID="STR_MEH_Teleporter_TeleportMenu_TravelTime">
             <English>Travel Time:</English>
-        </Key>
-        <Key ID="STR_MEH_Teleporter_TeleportMenu_Unavailable">
-            <English>Unavailable</English>
         </Key>
         <Key ID="STR_MEH_Teleporter_TeleportMenu_ViewOnMap">
             <English>View On Map</English>
@@ -48,6 +109,19 @@
         </Key>
         <Key ID="STR_MEH_Teleporter_TeleportedNotification">
             <English>Arrived</English>
+            <Czech>Dorazili jste</Czech>
+            <French>Arrivé</French>
+            <Spanish>Has llegado</Spanish>
+            <Italian>Arrivato</Italian>
+            <Polish>Dotarłeś na miejsce</Polish>
+            <Portuguese>Você chegou</Portuguese>
+            <Russian>Вы прибыли</Russian>
+            <German>Angekommen</German>
+            <Korean>도착했습니다</Korean>
+            <Japanese>到着しました</Japanese>
+            <Chinese>已抵達</Chinese>
+            <Chinesesimp>已抵达</Chinesesimp>
+            <Turkish>Varıldı</Turkish>
         </Key>
         <Key ID="STR_MEH_Teleporter_TeleportingNotification">
             <English>Moving to location...&lt;br/&gt;ETA: %1 seconds</English>

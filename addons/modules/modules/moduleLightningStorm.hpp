@@ -32,7 +32,7 @@ class MEH_ModuleLightningStorm: MEH_ModuleBase {
             property = QGVAR(ModuleLightningStorm_StrikeRandomness);
             displayName = CSTRING(ModuleLightningStorm_StrikeRandomness_DisplayName);
             expression = "_this setVariable ['%s', _value, true]";
-            tooltip = "Specifies the percentage of randomness applied to the base interval between strikees. The interval will vary within a range calculated as ±X% of the base interval. For example, if the base interval is 30 seconds and randomness is 20%, the strike interval will vary between 24 and 36 seconds. Use this parameter to simulate unpredictability in strike timing.";
+            tooltip = CSTRING(ModuleLightningStorm_StrikeRandomness_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -54,8 +54,8 @@ class MEH_ModuleLightningStorm: MEH_ModuleBase {
         description[] = {
             CSTRING(ModuleLightningStorm_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_Optional),
-            CSTRING(ModuleDescription_TriggerActivated_Server),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_True)
         };
         position = 1;

@@ -48,7 +48,8 @@ class MEH_ModuleMPSync: MEH_ModuleBase {
 		description[] = {
             CSTRING(ModuleMPSync_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_False)
+            CSTRING(ModuleDescription_Trigger_NotAccepted),
+            CSTRING(ModuleDescription_Execution_GlobalJIP)
         };
 		position = 0;
         direction = 0;

@@ -6,8 +6,8 @@
 [
     QGVAR(ModuleMarkerHide),
     "CHECKBOX",
-    "Hide 3D Module Markers",
-    "Modules Enhanced",
+    LLSTRING(ModuleMarkerHide),
+    LLSTRING(About),
     false,
     0,
     {},
@@ -17,8 +17,8 @@
 [
     QGVAR(ModuleMarkerDistanceLimit),
     "SLIDER",
-    "3D Marker Distance Limit",
-    "Modules Enhanced",
+    LLSTRING(ModuleMarkerDistanceLimit),
+    LLSTRING(About),
     [100, 750, 750, 0],
     0,
     {},
@@ -28,8 +28,8 @@
 [
     QGVAR(ModuleMarkerColor),
     "COLOR",
-    "3D Marker Color",
-    "Modules Enhanced",
+    LLSTRING(ModuleMarkerColor),
+    LLSTRING(About),
     [1, 0.41, 0.71, 1],
     0,
     {},

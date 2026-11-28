@@ -10,6 +10,11 @@ git_hash = 0
 enabled = true
 exclude = []
 
+[lints.config]
+# External base-class declarations in the shared UI header and compatibility
+# addons are required across separate PBOs; HEMTT reports them per addon.
+unused_external = false
+
 [hemtt.launch.default]
 workshop = [
     "623475643",
@@ -38,3 +43,7 @@ parameters = [
 
 # executable = "arma3_x64"
 executable = "arma3diag_x64"
+
+[hemtt.publish]
+description = "DESCRIPTION.md"
+changelog = "CHANGELOG.md"

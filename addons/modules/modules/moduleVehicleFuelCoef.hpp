@@ -1,6 +1,6 @@
 class MEH_ModuleVehicleFuelCoef: MEH_ModuleBase {
     scope = 2;
-    displayName = "Vehicle Fuel Coefficient";
+    displayName = CSTRING(ModuleVehicleFuelCoef_DisplayName);
     icon = "a3\ui_f\data\igui\cfg\actions\refuel_ca.paa";
     category = "MEH_Logistics";
 
@@ -16,8 +16,8 @@ class MEH_ModuleVehicleFuelCoef: MEH_ModuleBase {
             control = "MEH_ModuleVehicleFuelCoef_Coef";
             expression = "_this setVariable ['%s', _value, true]";
             property = QGVAR(ModuleVehicleFuelCoef_Coef);
-            displayName = "Fuel Consumption Coefficient";
-            tooltip = "Values larger than 1 increase fuel consumption. Values between 0 and 1 decrease fuel consumption. 0 disables fuel consumption.";
+            displayName = CSTRING(ModuleVehicleFuelCoef_Coef_DisplayName);
+            tooltip = CSTRING(ModuleVehicleFuelCoef_Coef_Tooltip);
             defaultValue = 0;
             typeName = "NUMBER";
         };
@@ -27,10 +27,10 @@ class MEH_ModuleVehicleFuelCoef: MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Sets the fuel consumption coefficient of synchronized vehicles.",
+            CSTRING(ModuleVehicleFuelCoef_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_Optional),
-            CSTRING(ModuleDescription_TriggerActivated_Server),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 0;

@@ -45,7 +45,7 @@ class Display3DEN
                     weblink = "https://github.com/hypoxia125/Modules-Enhanced/issues";
                 };
                 class MEH_About_Discord: MEH_About_Changelog {
-                    text = "Discord";
+                    text = CSTRING(About_Discord);
                     weblink = "https://discord.gg/dn4eGEf4m8";
                 };
             };

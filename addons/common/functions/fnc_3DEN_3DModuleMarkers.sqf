@@ -21,11 +21,10 @@ addMissionEventHandler ["Draw3D", {
         if (_text == "") then {
             _text = typeOf _module;
         };
-        // Add text if it is a spawner waypoint
+        // Show the relative branch weight on spawner waypoint modules.
         if (typeOf _module == "MEH_ModuleSpawnerWaypoint") then {
-            private _index = _module getVariable ["WaypointIndex", 0];
-            if (_index < 0) then { _index = "ERROR" };
-            _text = format["%1 - Index: %2", _text, _index];
+            private _chance = (_module getVariable ["Chance", 100]) min 100 max 0;
+            _text = format ["%1 - Chance Weight: %2", _text, _chance];
         };
 
         private _textSize = (1 * (50 / _distance) max 0.2) min 0.03;

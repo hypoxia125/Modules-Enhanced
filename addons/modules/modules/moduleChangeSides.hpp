@@ -1,6 +1,6 @@
 class MEH_ModuleChangeSides : MEH_ModuleBase {
     scope = 2;
-    displayName = "Change Sides";
+    displayName = CSTRING(ModuleChangeSides_DisplayName);
     icon = "a3\3den\data\displays\display3den\panelright\modegroups_ca.paa";
     category = "MEH_PlayerAndAI";
 
@@ -14,21 +14,21 @@ class MEH_ModuleChangeSides : MEH_ModuleBase {
     class Attributes: AttributesBase {
         class ApplyTo: Combo {
             property = QGVAR(ModuleChangeSides_ApplyTo);
-            displayName = "Apply To";
-            tooltip = "Defines what units to change.";
+            displayName = CSTRING(ModuleChangeSides_ApplyTo_DisplayName);
+            tooltip = CSTRING(ModuleChangeSides_ApplyTo_Tooltip);
             defaultValue = 0;
             typeName = "NUMBER";
             class Values {
                 class Group {
-                    name = "Groups of Synchronized Objects";
+                    name = CSTRING(ModuleChangeSides_ApplyTo_Values_Group_Name);
                     value = 0;
                 };
                 class Object {
-                    name = "Synchronized Objects Only";
+                    name = CSTRING(ModuleChangeSides_ApplyTo_Values_Object_Name);
                     value = 1;
                 };
                 class Trigger {
-                    name = "Objects In Synchronized Triggers";
+                    name = CSTRING(ModuleChangeSides_ApplyTo_Values_Trigger_Name);
                     value = 2;
                 };
             };
@@ -36,25 +36,25 @@ class MEH_ModuleChangeSides : MEH_ModuleBase {
 
         class NewSide: Combo {
             property = QGVAR(ModuleChangeSides_NewSide);
-            displayName = "New Side";
-            tooltip = "Side to change units to.";
+            displayName = CSTRING(ModuleChangeSides_NewSide_DisplayName);
+            tooltip = CSTRING(ModuleChangeSides_NewSide_Tooltip);
             defaultValue = 0;
             typeName = "NUMBER";
             class Values {
                 class East {
-                    name = "OPFOR";
+                    name = CSTRING(ModuleChangeSides_NewSide_Values_East_Name);
                     value = 0;
                 };
                 class West {
-                    name = "BLUFOR";
+                    name = CSTRING(ModuleChangeSides_NewSide_Values_West_Name);
                     value = 1;
                 };
                 class Independent {
-                    name = "GUER";
+                    name = CSTRING(ModuleChangeSides_NewSide_Values_Independent_Name);
                     value = 2;
                 };
                 class Civilian {
-                    name = "CIV";
+                    name = CSTRING(ModuleChangeSides_NewSide_Values_Civilian_Name);
                     value = 3;
                 };
             };
@@ -62,8 +62,8 @@ class MEH_ModuleChangeSides : MEH_ModuleBase {
 
         class IncludePlayers: Checkbox {
             property = QGVAR(ModuleChangeSides_IncludePlayers);
-            displayName = "Include Players";
-            tooltip = "Includes players in the side changing process depending on 'ApplyTo'.";
+            displayName = CSTRING(ModuleChangeSides_IncludePlayers_DisplayName);
+            tooltip = CSTRING(ModuleChangeSides_IncludePlayers_Tooltip);
             defaultValue = "true";
             typeName = "BOOL";
         };
@@ -73,14 +73,10 @@ class MEH_ModuleChangeSides : MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Changes the side of the synchronized groups/units/units in trigger.",
-            "All waypoints and group namespace variables will be copied over to the new group.",
+            CSTRING(ModuleChangeSides_ModuleDescription_Description),
             "",
-            "Note: Group editor variable names do not cross over. Only units, so use the leader's editor variable name to grab the group if you need to.",
-            "Note: Don't change the side of a single unit inside of a vehicle that is not in cargo. Stuff will break. Change all drivers, gunners, commanders or use 'ApplyTo Group'.",
-            "",
-            CSTRING(ModuleDescription_TriggerActivated_True),
-            CSTRING(ModuleDescription_TriggerActivated_Server),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 0;

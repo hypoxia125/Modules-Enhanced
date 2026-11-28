@@ -1,6 +1,6 @@
 class MEH_ModuleCapturePointSystem: MEH_ModuleBase {
     scope = 2;
-    displayName = "Capture Point System";
+    displayName = CSTRING(ModuleCapturePointSystem_DisplayName);
     icon = "a3\modules_f_curator\data\portraitobjectivesector_ca.paa";
     category = "MEH_GamemodeHelpers";
 
@@ -14,16 +14,16 @@ class MEH_ModuleCapturePointSystem: MEH_ModuleBase {
     class Attributes: AttributesBase {
         class Debug: Checkbox {
             property = QGVAR(ModuleCapturePointSystem_Debug);
-            displayName = "SystemChat Debug";
-            tooltip = "Enables systemchat messages on all clients.";
+            displayName = CSTRING(ModuleCapturePointSystem_Debug_DisplayName);
+            tooltip = CSTRING(ModuleCapturePointSystem_Debug_Tooltip);
             defaultValue = "false";
             typeName = "BOOL";
         };
 
         class UpdateRate: Edit {
             property = QGVAR(ModuleCapturePointSystem_UpdateRate);
-            displayName = "Update Rate";
-            tooltip = "Rate at which the system updates all capture points (ms) - min 1000ms";
+            displayName = CSTRING(ModuleCapturePointSystem_UpdateRate_DisplayName);
+            tooltip = CSTRING(ModuleCapturePointSystem_UpdateRate_Tooltip);
             defaultValue = 1000;
             typeName = "NUMBER";
             validate = "NUMBER";
@@ -31,8 +31,8 @@ class MEH_ModuleCapturePointSystem: MEH_ModuleBase {
 
         class ShowUI: Checkbox {
             property = QGVAR(ModuleCapturePointSystem_ShowUI);
-            displayName = "Show UI";
-            tooltip = "Toggles the in-game capture UI for all capture points.";
+            displayName = CSTRING(ModuleCapturePointSystem_ShowUI_DisplayName);
+            tooltip = CSTRING(ModuleCapturePointSystem_ShowUI_Tooltip);
             defaultValue = "true";
             typeName = "BOOL";
         };
@@ -40,8 +40,8 @@ class MEH_ModuleCapturePointSystem: MEH_ModuleBase {
         class ScriptedEventHandlerSample {
             control = "EditCodeMulti5";
             property = QGVAR(ModuleCapturePointSystem_ScriptedEventHandlerSample);
-            displayName = "Scripted Event Handler (Vanilla) Sample";
-            tooltip = "Use this as a template on setting up your event. Just think of it like a normal Arma 3 event handler. Copypasta this into your code editor.";
+            displayName = CSTRING(ModuleCapturePointSystem_ScriptedEventHandlerSample_DisplayName);
+            tooltip = CSTRING(ModuleCapturePointSystem_ScriptedEventHandlerSample_Tooltip);
             defaultValue = """[missionNameSpace, 'MEH_Modules_CapturePoint_OwnerChanged', {
     params ['_module', '_oldOwner', '_newOwner', '_pointLetter'];
 
@@ -63,8 +63,8 @@ class MEH_ModuleCapturePointSystem: MEH_ModuleBase {
         class CBAEventHandlerSample {
             control = "EditCodeMulti5";
             property = QGVAR(ModuleCapturePointSystem_CBAEventHandlerSample);
-            displayName = "CBA Event Handler Sample";
-            tooltip = "Use this as a template on setting up your event. Just think of it like a normal Arma 3 event handler. Copypasta this into your code editor.";
+            displayName = CSTRING(ModuleCapturePointSystem_CBAEventHandlerSample_DisplayName);
+            tooltip = CSTRING(ModuleCapturePointSystem_CBAEventHandlerSample_Tooltip);
             defaultValue = """['MEH_Modules_CapturePoint_OwnerChanged', { 
     params ['_module', '_oldOwner', '_newOwner', '_pointLetter']; 
 
@@ -88,9 +88,10 @@ class MEH_ModuleCapturePointSystem: MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Enables the capture point system. The following event will be called when the capture point changes:",
+            CSTRING(ModuleCapturePointSystem_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_False),
+            CSTRING(ModuleDescription_Trigger_NotAccepted),
+            CSTRING(ModuleDescription_Execution_GlobalJIP),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 1;

@@ -1,6 +1,6 @@
 class MEH_ModuleCreateMapLocation: MEH_ModuleBase {
     scope = 2;
-    displayName = "Create Map Location";
+    displayName = CSTRING(ModuleCreateMapLocation_DisplayName);
     icon = "a3\modules_f\data\iconstrategicmapimage_ca.paa";
     category = "MEH_Misc";
 
@@ -22,73 +22,73 @@ class MEH_ModuleCreateMapLocation: MEH_ModuleBase {
     class Attributes: AttributesBase {
         class Name: Edit {
             property = QGVAR(ModuleCreateMapLocation_Name);
-            displayName = "Create Map Location";
-            tooltip = "Creates a map location";
+            displayName = CSTRING(ModuleCreateMapLocation_Name_DisplayName);
+            tooltip = CSTRING(ModuleCreateMapLocation_Name_Tooltip);
             defaultValue = "'My Location'";
             typeName = "STRING";
         };
 
         class Type: Combo {
             property = QGVAR(ModuleCreateMapLocation_Type);
-            displayName = "Location Type";
-            tooltip = "CfgLocationType selection to use for the created location.";
+            displayName = CSTRING(ModuleCreateMapLocation_Type_DisplayName);
+            tooltip = CSTRING(ModuleCreateMapLocation_Type_Tooltip);
             defaultValue = 11;
             typeName = "NUMBER";
             class Values {
                 class Area {
-                    name = "Area";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_Area_Name);
                     value = 0;
                 };
                 class BorderCrossing {
-                    name = "Border Crossing";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_BorderCrossing_Name);
                     value = 1;
                 };
                 class CivilDefense {
-                    name = "Civil Defense";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_CivilDefense_Name);
                     value = 2;
                 };
                 class CulturalProperty {
-                    name = "Cultural Property";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_CulturalProperty_Name);
                     value = 3;
                 };
                 class DangerousForces {
-                    name = "Dangerous Forces";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_DangerousForces_Name);
                     value = 4;
                 };
                 class Flag {
-                    name = "Flag";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_Flag_Name);
                     value = 5;
                 };
                 class FlatArea {
-                    name = "Flat Area";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_FlatArea_Name);
                     value = 6;
                 };
                 class FlatAreaCity {
-                    name = "Flat Area City";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_FlatAreaCity_Name);
                     value = 7;
                 };
                 class FlatAreaCitySmall {
-                    name = "Flat Area City Small";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_FlatAreaCitySmall_Name);
                     value = 8;
                 };
                 class Hill {
-                    name = "Hill";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_Hill_Name);
                     value = 9;
                 };
                 class Invisible {
-                    name = "Invisible";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_Invisible_Name);
                     value = 10;
                 };
                 class Name {
-                    name = "Name";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_Name_Name);
                     value = 11;
                 };
                 class NameCity {
-                    name = "Name City";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_NameCity_Name);
                     value = 12;
                 };
                 class NameCityCapital {
-                    name = "Name City Capital";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_NameCityCapital_Name);
                     value = 13;
                 };
                 class NameLocal {
@@ -96,47 +96,47 @@ class MEH_ModuleCreateMapLocation: MEH_ModuleBase {
                     value = 14;
                 };
                 class NameMarine {
-                    name = "Name Marine";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_NameMarine_Name);
                     value = 15;
                 };
                 class NameVillage {
-                    name = "Name Village";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_NameVillage_Name);
                     value = 16;
                 };
                 class RockArea {
-                    name = "Rock Area";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_RockArea_Name);
                     value = 17;
                 };
                 class SafetyZone {
-                    name = "Safety Zone";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_SafetyZone_Name);
                     value = 18;
                 };
                 class Strategic {
-                    name = "Strategic";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_Strategic_Name);
                     value = 19;
                 };
                 class StrongpointArea {
-                    name = "Strongpoint Area";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_StrongpointArea_Name);
                     value = 20;
                 };
                 class VegetationBroadleaf {
-                    name = "Vegetation Broadleaf";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_VegetationBroadleaf_Name);
                     value = 21;
                 };
                 class VegetationFir {
-                    name = "Vegetation Fir";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_VegetationFir_Name);
                     value = 22;
                 };
                 class VegetationPalm {
-                    name = "Vegetation Palm";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_VegetationPalm_Name);
                     value = 23;
                 };
                 class VegetationVineyard {
-                    name = "Vegetation Vineyard";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_VegetationVineyard_Name);
                     value = 24;
                 };
                 class ViewPoint {
-                    name = "Viewpoint";
+                    name = CSTRING(ModuleCreateMapLocation_Type_Values_ViewPoint_Name);
                     value = 25;
                 };
             };
@@ -144,8 +144,8 @@ class MEH_ModuleCreateMapLocation: MEH_ModuleBase {
 
         class Importance: Edit {
             property = QGVAR(ModuleCreateMapLocation_Importance);
-            displayName = "Importance";
-            tooltip = "Sets the importance value of the location";
+            displayName = CSTRING(ModuleCreateMapLocation_Importance_DisplayName);
+            tooltip = CSTRING(ModuleCreateMapLocation_Importance_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -155,9 +155,10 @@ class MEH_ModuleCreateMapLocation: MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Creates a terrain based location.",
+            CSTRING(ModuleCreateMapLocation_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_False),
+            CSTRING(ModuleDescription_Trigger_NotAccepted),
+            CSTRING(ModuleDescription_Execution_GlobalJIP),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 1;

@@ -80,8 +80,8 @@ class MEH_ModuleAmbientArtilleryVirtual: MEH_ModuleBase {
         description[] = {
             CSTRING(ModuleAmbientArtilleryVirtual_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_Optional),
-            CSTRING(ModuleDescription_TriggerActivated_Server),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_True)
         };
         position = 1;
