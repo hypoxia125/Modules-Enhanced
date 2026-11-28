@@ -33,7 +33,6 @@ if !(_mode in ["init"]) exitWith {};
 private _identifier = _module getVariable ["Identifier", ""];
 if (_identifier == "") exitWith {};
 
-private _saveLocation = _module getVariable ["SaveLocation", 0];
 private _addEditorInventory = _module getVariable ["AddEditorInventory", true];
 
 private _clearIdentifier = _module getVariable "ClearIdentifier";
@@ -59,13 +58,6 @@ if (_syncedObjects isEqualTo []) exitWith {};
 
 private _data = profileNamespace getVariable QGVAR(InventorySyncData);
 private _inventoryData = +(_data getOrDefault [_identifier, []]);
-if (_saveLocation isEqualType "") then {
-    _saveLocation = toUpperANSI _saveLocation;
-};
-_saveLocation = switch true do {
-    case (_saveLocation in [1, "1", "EVERYONE"]): {"EVERYONE"};
-    default {"SERVER"};
-};
 
 {
     if (_addEditorInventory) then {
@@ -77,7 +69,6 @@ _saveLocation = switch true do {
         clearBackpackCargoGlobal _x;
     };
     _x setVariable [QGVAR(InventorySync_Identifier), _identifier, true];
-    _x setVariable [QGVAR(InventorySync_Mode), _saveLocation, true];
     _inventories pushBack _x;
 } forEach _syncedObjects;
 
@@ -86,8 +77,5 @@ profileNamespace setVariable [QGVAR(InventorySyncData), _data];
 missionNamespace setVariable [QGVAR(InventorySync_Inventories), _inventories, true];
 INFO_3("InventorySync initialized identifier %1 with %2 crates and %3 cargo entries",_identifier,count _syncedObjects,count _inventoryData);
 
-if (_saveLocation isEqualTo "EVERYONE") then {
-    [QGVAR(InventorySync_SendData), [_identifier, _inventoryData], format ["InventorySync: %1", _identifier]] call CBA_fnc_globalEventJIP;
-};
 [QGVAR(UpdateInventories), [_identifier, _inventoryData]] call CBA_fnc_localEvent;
 call FUNC(inventorySync_startPolling);

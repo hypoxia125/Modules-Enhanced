@@ -5,8 +5,7 @@
     identifier. Call on the server after the container exists globally
     (not createVehicleLocal).
 
-    Arguments: [container, identifier, addContents (default false),
-                saveLocation (default "" to inherit, 0/"SERVER", 1/"EVERYONE")]
+    Arguments: [container, identifier, addContents (default false)]
 
     If addContents is false, replace the container's cargo with the saved
     inventory. If true, merge its cargo into the saved inventory first.
@@ -20,11 +19,9 @@ if (!isServer) exitWith {false};
 params [
     ["_container", objNull, [objNull]],
     ["_identifier", "", [""]],
-    ["_addContents", false, [true]],
-    ["_saveLocation", "", ["", 0]]
+    ["_addContents", false, [true]]
 ];
 
-if (isNull _container || {_identifier isEqualTo ""} ||
-    {!(_saveLocation in ["", "SERVER", "EVERYONE", 0, 1])}) exitWith {false};
+if (isNull _container || {_identifier isEqualTo ""}) exitWith {false};
 
-[_container, _identifier, _addContents, _saveLocation] call FUNC(inventorySync_registerInventory)
+[_container, _identifier, _addContents] call FUNC(inventorySync_registerInventory)

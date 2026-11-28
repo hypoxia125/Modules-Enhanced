@@ -23,8 +23,6 @@ private _handle = [{
         private _container = _x;
         private _identifier = _container getVariable [QGVAR(InventorySync_Identifier), ""];
         if (_identifier isEqualTo "") then { continue };
-        private _mode = _container getVariable [QGVAR(InventorySync_Mode), "SERVER"];
-
         private _data = profileNamespace getVariable QGVAR(InventorySyncData);
         private _inventoryData = _data getOrDefault [_identifier, []];
 
@@ -52,9 +50,6 @@ private _handle = [{
         _data set [_identifier, _currentInventory];
         [QGVAR(UpdateInventories), [_identifier, _currentInventory]] call CBA_fnc_localEvent;
 
-        if (_mode == "EVERYONE") then {
-            [QGVAR(InventorySync_SendData), [_identifier, _currentInventory], format ["InventorySync: %1", _identifier]] call CBA_fnc_globalEventJIP;
-        };
     } forEach _inventories;
 }, 0.25] call CBA_fnc_addPerFrameHandler;
 missionNamespace setVariable [QGVAR(InventorySync_FrameHandler), _handle];

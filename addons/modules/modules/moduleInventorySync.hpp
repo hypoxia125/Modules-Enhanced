@@ -28,24 +28,6 @@ class MEH_ModuleInventorySync : MEH_ModuleBase {
             typeName = "BOOL";
         };
 
-        class SaveLocation : Combo {
-            property = QGVAR(ModuleInventorySync_SaveLocation);
-            displayName = "Save Location";
-            tooltip = "In what namespace do we save this data?";
-            defaultValue = 0;
-            typeName = "NUMBER";
-            class Values {
-                class Server {
-                    name = "Server";
-                    value = 0;
-                };
-                class AllClients {
-                    name = "Server + All Clients (Experimental)";
-                    value = 1;
-                };
-            };
-        };
-
         class AddEditorInventory : Checkbox {
             property = QGVAR(ModuleInventorySync_AddEditorInventory);
             displayName = "Add Editor Inventory";

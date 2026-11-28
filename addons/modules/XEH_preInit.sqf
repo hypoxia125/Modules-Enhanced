@@ -382,17 +382,3 @@
         } forEach _allItems;
     } forEach _inventories;
 }] call CBA_fnc_addEventHandler;
-
-[QGVAR(InventorySync_SendData), {
-    params ["_identifier", "_inventoryData"];
-
-    if (isNil {profileNamespace getVariable QGVAR(InventorySyncData)}) then {
-        profileNamespace setVariable [QGVAR(InventorySyncData), createHashMap];
-    };
-
-    private _data = profileNamespace getVariable QGVAR(InventorySyncData);
-    
-    if (_identifier == "") exitWith {};
-    _data set [_identifier, _inventoryData];
-    profileNamespace setVariable [QGVAR(InventorySyncData), _data];
-}] call CBA_fnc_addEventHandler;
