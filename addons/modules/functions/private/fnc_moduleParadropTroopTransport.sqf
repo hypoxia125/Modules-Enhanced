@@ -130,7 +130,7 @@ private _execute = {
             private _vehicle = _x;
 
             _vehicle addAction [
-                "Paradrop",
+                LLSTRING(ModuleParadropTroopTransport_Action),
                 {
                     params ["_target", "_caller", "_actionID", "_args"];
                     _args params ["_chuteOpenHeight", "_chuteType", "_trailingSmoke", "_paradrop"];

@@ -1,6 +1,6 @@
 class MEH_ModuleCommunicationJammer: MEH_ModuleBase {
     scope = 2;
-    displayName = "Communication Jammer";
+    displayName = CSTRING(ModuleCommunicationJammer_DisplayName);
     icon = "a3\ui_f\data\gui\rsc\rscdisplayarsenal\radio_ca.paa";
     category = "MEH_Misc";
 
@@ -22,37 +22,37 @@ class MEH_ModuleCommunicationJammer: MEH_ModuleBase {
     class Attributes: AttributesBase {
         class JamFormula: Combo {
             property = QGVAR(ModuleCommunicationJammer_JamFormula);
-            displayName = "Jam Formula";
-            tooltip = "The formula used to calculate the jam amount. Based on distance of player to the jammer center/object. Normalized for max radius of the module area.";
+            displayName = CSTRING(ModuleCommunicationJammer_JamFormula_DisplayName);
+            tooltip = CSTRING(ModuleCommunicationJammer_JamFormula_Tooltip);
             defaultValue = 0;
             typeName = "NUMBER";
             class Values {
                 class Linear {
-                    name = "Linear";
+                    name = CSTRING(ModuleCommunicationJammer_JamFormula_Values_Linear_Name);
                     value = 0;
                 };
                 class Quadratic {
-                    name = "Quadratic";
+                    name = CSTRING(ModuleCommunicationJammer_JamFormula_Values_Quadratic_Name);
                     value = 1;
                 };
                 class Exponential {
-                    name = "Exponential";
+                    name = CSTRING(ModuleCommunicationJammer_JamFormula_Values_Exponential_Name);
                     value = 2;
                 };
                 class Logarithmic {
-                    name = "Logarithmic";
+                    name = CSTRING(ModuleCommunicationJammer_JamFormula_Values_Logarithmic_Name);
                     value = 3;
                 };
                 class Inverse {
-                    name = "Inverse";
+                    name = CSTRING(ModuleCommunicationJammer_JamFormula_Values_Inverse_Name);
                     value = 4;
                 };
                 class Sine {
-                    name = "Sine";
+                    name = CSTRING(ModuleCommunicationJammer_JamFormula_Values_Sine_Name);
                     value = 5;
                 };
                 class Sigmoid {
-                    name = "Sigmoid";
+                    name = CSTRING(ModuleCommunicationJammer_JamFormula_Values_Sigmoid_Name);
                     value = 6;
                 };
             };
@@ -60,33 +60,33 @@ class MEH_ModuleCommunicationJammer: MEH_ModuleBase {
 
         class K: Edit {
             property = QGVAR(ModuleCommunicationJammer_K);
-            displayName = "k";
-            tooltip = "Modifier of the formula.\n\nQuadratic: The steepness changes with k.\nExponential: Larger k makes the drop-off faster.\nLogarithmic: k adjust how gradual the fall-off is.\nInverse: Steeper curves for larger k.\nSine: Frequency increases with k.\nSigmoid: The S-Curve becomes steeper as k increases.";
+            displayName = CSTRING(ModuleCommunicationJammer_K_DisplayName);
+            tooltip = CSTRING(ModuleCommunicationJammer_K_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
 
         class VisualizeRadius: Combo {
             property = QGVAR(ModuleCommunicationJammer_VisualizeRadius);
-            displayName = "Visualize Radius";
-            tooltip = "Shows colored spheres that indicate the strength of the jamming depending on formula selected and k value.\n\nGreen: 0-49%\nYellow: 50-74%\nRed: 75-100%";
+            displayName = CSTRING(ModuleCommunicationJammer_VisualizeRadius_DisplayName);
+            tooltip = CSTRING(ModuleCommunicationJammer_VisualizeRadius_Tooltip);
             defaultValue = 0;
             typeName = "NUMBER";
             class Values {
                 class None {
-                    name = "NONE";
+                    name = CSTRING(ModuleCommunicationJammer_VisualizeRadius_Values_None_Name);
                     value = 0;
                 };
                 class Radius2D {
-                    name = "2D Circumference";
+                    name = CSTRING(ModuleCommunicationJammer_VisualizeRadius_Values_Radius2D_Name);
                     value = 1;
                 };
                 class Radius3D {
-                    name = "3D Area";
+                    name = CSTRING(ModuleCommunicationJammer_VisualizeRadius_Values_Radius3D_Name);
                     value = 2;
                 };
                 class Radius3DCircumference {
-                    name = "3D Circumference";
+                    name = CSTRING(ModuleCommunicationJammer_VisualizeRadius_Values_Radius3DCircumference_Name);
                     value = 3;
                 };
             };
@@ -99,7 +99,8 @@ class MEH_ModuleCommunicationJammer: MEH_ModuleBase {
         description[] = {
             CSTRING(ModuleCommunicationJammer_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_False),
+            CSTRING(ModuleDescription_Trigger_NotAccepted),
+            CSTRING(ModuleDescription_Execution_GlobalJIP),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 1;

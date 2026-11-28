@@ -70,8 +70,8 @@ class MEH_ModuleRegisterTeleporter: MEH_ModuleBase {
         description[] = {
             CSTRING(ModuleRegisterTeleporter_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_Optional),
-            CSTRING(ModuleDescription_TriggerActivated_Local),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_GlobalJIP),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 0;

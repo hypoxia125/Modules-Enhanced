@@ -1,6 +1,6 @@
 class MEH_ModuleCreateRemoteTarget: MEH_ModuleBase {
     scope = 2;
-    displayName = "Create Remote Target";
+    displayName = CSTRING(ModuleCreateRemoteTarget_DisplayName);
     icon = "a3\ui_f\data\igui\rsccustominfo\sensors\targets\markedtarget_ca.paa";
     category = "MEH_Misc";
 
@@ -14,25 +14,25 @@ class MEH_ModuleCreateRemoteTarget: MEH_ModuleBase {
     class Attributes: AttributesBase {
         class Side: Combo {
             property = QGVAR(ModuleCreateRemoteTarget_Side);
-            displayName = "Side";
-            tooltip = "Side to share target vehicle via datalink to.";
+            displayName = CSTRING(ModuleCreateRemoteTarget_Side_DisplayName);
+            tooltip = CSTRING(ModuleCreateRemoteTarget_Side_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
             class Values {
                 class East {
-                    name = "OPFOR";
+                    name = CSTRING(ModuleCreateRemoteTarget_Side_Values_East_Name);
                     value = 0;
                 };
                 class West {
-                    name = "BLUFOR";
+                    name = CSTRING(ModuleCreateRemoteTarget_Side_Values_West_Name);
                     value = 1;
                 };
                 class Indepenent {
-                    name = "INDEPENDENT";
+                    name = CSTRING(ModuleCreateRemoteTarget_Side_Values_Indepenent_Name);
                     value = 2;
                 };
                 class Civilian {
-                    name = "CIVILIAN";
+                    name = CSTRING(ModuleCreateRemoteTarget_Side_Values_Civilian_Name);
                     value = 3;
                 };
             };
@@ -42,8 +42,8 @@ class MEH_ModuleCreateRemoteTarget: MEH_ModuleBase {
             control = "MEH_ModuleCreateRemoteTarget_Time";
             property = QGVAR(ModuleCreateRemoteTarget_Time);
             expression = "_this setVariable ['%s', _value, true]";
-            displayName = "Length Of Report";
-            tooltip = "How long to share the target on the datalink.";
+            displayName = CSTRING(ModuleCreateRemoteTarget_Time_DisplayName);
+            tooltip = CSTRING(ModuleCreateRemoteTarget_Time_Tooltip);
             defaultValue = 15*60;
             typeName = "NUMBER";
         };
@@ -53,10 +53,10 @@ class MEH_ModuleCreateRemoteTarget: MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Broadcasts a synchronized object to a side's datalink. If no synchronized object is given, a logic target will be created instead.",
+            CSTRING(ModuleCreateRemoteTarget_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_Optional),
-            CSTRING(ModuleDescription_TriggerActivated_Server),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 0;

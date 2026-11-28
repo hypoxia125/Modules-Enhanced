@@ -44,7 +44,7 @@ if (_mode != "init" || {is3DEN} || {!hasInterface} || {!_isActivated}) exitWith 
 
 private _objects = synchronizedObjects _module select {!(_x isKindOf "EmptyDetector")};
 if (count _objects > 1) exitWith {
-    systemChat format ["ModuleCommunicationJammer [%1]:: Too many connected objects... disabling.", _module];
+    systemChat format [LLSTRING(ModuleCommunicationJammer_TooManyObjects), _module];
 };
 private _object = _objects param [0, _module];
 

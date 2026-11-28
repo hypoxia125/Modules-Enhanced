@@ -1,11 +1,281 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="Modules Enhanced">
     <Package name="modules">
+        <Key ID="STR_MEH_Modules_CapturePointHUD_BLUFOR">
+            <English>BLUFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CapturePointHUD_CIV">
+            <English>CIV</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CapturePointHUD_DefaultProgress">
+            <English>0%</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CapturePointHUD_INDFOR">
+            <English>INDFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CapturePointHUD_OPFOR">
+            <English>OPFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_Category_Cinematics">
+            <English>Modules Enhanced - Cinematics</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_Category_Earthquakes">
+            <English>Modules Enhanced - Earthquakes</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_Category_Effects">
+            <English>Modules Enhanced - Effects</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_Category_Explosives">
+            <English>Modules Enhanced - Explosives</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_Category_GamemodeHelpers">
+            <English>Modules Enhanced - Gamemode Helpers</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_Category_Logistics">
+            <English>Modules Enhanced - Logistics</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_Category_Misc">
+            <English>Modules Enhanced - Misc</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_Category_MultiplayerSystems">
+            <English>Modules Enhanced - Multiplayer Systems</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_Category_PlayerAndAI">
+            <English>Modules Enhanced - Players &amp; AI</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_Category_Spawners">
+            <English>Modules Enhanced - Spawners</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatAce_ModuleChangeFlag_FlagToReplace_Values_ACE_Black_Name">
+            <English>ACE - Black</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatAce_ModuleChangeFlag_FlagToReplace_Values_ACE_RallyPoint_East_Name">
+            <English>ACE - Rallypoint East</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatAce_ModuleChangeFlag_FlagToReplace_Values_ACE_Rallypoint_Independent_Name">
+            <English>ACE - Rallypoint Independent</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatAce_ModuleChangeFlag_FlagToReplace_Values_ACE_Rallypoint_West_Name">
+            <English>ACE - Rallypoint West</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatAce_ModuleChangeFlag_FlagToReplace_Values_ACE_White_Name">
+            <English>ACE - White</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_ARMEX_Name">
+            <English>CUP - ARMEX</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_BIS_Name">
+            <English>CUP - BIS</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_BLUFOR_Name">
+            <English>CUP - BLUFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_Britain_Name">
+            <English>CUP - Great Britain</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_CDF_Ensign_Name">
+            <English>CUP - CDF Ensign</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_CDF_Name">
+            <English>CUP - CDF</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_ChDKZ_Name">
+            <English>CUP - ChDKZ</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_CzechRepub_Name">
+            <English>CUP - Czech Republic</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_Germany_Name">
+            <English>CUP - Germany</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_INDFOR_Name">
+            <English>CUP - INDFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_KingTakistan_Name">
+            <English>CUP - Kingdom of Takistan</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_NAPA_Name">
+            <English>CUP - NAPA</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_NATO_Name">
+            <English>CUP - NATO</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_OPFOR_Name">
+            <English>CUP - OPFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_POWMIA_Name">
+            <English>CUP - POW/MIA</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_RACS_Name">
+            <English>CUP - RACS</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_RedCrescent_Name">
+            <English>CUP - Red Crescent</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_RedCross_Name">
+            <English>CUP - Red Cross</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_RedCrystal_Name">
+            <English>CUP - Red Crystal</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_Russia_Name">
+            <English>CUP - Russia</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_SLA_Name">
+            <English>CUP - SLA</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_TFKnight_Name">
+            <English>CUP - TF Knight</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_TKMilitia_Name">
+            <English>CUP - TK Militia</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_Takistan_Name">
+            <English>CUP - Takistan</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_UNO_Name">
+            <English>CUP - UNO</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_USA_Name">
+            <English>CUP - USA</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatCup_ModuleChangeFlag_FlagToReplace_Values_CUP_USArmy_Name">
+            <English>CUP - US Army</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_101st_AB_Damaged_Name">
+            <English>SOG - 101st AB (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_101st_AB_Name">
+            <English>SOG - 101st AB</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_1st_Cav_Damaged_Name">
+            <English>SOG - 1st Cav (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_1st_Cav_Name">
+            <English>SOG - 1st Cav</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_25th_ID_Damaged_Name">
+            <English>SOG - 25th ID (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_25th_ID_Name">
+            <English>SOG - 25th ID</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_AVRN_Damaged_Name">
+            <English>SOG - AVRN (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_AVRN_Name">
+            <English>SOG - AVRN</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_Australia_Damaged_Name">
+            <English>SOG - Australia (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_Australia_Name">
+            <English>SOG - Australia</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_Cambodia_Damaged_Name">
+            <English>SOG - Cambodia (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_Cambodia_Name">
+            <English>SOG - Cambodia</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_KhmerRepublic_Damaged_Name">
+            <English>SOG - Khmer Republic (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_KhmerRepublic_Name">
+            <English>SOG - Khmer Republic</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_Laos_Damaged_Name">
+            <English>SOG - Laos (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_Laos_Name">
+            <English>SOG - Laos</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_NewZealand_Damaged_Name">
+            <English>SOG - New Zealand (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_NewZealand_Name">
+            <English>SOG - New Zealand</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_PAVN_Damaged_Name">
+            <English>SOG - PAVN (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_PAVN_Name">
+            <English>SOG - PAVN</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_PathetLao_Damaged_Name">
+            <English>SOG - Pathet Lao (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_PathetLao_Name">
+            <English>SOG - Pathet Lao</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_Philippines_1_Damaged_Name">
+            <English>SOG - Philippines 1 (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_Philippines_1_Name">
+            <English>SOG - Philippines 1</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_Philippines_2_Damaged_Name">
+            <English>SOG - Philippines 2 (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_Philippines_2_Name">
+            <English>SOG - Philippines 2</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_RepublicKorea_Damaged_Name">
+            <English>SOG - Republic of Korea (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_RepublicKorea_Name">
+            <English>SOG - Republic of Korea</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_SOG_Damaged_Name">
+            <English>SOG - SOG (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_SOG_Name">
+            <English>SOG - SOG</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_Thailand_Damaged_Name">
+            <English>SOG - Thailand (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_Thailand_Name">
+            <English>SOG - Thailand</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_USA_Damaged_Name">
+            <English>SOG - USA (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_USA_Name">
+            <English>SOG - USA</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_USMC_Damaged_Name">
+            <English>SOG - USMC (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_USMC_Name">
+            <English>SOG - USMC</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_US_Army_Damaged_Name">
+            <English>SOG - US Army (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_US_Army_Name">
+            <English>SOG - US Army</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_VN_Damaged_Name">
+            <English>SOG - Viet Cong (Damaged)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatSog_ModuleChangeFlag_FlagToReplace_Values_SOG_VN_Name">
+            <English>SOG - Viet Cong</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatWw2Spe_ModuleChangeFlag_FlagToReplace_Values_SPE_FFF_Name">
+            <English>SPE - FFF</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatWw2Spe_ModuleChangeFlag_FlagToReplace_Values_SPE_Germany_Name">
+            <English>SPE - Germany</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_CompatWw2Spe_ModuleChangeFlag_FlagToReplace_Values_SPE_USA_Name">
+            <English>SPE - USA</English>
+        </Key>
         <Key ID="STR_MEH_Modules_ModuleAmbientArtilleryVirtual_DisplayName">
             <English>Ambient Artillery (Virtual)</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleAmbientArtilleryVirtual_ModuleDescription_Description">
-            <English>This module creates ambient artillery fire without the need of any entities. Can be enabled and disabled with a single repeatable trigger, or by deleting the module object.</English>
+            <English>Simulates artillery fire inside an editor-defined area without a physical gun.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleAmbientArtilleryVirtual_SalvoInterval_DisplayName">
             <English>Salvo Interval</English>
@@ -43,11 +313,667 @@
         <Key ID="STR_MEH_Modules_ModuleAmbientArtilleryVirtual_ShotTimeVariation_Tooltip">
             <English>Random amount (0 to value) to add to shot interval.\n\nNumber &gt;= 0</English>
         </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_AffectedSide_DisplayName">
+            <English>Affected Side</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_AffectedSide_Tooltip">
+            <English>Sets the following rules for the selected side.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_AffectedSide_Values_All_Name">
+            <English>All Sides</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_AffectedSide_Values_Civilian_Name">
+            <English>Civilian</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_AffectedSide_Values_East_Name">
+            <English>OPFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_AffectedSide_Values_Independent_Name">
+            <English>Independent</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_AffectedSide_Values_SyncedSides_Name">
+            <English>Synced Sides</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_AffectedSide_Values_West_Name">
+            <English>BLUFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_DisplayName">
+            <English>Anti-Troll</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_ModuleDescription_Description">
+            <English>Detects friendly-fire hits and team kills for the chosen side. Apply separate thresholds and punishments for damage and kills.</English>
+            <Czech>Sleduje zásahy přátelskou palbou a zabití spoluhráčů pro vybranou stranu. Nastavte zvlášť prahy a tresty za zranění a zabití.</Czech>
+            <French>Détecte les tirs amis et les morts alliées pour le camp choisi. Définissez séparément les seuils et les sanctions pour les blessures et les morts.</French>
+            <Spanish>Detecta el fuego amigo y las bajas aliadas del bando elegido. Configura por separado los umbrales y castigos por daños y muertes.</Spanish>
+            <Italian>Rileva il fuoco amico e le uccisioni alleate della fazione scelta. Imposta separatamente soglie e punizioni per danni e uccisioni.</Italian>
+            <Polish>Wykrywa trafienia sojuszników i zabójstwa członków drużyny po wybranej stronie. Ustaw osobne progi i kary za obrażenia oraz zabójstwa.</Polish>
+            <Portuguese>Detecta fogo amigo e mortes de aliados do lado escolhido. Defina limites e punições separadas para danos e mortes.</Portuguese>
+            <Russian>Отслеживает огонь по своим и убийства союзников для выбранной стороны. Настройте отдельные пороги и наказания за ранения и убийства.</Russian>
+            <German>Erkennt Eigenbeschuss und Teamkills der gewählten Seite. Lege getrennte Schwellenwerte und Strafen für Verletzungen und Abschüsse fest.</German>
+            <Korean>선택한 진영의 아군 사격과 팀킬을 감지합니다. 피해와 처치에 대한 기준과 처벌을 각각 설정하세요.</Korean>
+            <Japanese>選択した陣営の誤射と味方殺しを検出します。ダメージとキルに別々のしきい値と処罰を設定できます。</Japanese>
+            <Chinese>偵測所選陣營的友軍誤傷和擊殺隊友。可分別設定傷害與擊殺的門檻及懲罰。</Chinese>
+            <Chinesesimp>检测所选阵营的友军误伤和击杀队友。可分别设置伤害与击杀的门槛和惩罚。</Chinesesimp>
+            <Turkish>Seçilen tarafın dost ateşiyle verdiği hasarı ve takım öldürmelerini algılar. Hasar ve öldürme için ayrı eşikler ve cezalar belirleyin.</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamDamagePunishType_DisplayName">
+            <English>Team Damage Punish Type</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamDamagePunishType_Tooltip">
+            <English>Type of punishment for team damage</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamDamagePunishType_Values_Kill_Name">
+            <English>Suicide</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamDamagePunishType_Values_Launch_Name">
+            <English>Launch</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamDamagePunishType_Values_Lightning_Name">
+            <English>Lightning Bolt</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamDamagePunishType_Values_None_Name">
+            <English>None</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamDamagePunishType_Values_Throw_Name">
+            <English>Throw</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamDamageThreshold_DisplayName">
+            <English>Team Damage Threshold</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamDamageThreshold_Tooltip">
+            <English>Number of team hits for punishment.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamkillPunishType_DisplayName">
+            <English>Teamkill Punish Type</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamkillPunishType_Tooltip">
+            <English>Type of punishment for teamkillers</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamkillPunishType_Values_Kill_Name">
+            <English>Suicide</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamkillPunishType_Values_Launch_Name">
+            <English>Launch</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamkillPunishType_Values_Lightning_Name">
+            <English>Lightning Bolt</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamkillPunishType_Values_None_Name">
+            <English>None</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamkillPunishType_Values_Throw_Name">
+            <English>Throw</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamkillThreshold_DisplayName">
+            <English>Teamkill Threshold</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleAntiTroll_TeamkillThreshold_Tooltip">
+            <English>Number of teamkills needed for punishment.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCapturePointSystem_CBAEventHandlerSample_DisplayName">
+            <English>CBA Event Handler Sample</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCapturePointSystem_CBAEventHandlerSample_Tooltip">
+            <English>Use this as a template on setting up your event. Just think of it like a normal Arma 3 event handler. Copypasta this into your code editor.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCapturePointSystem_Debug_DisplayName">
+            <English>SystemChat Debug</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCapturePointSystem_Debug_Tooltip">
+            <English>Enables systemchat messages on all clients.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCapturePointSystem_DisplayName">
+            <English>Capture Point System</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCapturePointSystem_ModuleDescription_Description">
+            <English>Runs all linked capture points, updates their progress, and optionally shows a capture HUD. Place a Create Capture Point module for each point.</English>
+            <Czech>Spravuje všechny propojené obsazovací body, aktualizuje jejich průběh a volitelně zobrazuje rozhraní. Pro každý bod umístěte modul Vytvořit obsazovací bod.</Czech>
+            <French>Gère les points de capture liés, actualise leur progression et peut afficher une interface de capture. Placez un module Créer un point de capture pour chaque point.</French>
+            <Spanish>Gestiona los puntos de captura vinculados, actualiza su progreso y puede mostrar una interfaz de captura. Coloca un módulo Crear punto de captura por cada punto.</Spanish>
+            <Italian>Gestisce i punti di conquista collegati, ne aggiorna i progressi e può mostrare l'interfaccia di conquista. Posiziona un modulo Crea punto di conquista per ciascun punto.</Italian>
+            <Polish>Obsługuje połączone punkty przejęcia, aktualizuje postęp i opcjonalnie wyświetla interfejs. Umieść moduł Twórz punkt przejęcia dla każdego punktu.</Polish>
+            <Portuguese>Gerencia os pontos de captura vinculados, atualiza seu progresso e pode mostrar a interface de captura. Coloque um módulo Criar ponto de captura para cada ponto.</Portuguese>
+            <Russian>Управляет связанными точками захвата, обновляет их прогресс и при необходимости показывает интерфейс захвата. Разместите модуль создания точки захвата для каждой точки.</Russian>
+            <German>Verwaltet verbundene Eroberungspunkte, aktualisiert ihren Fortschritt und zeigt optional eine Eroberungsanzeige. Platziere für jeden Punkt ein Modul „Eroberungspunkt erstellen“.</German>
+            <Korean>연결된 점령 지점을 관리하고 진행도를 갱신하며 선택적으로 점령 HUD를 표시합니다. 각 지점에 점령 지점 생성 모듈을 배치하세요.</Korean>
+            <Japanese>接続された占領地点を管理し、進行状況を更新します。占領HUDも表示できます。地点ごとに「占領地点の作成」モジュールを配置してください。</Japanese>
+            <Chinese>管理已連結的佔領點、更新進度，並可選擇顯示佔領介面。請為每個據點放置一個「建立佔領點」模組。</Chinese>
+            <Chinesesimp>管理已连接的占领点、更新进度，并可显示占领界面。请为每个据点放置一个“创建占领点”模块。</Chinesesimp>
+            <Turkish>Bağlı ele geçirme noktalarını yönetir, ilerlemelerini günceller ve isteğe bağlı olarak arayüzü gösterir. Her nokta için bir Ele Geçirme Noktası Oluştur modülü yerleştirin.</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCapturePointSystem_OwnerChanged">
+            <English>Point %1: owner changed to %2</English>
+            <Czech>Bod %1: nový vlastník %2</Czech>
+            <French>Point %1 : nouveau propriétaire %2</French>
+            <Spanish>Punto %1: nuevo propietario %2</Spanish>
+            <Italian>Punto %1: nuovo proprietario %2</Italian>
+            <Polish>Punkt %1: nowy właściciel %2</Polish>
+            <Portuguese>Ponto %1: novo proprietário %2</Portuguese>
+            <Russian>Точка %1: новый владелец %2</Russian>
+            <German>Punkt %1: neuer Besitzer %2</German>
+            <Korean>%1 지점: 소유 진영이 %2(으)로 변경됨</Korean>
+            <Japanese>地点%1: 所有陣営が%2に変更</Japanese>
+            <Chinese>據點 %1：所有者變更為 %2</Chinese>
+            <Chinesesimp>据点 %1：控制方变更为 %2</Chinesesimp>
+            <Turkish>%1 noktası: kontrol %2 tarafına geçti</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCapturePointSystem_ScriptedEventHandlerSample_DisplayName">
+            <English>Scripted Event Handler (Vanilla) Sample</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCapturePointSystem_ScriptedEventHandlerSample_Tooltip">
+            <English>Use this as a template on setting up your event. Just think of it like a normal Arma 3 event handler. Copypasta this into your code editor.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCapturePointSystem_ShowUI_DisplayName">
+            <English>Show UI</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCapturePointSystem_ShowUI_Tooltip">
+            <English>Toggles the in-game capture UI for all capture points.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCapturePointSystem_UpdateRate_DisplayName">
+            <English>Update Rate</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCapturePointSystem_UpdateRate_Tooltip">
+            <English>Rate at which the system updates all capture points (ms) - min 1000ms</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_CustomTexture_DisplayName">
+            <English>Custom Texture Path</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_CustomTexture_Tooltip">
+            <English>Path to custom texture.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_DisplayName">
+            <English>Change Flag</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_DisplayName">
+            <English>New Flag</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Tooltip">
+            <English>Flag to replace current flag with.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_AAF_Name">
+            <English>AAF</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_ARMEX_Name">
+            <English>ARMEX</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Altis_Colonial_Name">
+            <English>Altis Colonial</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Altis_Name">
+            <English>Altis</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_BI_Name">
+            <English>Bohemia Interactive</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_BlueKing_Inverted_Name">
+            <English>Blue King - Inverted</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_BlueKing_Name">
+            <English>Blue King</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Blue_Name">
+            <English>Blue</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Burstkoke_Inverted_Name">
+            <English>Burstkoke - Inverted</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Burstkoke_Name">
+            <English>Burstkoke</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_CSAT_Name">
+            <English>CSAT</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_CTRG_Name">
+            <English>CTRG</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Checkered_Name">
+            <English>Checkered</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Custom_Name">
+            <English>Custom Flag (Fill Below)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_FD_Blue_Name">
+            <English>FD - Blue</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_FD_Green_Name">
+            <English>FD - Green</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_FD_Orange_Name">
+            <English>FD - Orange</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_FD_Purple_Name">
+            <English>FD - Purple</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_FD_Red_Name">
+            <English>FD - Red</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_FIA_Name">
+            <English>FIA</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Fuel_Inverted_Name">
+            <English>Fuel - Inverted</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Fuel_Name">
+            <English>Fuel</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Gendarmerie_Name">
+            <English>Gendarmerie</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Green_Name">
+            <English>Green</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_HorizonIslands_Name">
+            <English>Horizon Islands</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_IDAP_Name">
+            <English>IDAP</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_ION_Name">
+            <English>ION</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_LDF_Name">
+            <English>LDF</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Larkin_Name">
+            <English>Larkin</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Livonia_Name">
+            <English>Livonia</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_MEH_Inverted_Name">
+            <English>MEH - Modules Enhanced (Inverted)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_MEH_Name">
+            <English>MEH - Modules Enhanced</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_NATO_Name">
+            <English>NATO</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_POW_MIA_Name">
+            <English>POW/MIA</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Quontrol_Name">
+            <English>Quontrol</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_RedBurger_Name">
+            <English>Redburger</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_RedCrystal_Name">
+            <English>Red Crystal</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Red_Name">
+            <English>Red</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Redstone_Name">
+            <English>Redstone</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Suatmm_Name">
+            <English>Suatmm</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Syndikat_Name">
+            <English>Syndikat</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_UK_Name">
+            <English>UK</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_UNO_Name">
+            <English>UNO</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_USA_Name">
+            <English>USA</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Viper_Name">
+            <English>Viper</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_Vrana_Name">
+            <English>Vrana</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_FlagToReplace_Values_White_Name">
+            <English>White</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_Mode_DisplayName">
+            <English>Mode</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_Mode_Tooltip">
+            <English>Changes if the flag should be fully replaced, or texture changed.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_Mode_Values_Replace_Name">
+            <English>Replace Flag Object Entirely</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_Mode_Values_TextureChange_Name">
+            <English>Replace Flag Texture</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_ModuleDescription_Description">
+            <English>Changes the flag texture or replaces the flag object.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_RetainVarName_DisplayName">
+            <English>Retain Variable Name</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeFlag_RetainVarName_Tooltip">
+            <English>Retains variable name upon changing flags. Keeps user variable defined in Object:Init.VariableName in flag&#x27;s attributes.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeSides_ApplyTo_DisplayName">
+            <English>Apply To</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeSides_ApplyTo_Tooltip">
+            <English>Defines what units to change.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeSides_ApplyTo_Values_Group_Name">
+            <English>Groups of Synchronized Objects</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeSides_ApplyTo_Values_Object_Name">
+            <English>Synchronized Objects Only</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeSides_ApplyTo_Values_Trigger_Name">
+            <English>Objects In Synchronized Triggers</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeSides_DisplayName">
+            <English>Change Sides</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeSides_IncludePlayers_DisplayName">
+            <English>Include Players</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeSides_IncludePlayers_Tooltip">
+            <English>Includes players in the side changing process depending on &#x27;ApplyTo&#x27;.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeSides_ModuleDescription_Description">
+            <English>Moves synchronized groups or units to another side. Group editor variable names are not preserved; avoid changing only one vehicle crew member.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeSides_NewSide_DisplayName">
+            <English>New Side</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeSides_NewSide_Tooltip">
+            <English>Side to change units to.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeSides_NewSide_Values_Civilian_Name">
+            <English>CIV</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeSides_NewSide_Values_East_Name">
+            <English>OPFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeSides_NewSide_Values_Independent_Name">
+            <English>GUER</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleChangeSides_NewSide_Values_West_Name">
+            <English>BLUFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleClearMapLocationNames_DisplayName">
+            <English>Clear Map Location Names</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleClearMapLocationNames_LocationTypes_DisplayName">
+            <English>Location Types</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleClearMapLocationNames_LocationTypes_Tooltip">
+            <English>CfgLocationTypes entries to change. Leave empty to change everything.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleClearMapLocationNames_ModuleDescription_Description">
+            <English>Hides baked-in terrain location labels within the module area.</English>
+        </Key>
         <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_DisplayName">
             <English>Communication Jammer</English>
         </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_JamFormula_DisplayName">
+            <English>Jam Formula</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_JamFormula_Tooltip">
+            <English>The formula used to calculate the jam amount. Based on distance of player to the jammer center/object. Normalized for max radius of the module area.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_JamFormula_Values_Exponential_Name">
+            <English>Exponential</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_JamFormula_Values_Inverse_Name">
+            <English>Inverse</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_JamFormula_Values_Linear_Name">
+            <English>Linear</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_JamFormula_Values_Logarithmic_Name">
+            <English>Logarithmic</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_JamFormula_Values_Quadratic_Name">
+            <English>Quadratic</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_JamFormula_Values_Sigmoid_Name">
+            <English>Sigmoid</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_JamFormula_Values_Sine_Name">
+            <English>Sine</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_K_DisplayName">
+            <English>k</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_K_Tooltip">
+            <English>Modifier of the formula.\n\nQuadratic: The steepness changes with k.\nExponential: Larger k makes the drop-off faster.\nLogarithmic: k adjust how gradual the fall-off is.\nInverse: Steeper curves for larger k.\nSine: Frequency increases with k.\nSigmoid: The S-Curve becomes steeper as k increases.</English>
+        </Key>
         <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_ModuleDescription_Description">
-            <English>The communication jammer module creates a jamming field around an object/area. As the player gets closer to the center of the field, map/GPS will begin to be unreadable and comms will be scrambled.</English>
+            <English>Creates a jamming field that affects GPS/map and communications according to distance.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_TooManyObjects">
+            <English>Communication jammer %1: link no more than one object. Jammer disabled.</English>
+            <Czech>Rušička %1: propojte nejvýše jeden objekt. Rušička vypnuta.</Czech>
+            <French>Brouilleur %1 : ne liez pas plus d'un objet. Brouilleur désactivé.</French>
+            <Spanish>Inhibidor %1: vincula como máximo un objeto. Inhibidor desactivado.</Spanish>
+            <Italian>Disturbatore %1: collega al massimo un oggetto. Disturbatore disattivato.</Italian>
+            <Polish>Zagłuszacz %1: połącz najwyżej jeden obiekt. Zagłuszacz wyłączony.</Polish>
+            <Portuguese>Bloqueador %1: vincule no máximo um objeto. Bloqueador desativado.</Portuguese>
+            <Russian>Глушилка %1: подключите не более одного объекта. Глушилка отключена.</Russian>
+            <German>Störsender %1: Verbinde höchstens ein Objekt. Störsender deaktiviert.</German>
+            <Korean>통신 방해기 %1: 물체를 하나만 연결하세요. 방해기가 비활성화되었습니다.</Korean>
+            <Japanese>通信妨害装置%1: 接続できるオブジェクトは1つだけです。装置を無効化しました。</Japanese>
+            <Chinese>通訊干擾器 %1：最多只能連結一個物件。干擾器已停用。</Chinese>
+            <Chinesesimp>通信干扰器 %1：最多只能连接一个物体。干扰器已停用。</Chinesesimp>
+            <Turkish>İletişim karıştırıcısı %1: En fazla bir nesne bağlayın. Karıştırıcı devre dışı.</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_VisualizeRadius_DisplayName">
+            <English>Visualize Radius</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_VisualizeRadius_Tooltip">
+            <English>Shows colored spheres that indicate the strength of the jamming depending on formula selected and k value.\n\nGreen: 0-49%\nYellow: 50-74%\nRed: 75-100%</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_VisualizeRadius_Values_None_Name">
+            <English>NONE</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_VisualizeRadius_Values_Radius2D_Name">
+            <English>2D Circumference</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_VisualizeRadius_Values_Radius3DCircumference_Name">
+            <English>3D Circumference</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCommunicationJammer_VisualizeRadius_Values_Radius3D_Name">
+            <English>3D Area</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_ActiveOnStart_DisplayName">
+            <English>Active On Start</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_ActiveOnStart_Tooltip">
+            <English>Capturable upon game start. You can toggle capturability by setting on the server: \n_module setVariable [MEH_Modules_CapturePoint_Active, true];\nor\n_module setVariable [MEH_Modules_CapturePoint_Active, false];</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_CanCivilianCapture_DisplayName">
+            <English>Civilians Can Capture</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_CanCivilianCapture_Tooltip">
+            <English>Can Civilian forces capture this point?</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_CanEastCapture_DisplayName">
+            <English>OPFOR Can Capture</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_CanEastCapture_Tooltip">
+            <English>Can OPFOR forces capture this point?</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_CanIndependentCapture_DisplayName">
+            <English>GUER Can Capture</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_CanIndependentCapture_Tooltip">
+            <English>Can GUER forces capture this point?</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_CanWestCapture_DisplayName">
+            <English>BLUFOR Can Capture</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_CanWestCapture_Tooltip">
+            <English>Can BLUFOR forces capture this point?</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_CapturePointLetter_DisplayName">
+            <English>Capture Point Letter</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_CapturePointLetter_Tooltip">
+            <English>Letter for the capture point icon.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_CaptureRateMultiplier_DisplayName">
+            <English>Capture Rate Multiplier</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_CaptureRateMultiplier_Tooltip">
+            <English>Percent (0-1) to increase capture rate for every unit over one advantage.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_CaptureTime_DisplayName">
+            <English>Capture Time</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_CaptureTime_Tooltip">
+            <English>Time (s) to fully capture a neutral point, or to fully decapture an owned point. Total flip time is 2x this value.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_DisplayName">
+            <English>Create Capture Point</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_HUD_Title">
+            <English>Capture Point: %1</English>
+            <Czech>Obsazovací bod: %1</Czech>
+            <French>Point de capture : %1</French>
+            <Spanish>Punto de captura: %1</Spanish>
+            <Italian>Punto di conquista: %1</Italian>
+            <Polish>Punkt przejęcia: %1</Polish>
+            <Portuguese>Ponto de captura: %1</Portuguese>
+            <Russian>Точка захвата: %1</Russian>
+            <German>Eroberungspunkt: %1</German>
+            <Korean>점령 지점: %1</Korean>
+            <Japanese>占領地点: %1</Japanese>
+            <Chinese>佔領點：%1</Chinese>
+            <Chinesesimp>占领点：%1</Chinesesimp>
+            <Turkish>Ele Geçirme Noktası: %1</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_ModuleDescription_Description">
+            <English>Defines a capturable area for the Capture Point System. Configure its owner, allowed sides, and capture time.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_OwnerOnStart_DisplayName">
+            <English>Owner On Start</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_OwnerOnStart_Tooltip">
+            <English>What side owns this point at mission start?</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_OwnerOnStart_Values_Civilian_Name">
+            <English>CIV</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_OwnerOnStart_Values_East_Name">
+            <English>OPFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_OwnerOnStart_Values_Indepenedent_Name">
+            <English>GUER</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_OwnerOnStart_Values_None_Name">
+            <English>None</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateCapturePoint_OwnerOnStart_Values_West_Name">
+            <English>BLUFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_DefaultName">
+            <English>Custom Location: %1</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_DisplayName">
+            <English>Create Map Location</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Importance_DisplayName">
+            <English>Importance</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Importance_Tooltip">
+            <English>Sets the importance value of the location</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_ModuleDescription_Description">
+            <English>Creates a terrain location with a name, type and importance.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Name_DisplayName">
+            <English>Create Map Location</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Name_Tooltip">
+            <English>Creates a map location</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_DisplayName">
+            <English>Location Type</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Tooltip">
+            <English>CfgLocationType selection to use for the created location.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_Area_Name">
+            <English>Area</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_BorderCrossing_Name">
+            <English>Border Crossing</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_CivilDefense_Name">
+            <English>Civil Defense</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_CulturalProperty_Name">
+            <English>Cultural Property</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_DangerousForces_Name">
+            <English>Dangerous Forces</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_Flag_Name">
+            <English>Flag</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_FlatAreaCitySmall_Name">
+            <English>Flat Area City Small</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_FlatAreaCity_Name">
+            <English>Flat Area City</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_FlatArea_Name">
+            <English>Flat Area</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_Hill_Name">
+            <English>Hill</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_Invisible_Name">
+            <English>Invisible</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_NameCityCapital_Name">
+            <English>Name City Capital</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_NameCity_Name">
+            <English>Name City</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_NameMarine_Name">
+            <English>Name Marine</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_NameVillage_Name">
+            <English>Name Village</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_Name_Name">
+            <English>Name</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_RockArea_Name">
+            <English>Rock Area</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_SafetyZone_Name">
+            <English>Safety Zone</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_Strategic_Name">
+            <English>Strategic</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_StrongpointArea_Name">
+            <English>Strongpoint Area</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_VegetationBroadleaf_Name">
+            <English>Vegetation Broadleaf</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_VegetationFir_Name">
+            <English>Vegetation Fir</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_VegetationPalm_Name">
+            <English>Vegetation Palm</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_VegetationVineyard_Name">
+            <English>Vegetation Vineyard</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMapLocation_Type_Values_ViewPoint_Name">
+            <English>Viewpoint</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleCreateMinefield_DisplayName">
             <English>Create Minefield</English>
@@ -67,6 +993,9 @@
         <Key ID="STR_MEH_Modules_ModuleCreateMinefield_MarkMap_Values_None_Name">
             <English>None</English>
         </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMinefield_MarkerWarning">
+            <English>You are about to simulate %1 mine markers. This can severely impact hang time. Use at own risk! Select no to skip simulation.</English>
+        </Key>
         <Key ID="STR_MEH_Modules_ModuleCreateMinefield_MineClasses_DisplayName">
             <English>Mine Classes</English>
         </Key>
@@ -80,7 +1009,10 @@
             <English>Density of the mines.\nMines / 100 meters^2\nThis can crash or cause extremely long wait times if you make it too large of an area with too large of a density!\nConsider yourself warned!</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleCreateMinefield_ModuleDescription_Description">
-            <English>This module creates a minefield at the given location. Preview generated in 3DEN to represent the mine density. It DOES NOT tell you where the mines will be placed on mission start; just an example.</English>
+            <English>Places mines in the module area at the chosen density. Editor markers preview density, not the mines' actual positions.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMinefield_No">
+            <English>No</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleCreateMinefield_PlacedBy_DisplayName">
             <English>Placed By</English>
@@ -103,17 +1035,95 @@
         <Key ID="STR_MEH_Modules_ModuleCreateMinefield_PlacedBy_Values_West_Name">
             <English>BLUFOR</English>
         </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMinefield_WarningTitle">
+            <English>Warning!</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateMinefield_Yes">
+            <English>Yes</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateRemoteTarget_DisplayName">
+            <English>Create Remote Target</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateRemoteTarget_ModuleDescription_Description">
+            <English>Shares a synchronized object as a datalink target with the selected side. Creates a logic target if no object is linked.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateRemoteTarget_Side_DisplayName">
+            <English>Side</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateRemoteTarget_Side_Tooltip">
+            <English>Side to share target vehicle via datalink to.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateRemoteTarget_Side_Values_Civilian_Name">
+            <English>CIVILIAN</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateRemoteTarget_Side_Values_East_Name">
+            <English>OPFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateRemoteTarget_Side_Values_Indepenent_Name">
+            <English>INDEPENDENT</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateRemoteTarget_Side_Values_West_Name">
+            <English>BLUFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateRemoteTarget_Time_DisplayName">
+            <English>Length Of Report</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleCreateRemoteTarget_Time_Tooltip">
+            <English>How long to share the target on the datalink.</English>
+        </Key>
         <Key ID="STR_MEH_Modules_ModuleDeleteRespawnPosition_DisplayName">
             <English>Delete Respawn Position</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleDeleteRespawnPosition_ModuleDescription_Description">
-            <English>A module designed to remove positions added by a BI Respawn Position Module. Synchronize with one or more BI Respawn Position Modules.</English>
+            <English>Removes synchronized vanilla respawn positions.</English>
         </Key>
-        <Key ID="STR_MEH_Modules_ModuleDescription_DuplicatesAllowed_False">
-            <English>Duplicates Allowed: No</English>
+        <Key ID="STR_MEH_Modules_ModuleDescription_Execution_Global">
+            <English>Runs on: Server and clients</English>
+            <Czech>Spouští se: Na serveru a klientech</Czech>
+            <French>Exécution : serveur et clients</French>
+            <Spanish>Se ejecuta en: servidor y clientes</Spanish>
+            <Italian>Esecuzione: server e client</Italian>
+            <Polish>Uruchamiany na: serwerze i klientach</Polish>
+            <Portuguese>Executa em: servidor e clientes</Portuguese>
+            <Russian>Выполняется: на сервере и клиентах</Russian>
+            <German>Ausführung: Server und Clients</German>
+            <Korean>실행 위치: 서버 및 클라이언트</Korean>
+            <Japanese>実行場所: サーバーとクライアント</Japanese>
+            <Chinese>執行位置：伺服器與用戶端</Chinese>
+            <Chinesesimp>执行位置：服务器和客户端</Chinesesimp>
+            <Turkish>Çalıştığı yer: Sunucu ve istemciler</Turkish>
         </Key>
-        <Key ID="STR_MEH_Modules_ModuleDescription_DuplicatesAllowed_True">
-            <English>Duplicates Allowed: Yes</English>
+        <Key ID="STR_MEH_Modules_ModuleDescription_Execution_GlobalJIP">
+            <English>Runs on: Server and clients (including players who join later)</English>
+            <Czech>Spouští se: Na serveru a klientech (včetně později připojených hráčů)</Czech>
+            <French>Exécution : serveur et clients (y compris les joueurs rejoignant plus tard)</French>
+            <Spanish>Se ejecuta en: servidor y clientes (incluidos los que se unan más tarde)</Spanish>
+            <Italian>Esecuzione: server e client (inclusi i giocatori che si uniscono in seguito)</Italian>
+            <Polish>Uruchamiany na: serwerze i klientach (także dołączających później)</Polish>
+            <Portuguese>Executa em: servidor e clientes (incluindo quem entrar depois)</Portuguese>
+            <Russian>Выполняется: на сервере и клиентах (включая подключившихся позже)</Russian>
+            <German>Ausführung: Server und Clients (auch später beitretende Spieler)</German>
+            <Korean>실행 위치: 서버 및 클라이언트 (도중에 참가하는 플레이어 포함)</Korean>
+            <Japanese>実行場所: サーバーとクライアント（途中参加プレイヤーを含む）</Japanese>
+            <Chinese>執行位置：伺服器與用戶端（包括稍後加入的玩家）</Chinese>
+            <Chinesesimp>执行位置：服务器和客户端（包括稍后加入的玩家）</Chinesesimp>
+            <Turkish>Çalıştığı yer: Sunucu ve istemciler (sonradan katılanlar dahil)</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleDescription_Execution_Server">
+            <English>Runs on: Server only (effects may reach clients)</English>
+            <Czech>Spouští se: Pouze na serveru (účinky se mohou projevit u klientů)</Czech>
+            <French>Exécution : serveur uniquement (les effets peuvent atteindre les clients)</French>
+            <Spanish>Se ejecuta en: solo servidor (los efectos pueden llegar a los clientes)</Spanish>
+            <Italian>Esecuzione: solo server (gli effetti possono raggiungere i client)</Italian>
+            <Polish>Uruchamiany na: tylko serwerze (efekty mogą dotyczyć klientów)</Polish>
+            <Portuguese>Executa em: apenas servidor (os efeitos podem alcançar os clientes)</Portuguese>
+            <Russian>Выполняется: только на сервере (эффекты могут влиять на клиентов)</Russian>
+            <German>Ausführung: nur auf dem Server (Effekte können Clients erreichen)</German>
+            <Korean>실행 위치: 서버 전용 (효과는 클라이언트에 적용될 수 있음)</Korean>
+            <Japanese>実行場所: サーバーのみ（効果はクライアントに及ぶ場合があります）</Japanese>
+            <Chinese>執行位置：僅伺服器（效果可能影響用戶端）</Chinese>
+            <Chinesesimp>执行位置：仅服务器（效果可能影响客户端）</Chinesesimp>
+            <Turkish>Çalıştığı yer: Yalnızca sunucu (etkiler istemcilere ulaşabilir)</Turkish>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleDescription_Repeatable_False">
             <English>Repeatable: No</English>
@@ -121,20 +1131,128 @@
         <Key ID="STR_MEH_Modules_ModuleDescription_Repeatable_True">
             <English>Repeatable: Yes</English>
         </Key>
-        <Key ID="STR_MEH_Modules_ModuleDescription_TriggerActivated_False">
-            <English>Trigger Activated: No</English>
+        <Key ID="STR_MEH_Modules_ModuleDescription_Trigger_Accepted">
+            <English>Trigger synchronization: Supported</English>
+            <Czech>Propojení se spouští: Podporováno</Czech>
+            <French>Synchronisation avec un déclencheur : prise en charge</French>
+            <Spanish>Sincronización con activador: admitida</Spanish>
+            <Italian>Sincronizzazione con attivatore: supportata</Italian>
+            <Polish>Synchronizacja z wyzwalaczem: obsługiwana</Polish>
+            <Portuguese>Sincronização com gatilho: compatível</Portuguese>
+            <Russian>Синхронизация с триггером: поддерживается</Russian>
+            <German>Trigger-Synchronisierung: unterstützt</German>
+            <Korean>트리거 동기화: 지원됨</Korean>
+            <Japanese>トリガー同期: 対応</Japanese>
+            <Chinese>觸發器同步：支援</Chinese>
+            <Chinesesimp>触发器同步：支持</Chinesesimp>
+            <Turkish>Tetikleyici eşitlemesi: Desteklenir</Turkish>
         </Key>
-        <Key ID="STR_MEH_Modules_ModuleDescription_TriggerActivated_Local">
-            <English>Trigger "Server Only": Off</English>
+        <Key ID="STR_MEH_Modules_ModuleDescription_Trigger_NotAccepted">
+            <English>Trigger synchronization: Not supported</English>
+            <Czech>Propojení se spouští: Nepodporováno</Czech>
+            <French>Synchronisation avec un déclencheur : non prise en charge</French>
+            <Spanish>Sincronización con activador: no admitida</Spanish>
+            <Italian>Sincronizzazione con attivatore: non supportata</Italian>
+            <Polish>Synchronizacja z wyzwalaczem: nieobsługiwana</Polish>
+            <Portuguese>Sincronização com gatilho: incompatível</Portuguese>
+            <Russian>Синхронизация с триггером: не поддерживается</Russian>
+            <German>Trigger-Synchronisierung: nicht unterstützt</German>
+            <Korean>트리거 동기화: 지원되지 않음</Korean>
+            <Japanese>トリガー同期: 非対応</Japanese>
+            <Chinese>觸發器同步：不支援</Chinese>
+            <Chinesesimp>触发器同步：不支持</Chinesesimp>
+            <Turkish>Tetikleyici eşitlemesi: Desteklenmez</Turkish>
         </Key>
-        <Key ID="STR_MEH_Modules_ModuleDescription_TriggerActivated_Optional">
-            <English>Trigger Activated: Optional</English>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeDamageArea_DisplayName">
+            <English>Earthquake Damage Area</English>
         </Key>
-        <Key ID="STR_MEH_Modules_ModuleDescription_TriggerActivated_Server">
-            <English>Trigger "Server Only": On</English>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeDamageArea_ModuleDescription_Description">
+            <English>Limits which nearby object categories may take earthquake damage.</English>
         </Key>
-        <Key ID="STR_MEH_Modules_ModuleDescription_TriggerActivated_True">
-            <English>Trigger Activated: Yes</English>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeDamageArea_TypeBuilding_DisplayName">
+            <English>Terrain Buildings</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeDamageArea_TypeBuilding_Tooltip">
+            <English>Add terrain buildings to the list of damage/destroyed buildings in this area.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeDamageArea_TypeMissionBuilding_DisplayName">
+            <English>Mission Buildings</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeDamageArea_TypeMissionBuilding_Tooltip">
+            <English>Add user placed buildings to the list of damage/destroyed buildings in this area.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeDamageArea_TypePowerlines_DisplayName">
+            <English>Terrain Powerlines</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeDamageArea_TypePowerlines_Tooltip">
+            <English>Add terrain powerlines to the list of damage/destroyed buildings in this area.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeDamageArea_TypeTree_DisplayName">
+            <English>Terrain Trees</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeDamageArea_TypeTree_Tooltip">
+            <English>Add terrain trees to the list of damage/destroyed buildings in this area.\n\n**RESOURCE INTENSIVE**</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeDamageArea_TypeWall_DisplayName">
+            <English>Terrain Walls</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeDamageArea_TypeWall_Tooltip">
+            <English>Add terrain walls to the list of damage/destroyed buildings in this area.\n\n**RESOURCE INTENSIVE**</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeEpicenter_DisplayName">
+            <English>Earthquake Epicenter</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeEpicenter_Magnitude_DisplayName">
+            <English>Magnitude</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeEpicenter_Magnitude_Tooltip">
+            <English>Richter Scale Magnitude\nLogarithmic Scale: 1-10</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeEpicenter_Magnitude_Values_Scale_10_Name">
+            <English>10: Great</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeEpicenter_Magnitude_Values_Scale_1_Name">
+            <English>1: Micro</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeEpicenter_Magnitude_Values_Scale_2_Name">
+            <English>2: Minor</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeEpicenter_Magnitude_Values_Scale_3_Name">
+            <English>3: Minor</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeEpicenter_Magnitude_Values_Scale_4_Name">
+            <English>4: Light</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeEpicenter_Magnitude_Values_Scale_5_Name">
+            <English>5: Moderate</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeEpicenter_Magnitude_Values_Scale_6_Name">
+            <English>6: Strong</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeEpicenter_Magnitude_Values_Scale_7_Name">
+            <English>7: Major</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeEpicenter_Magnitude_Values_Scale_8_Name">
+            <English>8: Great</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeEpicenter_Magnitude_Values_Scale_9_Name">
+            <English>9: Great</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEarthquakeEpicenter_ModuleDescription_Description">
+            <English>Creates an earthquake with sound and camera shake. The selected magnitude controls its intensity; linked Earthquake Damage Area modules define which buildings can be damaged.</English>
+            <Czech>Vyvolá zemětřesení se zvukem a otřesy kamery. Zvolená magnituda určuje sílu; propojené moduly Oblast škod zemětřesení určují, které budovy mohou být poškozeny.</Czech>
+            <French>Crée un séisme avec son et tremblement de caméra. La magnitude choisie détermine son intensité ; les modules Zone de dégâts sismiques liés définissent les bâtiments exposés.</French>
+            <Spanish>Genera un terremoto con sonido y vibración de cámara. La magnitud elegida determina su intensidad; los módulos de zona de daños vinculados determinan qué edificios pueden resultar dañados.</Spanish>
+            <Italian>Crea un terremoto con suono e oscillazione della visuale. La magnitudo scelta ne determina l'intensità; i moduli collegati dell'area danni definiscono gli edifici interessati.</Italian>
+            <Polish>Wywołuje trzęsienie ziemi z dźwiękiem i drganiami kamery. Wybrana magnituda określa siłę; połączone moduły obszaru zniszczeń wskazują budynki zagrożone uszkodzeniem.</Polish>
+            <Portuguese>Cria um terremoto com som e tremor de câmera. A magnitude escolhida controla a intensidade; módulos vinculados de área de danos definem quais edifícios podem ser danificados.</Portuguese>
+            <Russian>Создаёт землетрясение со звуком и тряской камеры. Выбранная магнитуда задаёт силу; связанные модули области разрушений определяют здания, которые могут пострадать.</Russian>
+            <German>Erzeugt ein Erdbeben mit Ton und Kamerawackeln. Die Stärke bestimmt die Intensität; verbundene Schadensbereich-Module legen fest, welche Gebäude beschädigt werden können.</German>
+            <Korean>소리와 카메라 흔들림이 있는 지진을 생성합니다. 선택한 규모에 따라 강도가 결정되며, 연결된 지진 피해 구역 모듈이 피해 가능 건물을 지정합니다.</Korean>
+            <Japanese>音と画面の揺れを伴う地震を発生させます。選択したマグニチュードが強さを決め、接続した被害エリアモジュールが損傷対象の建物を指定します。</Japanese>
+            <Chinese>產生伴隨音效及鏡頭搖晃的地震。選定規模決定強度；連結的地震損害區域模組指定可能受損的建築物。</Chinese>
+            <Chinesesimp>产生伴随音效和镜头摇晃的地震。选定震级决定强度；连接的地震损害区域模块指定可能受损的建筑物。</Chinesesimp>
+            <Turkish>Ses ve kamera sarsıntısıyla deprem oluşturur. Seçilen büyüklük şiddeti belirler; bağlı Deprem Hasar Alanı modülleri hasar görebilecek binaları tanımlar.</Turkish>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectFire_ColorBlue_DisplayName">
             <English>Color - Blue</English>
@@ -170,7 +1288,7 @@
             <English>Core Intensity: 0.6*Value\nCore Distance: 0.25*Value\nDamage Time: 0.1\n\nNumber &gt;= 0</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectFire_ModuleDescription_Description">
-            <English>An updated version of BI's "Fire" module. It now functions to preview what the fire looks like in the editor. Delete the module mid-mission to stop the effect.</English>
+            <English>Creates a fire particle effect and light at the module position. Configure its color, size, and damage.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectFire_ParticleDensity_DisplayName">
             <English>Particle Density</English>
@@ -201,6 +1319,129 @@
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectFire_ParticleTime_Tooltip">
             <English>The time each particle lasts.\n\nNumber &gt; 0</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_DisplayName">
+            <English>Flare Launcher</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_DisplayName">
+            <English>Flare Color</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Tooltip">
+            <English>Color of the flare to be launched.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Blue_180_Name">
+            <English>Blue (3 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Blue_300_Name">
+            <English>Blue (5 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Blue_60_Name">
+            <English>Blue (1 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Cycle_180_Name">
+            <English>Cycle (3 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Cycle_300_Name">
+            <English>Cycle (5 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Cycle_60_Name">
+            <English>Cycle (1 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Green_180_Name">
+            <English>Green (3 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Green_300_Name">
+            <English>Green (5 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Green_60_Name">
+            <English>Green (1 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Orange_180_Name">
+            <English>Orange (3 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Orange_300_Name">
+            <English>Orange (5 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Orange_60_Name">
+            <English>Orange (1 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Purple_180_Name">
+            <English>Purple (3 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Purple_300_Name">
+            <English>Purple (5 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Purple_60_Name">
+            <English>Purple (1 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Random_180_Name">
+            <English>Random (3 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Random_300_Name">
+            <English>Random (5 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Random_60_Name">
+            <English>Random (1 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Red_180_Name">
+            <English>Red (3 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Red_300_Name">
+            <English>Red (5 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Red_60_Name">
+            <English>Red (1 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_White_180_Name">
+            <English>White (3 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_White_300_Name">
+            <English>White (5 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_White_60_Name">
+            <English>White (1 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Yellow_180_Name">
+            <English>Yellow (3 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Yellow_300_Name">
+            <English>Yellow (5 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareColor_Values_Yellow_60_Name">
+            <English>Yellow (1 min)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareDeployHeight_Max_DisplayName">
+            <English>Flare Deploy Height - Max</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareDeployHeight_Max_Tooltip">
+            <English>Maximum height the flare will deploy at.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareDeployHeight_Min_DisplayName">
+            <English>Flare Deploy Height - Min</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_FlareDeployHeight_Min_Tooltip">
+            <English>Minimum height the flare will deploy at.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_LaunchDispersion_DisplayName">
+            <English>Launch Dispersion Angle</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_LaunchDispersion_Tooltip">
+            <English>How much the shell direction can vary from a perfect 90* straight-up path.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_LaunchRandomness_DisplayName">
+            <English>Launch Randomness</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_LaunchRandomness_Tooltip">
+            <English>Specifies the percentage of randomness applied to the base interval between launches. The interval will vary within a range calculated as ±X% of the base interval. For example, if the base interval is 30 seconds and randomness is 20%, the launch interval will vary between 24 and 36 seconds. Use this parameter to simulate unpredictability in launch timing.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_ModuleDescription_Description">
+            <English>Launches flare rounds at configurable intervals. Limit simultaneous flares to avoid dynamic-light rendering issues.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_TimeBetweenLaunches_DisplayName">
+            <English>Time Between Launches</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectFlareLauncher_TimeBetweenLaunches_Tooltip">
+            <English>Time between each of the flare launches (seconds).</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_DisplayName">
             <English>Effect - Lightpoint</English>
@@ -241,11 +1482,101 @@
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightConePars_Tooltip">
             <English>Sets the lightcone params.\n\nArray of Numbers [outerAngle, innerAngle, fadeCoef]</English>
         </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeAmbientColorBlue_DisplayName">
+            <English>Lightcone Ambient Color - Blue</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeAmbientColorBlue_Tooltip">
+            <English>Blue value for ambient color.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeAmbientColorGreen_DisplayName">
+            <English>Lightcone Ambient Color - Green</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeAmbientColorGreen_Tooltip">
+            <English>Green value for ambient color.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeAmbientColorRed_DisplayName">
+            <English>Lightcone Ambient Color - Red</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeAmbientColorRed_Tooltip">
+            <English>Red value for ambient color.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeColorBlue_DisplayName">
+            <English>Lightcone Color - Blue</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeColorBlue_Tooltip">
+            <English>Blue value for lightcone color.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeColorGreen_DisplayName">
+            <English>Lightcone Color - Green</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeColorGreen_Tooltip">
+            <English>Green value for lightcone color.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeColorRed_DisplayName">
+            <English>Lightcone Color - Red</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeColorRed_Tooltip">
+            <English>Red value for lightcone color.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeFade_DisplayName">
+            <English>Lightcone Fade Coef</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeFade_Tooltip">
+            <English>How much the lightcone fades per a distance.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeInner_DisplayName">
+            <English>Lightcone Inner Angle</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeInner_Tooltip">
+            <English>The degrees of the inner edges from the center.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeOuter_DisplayName">
+            <English>Lightcone Outer Angle</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeOuter_Tooltip">
+            <English>The degrees of the outer edges from the center.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointAmbientColorBlue_DisplayName">
+            <English>Lightpoint Ambient Color - Blue</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointAmbientColorBlue_Tooltip">
+            <English>Blue value for ambient color.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointAmbientColorGreen_DisplayName">
+            <English>Lightpoint Ambient Color - Green</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointAmbientColorGreen_Tooltip">
+            <English>Green value for ambient color.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointAmbientColorRed_DisplayName">
+            <English>Lightpoint Ambient Color - Red</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointAmbientColorRed_Tooltip">
+            <English>Red value for ambient color.</English>
+        </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointAmbientColor_DisplayName">
             <English>Lightpoint Ambient Color</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointAmbientColor_Tooltip">
             <English>Color of the ambient light around the lightpoint.\n\nArray [R,G,B] - Values: 0-1</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointColorBlue_DisplayName">
+            <English>Lightpoint Color - Blue</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointColorBlue_Tooltip">
+            <English>Blue value for lightpoint color.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointColorGreen_DisplayName">
+            <English>Lightpoint Color - Green</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointColorGreen_Tooltip">
+            <English>Green value for lightpoint color.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointColorRed_DisplayName">
+            <English>Lightpoint Color - Red</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointColorRed_Tooltip">
+            <English>Red value for lightpoint color.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointColor_DisplayName">
             <English>Lightpoint Color</English>
@@ -260,7 +1591,7 @@
             <English>Overall brightness of the lightpoint.\n\nNumber &gt; 0</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_ModuleDescription_Description">
-            <English>This module creates a lightpoint at the position that can be viewed, in real time, in 3DEN. Direction of the module as well as the pitch/yaw also are shown (lightcones). Delete by deleting the module mid-mission.</English>
+            <English>Creates a configurable light at the module position, with an optional flare and directional cone.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_Reminder">
             <English>Reminder: The Effect - Lightpoint Module is best seen when the scenario is set to a darker time of the day!</English>
@@ -329,7 +1660,7 @@
             <English>Size of the emitter over its lifetime.\n\nNumber &gt; 0</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectSmoke_ModuleDescription_Description">
-            <English>An updated version of BI's "Smoke" module. It now functions to preview what the smoke looks like in the editor. Delete the module mid-mission to stop the effect.</English>
+            <English>Creates a configurable smoke particle effect at the module position. Delete the module to stop the effect.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectSmoke_ParticleDensity_DisplayName">
             <English>Particle Density</English>
@@ -389,7 +1720,7 @@
             <English>Enable/Disable Gun Lights</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEnableDisableGunLights_ModuleDescription_Description">
-            <English>A module that changes the flashlight On/Off state of the unit's group. Affects player units as well.</English>
+            <English>Sets the flashlight state of synchronized infantry.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEnableDisableGunLights_State_DisplayName">
             <English>State</English>
@@ -406,6 +1737,48 @@
         <Key ID="STR_MEH_Modules_ModuleEnableDisableGunLights_State_Values_Auto_Name">
             <English>Auto</English>
         </Key>
+        <Key ID="STR_MEH_Modules_ModuleFadeScreen_Color_DisplayName">
+            <English>Color</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleFadeScreen_Color_Tooltip">
+            <English>Color of the fade</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleFadeScreen_Color_Values_Black_Name">
+            <English>Black</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleFadeScreen_Color_Values_White_Name">
+            <English>White</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleFadeScreen_DisplayName">
+            <English>Fade Screen</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleFadeScreen_Duration_DisplayName">
+            <English>Fade Duration (s)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleFadeScreen_Duration_Tooltip">
+            <English>How long it takes for the screen to fade</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleFadeScreen_InOut_DisplayName">
+            <English>In/Out</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleFadeScreen_InOut_Tooltip">
+            <English>Is the module going to fade in, or fade out?</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleFadeScreen_InOut_Values_In_Name">
+            <English>In</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleFadeScreen_InOut_Values_Out_Name">
+            <English>Out</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleFadeScreen_ModuleDescription_Description">
+            <English>Fades a player screen to or from a chosen color.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleHealingArea_ACEWarning">
+            <English>ACE Medical has been detected. The healing area module is not currently implimenting ACE medical. It only heals based on Vanilla Arma 3.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleHealingArea_ACEWarningTitle">
+            <English>Modules Enhanced - ACE Medical Detected</English>
+        </Key>
         <Key ID="STR_MEH_Modules_ModuleHealingArea_Affected_DisplayName">
             <English>Affected Units</English>
         </Key>
@@ -418,14 +1791,523 @@
         <Key ID="STR_MEH_Modules_ModuleHealingArea_DisplayName">
             <English>Healing Area</English>
         </Key>
+        <Key ID="STR_MEH_Modules_ModuleHealingArea_MarkerText">
+            <English>Healing Area</English>
+            <Czech>Léčebná oblast</Czech>
+            <French>Zone de soins</French>
+            <Spanish>Zona de curación</Spanish>
+            <Italian>Area di cura</Italian>
+            <Polish>Strefa leczenia</Polish>
+            <Portuguese>Área de cura</Portuguese>
+            <Russian>Зона лечения</Russian>
+            <German>Heilbereich</German>
+            <Korean>치료 구역</Korean>
+            <Japanese>治療エリア</Japanese>
+            <Chinese>治療區域</Chinese>
+            <Chinesesimp>治疗区域</Chinesesimp>
+            <Turkish>İyileştirme Alanı</Turkish>
+        </Key>
         <Key ID="STR_MEH_Modules_ModuleHealingArea_ModuleDescription_Description">
-            <English>This module creates a healing area in game. Every second, affected units are healed by given percent. Does not work if ACE is enabled.</English>
+            <English>Heals infantry inside the area once per second at the chosen rate. Optional map and 3D markers show the area. Does not integrate with ACE Medical.</English>
+            <Czech>Jednou za sekundu léčí pěchotu v oblasti zvolenou rychlostí. Volitelné značky na mapě a ve 3D zobrazují oblast. Nepodporuje ACE Medical.</Czech>
+            <French>Soigne l'infanterie dans la zone chaque seconde à la vitesse choisie. Des marqueurs facultatifs affichent la zone sur la carte et en 3D. Ne prend pas en charge ACE Medical.</French>
+            <Spanish>Cura a la infantería dentro de la zona cada segundo a la velocidad elegida. Los marcadores opcionales muestran la zona en el mapa y en 3D. No se integra con ACE Medical.</Spanish>
+            <Italian>Cura la fanteria nell'area ogni secondo alla velocità scelta. Gli indicatori facoltativi mostrano l'area sulla mappa e in 3D. Non si integra con ACE Medical.</Italian>
+            <Polish>Leczy piechotę w obszarze co sekundę z wybraną szybkością. Opcjonalne znaczniki pokazują obszar na mapie i w 3D. Nie współpracuje z ACE Medical.</Polish>
+            <Portuguese>Cura a infantaria dentro da área a cada segundo na taxa escolhida. Marcadores opcionais mostram a área no mapa e em 3D. Não se integra ao ACE Medical.</Portuguese>
+            <Russian>Раз в секунду лечит пехоту в области с выбранной скоростью. Дополнительные маркеры показывают область на карте и в 3D. Не интегрируется с ACE Medical.</Russian>
+            <German>Heilt Infanterie im Bereich einmal pro Sekunde mit der gewählten Rate. Optionale Markierungen zeigen den Bereich auf der Karte und in 3D. Keine Integration mit ACE Medical.</German>
+            <Korean>구역 안의 보병을 선택한 비율로 초당 한 번 치료합니다. 선택적 지도 및 3D 마커로 구역을 표시합니다. ACE Medical과 연동되지 않습니다.</Korean>
+            <Japanese>エリア内の歩兵を指定した割合で毎秒回復します。任意のマップ・3Dマーカーで範囲を表示できます。ACE Medicalとは連携しません。</Japanese>
+            <Chinese>以選定的速率每秒治療區域內的步兵。可選擇用地圖和 3D 標記顯示區域。不與 ACE Medical 整合。</Chinese>
+            <Chinesesimp>以选定的速率每秒治疗区域内的步兵。可选择用地图和 3D 标记显示区域。不与 ACE Medical 集成。</Chinesesimp>
+            <Turkish>Alandaki piyadeyi seçilen hızda saniyede bir iyileştirir. İsteğe bağlı harita ve 3D işaretçileri alanı gösterir. ACE Medical ile entegre değildir.</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleHealingArea_Ok">
+            <English>Ok</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleHealingArea_Rate_DisplayName">
             <English>Healing Rate</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleHealingArea_Rate_Tooltip">
             <English>Healing percent per second.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleHealingArea_ShowArea3D_DisplayName">
+            <English>Show Area in 3D</English>
+            <Czech>Zobrazit oblast ve 3D</Czech>
+            <French>Afficher la zone en 3D</French>
+            <Spanish>Mostrar zona en 3D</Spanish>
+            <Italian>Mostra l'area in 3D</Italian>
+            <Polish>Pokaż obszar w 3D</Polish>
+            <Portuguese>Mostrar área em 3D</Portuguese>
+            <Russian>Показать зону в 3D</Russian>
+            <German>Bereich in 3D anzeigen</German>
+            <Korean>3D로 구역 표시</Korean>
+            <Japanese>エリアを3D表示</Japanese>
+            <Chinese>以 3D 顯示區域</Chinese>
+            <Chinesesimp>以 3D 显示区域</Chinesesimp>
+            <Turkish>Alanı 3D Göster</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleHealingArea_ShowArea3D_Tooltip">
+            <English>Show the healing area's boundary in the game world.</English>
+            <Czech>Zobrazí hranici léčebné oblasti ve světě hry.</Czech>
+            <French>Affiche la limite de la zone de soins dans le jeu.</French>
+            <Spanish>Muestra el límite de la zona de curación en el juego.</Spanish>
+            <Italian>Mostra il confine dell'area di cura nel mondo di gioco.</Italian>
+            <Polish>Wyświetla granicę strefy leczenia w świecie gry.</Polish>
+            <Portuguese>Mostra o limite da área de cura no mundo do jogo.</Portuguese>
+            <Russian>Показывает границу зоны лечения в игровом мире.</Russian>
+            <German>Zeigt die Grenze des Heilbereichs in der Spielwelt an.</German>
+            <Korean>게임 세계에서 치료 구역의 경계를 표시합니다.</Korean>
+            <Japanese>ゲーム内に治療エリアの境界を表示します。</Japanese>
+            <Chinese>在遊戲世界中顯示治療區域的邊界。</Chinese>
+            <Chinesesimp>在游戏世界中显示治疗区域的边界。</Chinesesimp>
+            <Turkish>İyileştirme alanının sınırını oyun dünyasında gösterir.</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleHealingArea_ShowAreaMarker_DisplayName">
+            <English>Show Area Marker</English>
+            <Czech>Zobrazit značku oblasti</Czech>
+            <French>Afficher le marqueur de zone</French>
+            <Spanish>Mostrar marcador de zona</Spanish>
+            <Italian>Mostra indicatore dell'area</Italian>
+            <Polish>Pokaż znacznik obszaru</Polish>
+            <Portuguese>Mostrar marcador da área</Portuguese>
+            <Russian>Показать маркер зоны</Russian>
+            <German>Bereichsmarkierung anzeigen</German>
+            <Korean>구역 마커 표시</Korean>
+            <Japanese>エリアマーカーを表示</Japanese>
+            <Chinese>顯示區域標記</Chinese>
+            <Chinesesimp>显示区域标记</Chinesesimp>
+            <Turkish>Alan İşaretçisini Göster</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleHealingArea_ShowAreaMarker_Tooltip">
+            <English>Show the healing area on the map.</English>
+            <Czech>Zobrazí léčebnou oblast na mapě.</Czech>
+            <French>Affiche la zone de soins sur la carte.</French>
+            <Spanish>Muestra la zona de curación en el mapa.</Spanish>
+            <Italian>Mostra l'area di cura sulla mappa.</Italian>
+            <Polish>Wyświetla strefę leczenia na mapie.</Polish>
+            <Portuguese>Mostra a área de cura no mapa.</Portuguese>
+            <Russian>Показывает зону лечения на карте.</Russian>
+            <German>Zeigt den Heilbereich auf der Karte an.</German>
+            <Korean>지도에 치료 구역을 표시합니다.</Korean>
+            <Japanese>マップ上に治療エリアを表示します。</Japanese>
+            <Chinese>在地圖上顯示治療區域。</Chinese>
+            <Chinesesimp>在地图上显示治疗区域。</Chinesesimp>
+            <Turkish>İyileştirme alanını haritada gösterir.</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_DeactivationRadius_DisplayName">
+            <English>Deactivation Radius</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_DeactivationRadius_Tooltip">
+            <English>Radius (m) that a unit from a different side must be from the spawner center in order to deactivate the spawner.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_DisplayName">
+            <English>Infantry Spawner</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_Expression_DisplayName">
+            <English>Expression</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_Expression_Tooltip">
+            <English>Code to execute on each group that is spawned. Passed arguments are:\n[0: Group, 1: Waypoints]</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_ModuleDescription_Description">
+            <English>Spawns infantry squads up to the configured limit. Respawn tickets, nearby enemies, and selected behavior control spawning.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_RespawnTickets_DisplayName">
+            <English>Respawn Tickets</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_RespawnTickets_Tooltip">
+            <English>Number of respawns the module will perform before shutting down. This is a total unit amount, not a respawn instance amount.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_Side_DisplayName">
+            <English>Side</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_Side_Tooltip">
+            <English>Side of the spawned units</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_Side_Values_Civilian_Name">
+            <English>CIVILIAN</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_Side_Values_East_Name">
+            <English>OPFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_Side_Values_Independent_Name">
+            <English>INDEPENDENT</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_Side_Values_West_Name">
+            <English>BLUFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_UnitLimit_DisplayName">
+            <English>Unit Limit</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_UnitLimit_Tooltip">
+            <English>Maximum amount of units this spawner creates. Will wait to spawn more if there are alive units greater than or equal to this value.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_UnitLogic_DisplayName">
+            <English>Unit Logic</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_UnitLogic_Tooltip">
+            <English>Logic that units perform upon spawning.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_UnitLogic_Values_Garrison_Name">
+            <English>Garrison</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_UnitLogic_Values_None_Name">
+            <English>None</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_UnitLogic_Values_PatrolPosition_Name">
+            <English>Patrol</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_UnitLogic_Values_UseConnectedWPModules_Name">
+            <English>Use Connected WP Modules</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_UnitRespawnTime_DisplayName">
+            <English>Unit Respawn Time</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_UnitRespawnTime_Tooltip">
+            <English>Time until module spawns units.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_UnitsPerSquad_DisplayName">
+            <English>Units Per Squad</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_UnitsPerSquad_Tooltip">
+            <English>Number of units per squad.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_Units_DisplayName">
+            <English>Units</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_Units_Tooltip">
+            <English>Array of units available to pick from. Increase unit selection weight by adding additional of the same type.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_WaitForFullSquad_DisplayName">
+            <English>Wait For Full Squad</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInfantrySpawner_WaitForFullSquad_Tooltip">
+            <English>Waits for the available unit limit to reach a point where a full squad can be spawned at once. Otherwise, it will continue to trickle in units as there are available slots.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontColor_DisplayName">
+            <English>Additional Font Color</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontColor_Tooltip">
+            <English>Color of the third line of the cinematic.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontColor_Values_Black_Name">
+            <English>Black</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontColor_Values_Blue_Name">
+            <English>Blue</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontColor_Values_Blufor_Name">
+            <English>BLUFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontColor_Values_Civilian_Name">
+            <English>Civilian</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontColor_Values_Green_Name">
+            <English>Green</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontColor_Values_Independent_Name">
+            <English>Independent</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontColor_Values_Opfor_Name">
+            <English>OPFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontColor_Values_Orange_Name">
+            <English>Orange</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontColor_Values_Purple_Name">
+            <English>Purple</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontColor_Values_Red_Name">
+            <English>Red</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontColor_Values_Unknown_Name">
+            <English>Unknown</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontColor_Values_White_Name">
+            <English>White</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontColor_Values_Yellow_Name">
+            <English>Yellow</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontSize_DisplayName">
+            <English>Additional Font Size</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFontSize_Tooltip">
+            <English>Size of the third line of the cinematic.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFont_DisplayName">
+            <English>Additional Font</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_AdditionalFont_Tooltip">
+            <English>Font of the third line of the cinematic.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_Additional_DisplayName">
+            <English>Additional Line</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_Additional_Tooltip">
+            <English>Additional line in sequence</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_DisplayName">
+            <English>Intro Text</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_ModuleDescription_Description">
+            <English>Displays a formatted title, subtitle and additional intro text.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubTitle_DisplayName">
+            <English>Subtitle</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubTitle_Tooltip">
+            <English>Second line in sequence</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontColor_DisplayName">
+            <English>Subtitle Font Color</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontColor_Tooltip">
+            <English>Color of the second line of the cinematic.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontColor_Values_Black_Name">
+            <English>Black</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontColor_Values_Blue_Name">
+            <English>Blue</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontColor_Values_Blufor_Name">
+            <English>BLUFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontColor_Values_Civilian_Name">
+            <English>Civilian</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontColor_Values_Green_Name">
+            <English>Green</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontColor_Values_Independent_Name">
+            <English>Independent</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontColor_Values_Opfor_Name">
+            <English>OPFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontColor_Values_Orange_Name">
+            <English>Orange</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontColor_Values_Purple_Name">
+            <English>Purple</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontColor_Values_Red_Name">
+            <English>Red</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontColor_Values_Unknown_Name">
+            <English>Unknown</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontColor_Values_White_Name">
+            <English>White</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontColor_Values_Yellow_Name">
+            <English>Yellow</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontSize_DisplayName">
+            <English>Subtitle Font Size</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFontSize_Tooltip">
+            <English>Size of the second line of the cinematic.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFont_DisplayName">
+            <English>Subtitle Font</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_SubtitleFont_Tooltip">
+            <English>Font of the second line of the cinematic.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontColor_DisplayName">
+            <English>Title Font Color</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontColor_Tooltip">
+            <English>Color of the first line of the cinematic.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontColor_Values_Black_Name">
+            <English>Black</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontColor_Values_Blue_Name">
+            <English>Blue</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontColor_Values_Blufor_Name">
+            <English>BLUFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontColor_Values_Civilian_Name">
+            <English>Civilian</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontColor_Values_Green_Name">
+            <English>Green</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontColor_Values_Independent_Name">
+            <English>Independent</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontColor_Values_Opfor_Name">
+            <English>OPFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontColor_Values_Orange_Name">
+            <English>Orange</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontColor_Values_Purple_Name">
+            <English>Purple</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontColor_Values_Red_Name">
+            <English>Red</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontColor_Values_Unknown_Name">
+            <English>Unknown</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontColor_Values_White_Name">
+            <English>White</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontColor_Values_Yellow_Name">
+            <English>Yellow</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontSize_DisplayName">
+            <English>Title Font Size</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFontSize_Tooltip">
+            <English>Size of the first line of the cinematic.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFont_DisplayName">
+            <English>Title Font</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_TitleFont_Tooltip">
+            <English>Font of the first line of the cinematic.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_Title_DisplayName">
+            <English>Title</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleIntroText_Title_Tooltip">
+            <English>First line in sequence</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInventorySync_AddEditorInventory_DisplayName">
+            <English>Include Editor Inventory</English>
+            <Czech>Zahrnout obsah z editoru</Czech>
+            <French>Inclure l'inventaire de l'éditeur</French>
+            <Spanish>Incluir inventario del editor</Spanish>
+            <Italian>Includi l'inventario dell'editor</Italian>
+            <Polish>Uwzględnij ekwipunek z edytora</Polish>
+            <Portuguese>Incluir inventário do editor</Portuguese>
+            <Russian>Учитывать инвентарь из редактора</Russian>
+            <German>Editor-Inventar übernehmen</German>
+            <Korean>편집기 인벤토리 포함</Korean>
+            <Japanese>エディターのインベントリを含める</Japanese>
+            <Chinese>包含編輯器物品欄</Chinese>
+            <Chinesesimp>包含编辑器物品栏</Chinesesimp>
+            <Turkish>Editördeki Envanteri Dahil Et</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInventorySync_AddEditorInventory_Tooltip">
+            <English>Merge the contents of synchronized crates into the saved inventory. If disabled, clear their contents before syncing.</English>
+            <Czech>Sloučí obsah propojených beden s uloženým inventářem. Při vypnutí se jejich obsah před synchronizací smaže.</Czech>
+            <French>Ajoute le contenu des caisses synchronisées à l'inventaire sauvegardé. Sinon, vide les caisses avant la synchronisation.</French>
+            <Spanish>Fusiona el contenido de las cajas sincronizadas con el inventario guardado. Si se desactiva, vacía las cajas antes de sincronizar.</Spanish>
+            <Italian>Unisce il contenuto delle casse sincronizzate all'inventario salvato. Se disattivato, svuota le casse prima della sincronizzazione.</Italian>
+            <Polish>Łączy zawartość zsynchronizowanych skrzyń z zapisanym ekwipunkiem. Po wyłączeniu opróżnia skrzynie przed synchronizacją.</Polish>
+            <Portuguese>Adiciona o conteúdo das caixas sincronizadas ao inventário salvo. Se desativado, esvazia as caixas antes de sincronizar.</Portuguese>
+            <Russian>Добавляет содержимое синхронизированных ящиков к сохранённому инвентарю. Если выключено, очищает ящики перед синхронизацией.</Russian>
+            <German>Fügt den Inhalt synchronisierter Kisten dem gespeicherten Inventar hinzu. Andernfalls werden die Kisten vor der Synchronisierung geleert.</German>
+            <Korean>동기화된 상자의 내용물을 저장된 인벤토리에 합칩니다. 끄면 동기화 전에 상자를 비웁니다.</Korean>
+            <Japanese>同期した箱の中身を保存済みインベントリに追加します。無効の場合、同期前に箱を空にします。</Japanese>
+            <Chinese>將同步箱子的內容合併至已儲存的物品欄。停用時，會在同步前清空箱子。</Chinese>
+            <Chinesesimp>将同步箱子的内容合并到已保存的物品栏。停用时，会在同步前清空箱子。</Chinesesimp>
+            <Turkish>Bağlı sandıkların içeriğini kayıtlı envantere ekler. Devre dışıysa sandıkları eşitlemeden önce boşaltır.</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInventorySync_ClearIdentifier_DisplayName">
+            <English>Clear Saved Inventory</English>
+            <Czech>Smazat uložený inventář</Czech>
+            <French>Effacer l'inventaire sauvegardé</French>
+            <Spanish>Borrar inventario guardado</Spanish>
+            <Italian>Cancella l'inventario salvato</Italian>
+            <Polish>Wyczyść zapisany ekwipunek</Polish>
+            <Portuguese>Limpar inventário salvo</Portuguese>
+            <Russian>Очистить сохранённый инвентарь</Russian>
+            <German>Gespeichertes Inventar löschen</German>
+            <Korean>저장된 인벤토리 초기화</Korean>
+            <Japanese>保存済みインベントリを消去</Japanese>
+            <Chinese>清除已儲存物品欄</Chinese>
+            <Chinesesimp>清除已保存的物品栏</Chinesesimp>
+            <Turkish>Kayıtlı Envanteri Temizle</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInventorySync_ClearIdentifier_Tooltip">
+            <English>Clear the saved inventory for this identifier when the mission starts.</English>
+            <Czech>Při spuštění mise smaže uložený inventář pro tento identifikátor.</Czech>
+            <French>Efface l'inventaire sauvegardé de cet identifiant au début de la mission.</French>
+            <Spanish>Borra el inventario guardado de este identificador al comenzar la misión.</Spanish>
+            <Italian>Cancella l'inventario salvato per questo identificatore all'inizio della missione.</Italian>
+            <Polish>Usuwa zapisany ekwipunek tego identyfikatora na początku misji.</Polish>
+            <Portuguese>Limpa o inventário salvo deste identificador no início da missão.</Portuguese>
+            <Russian>Очищает сохранённый инвентарь этого идентификатора при запуске миссии.</Russian>
+            <German>Löscht das gespeicherte Inventar dieser Kennung beim Missionsstart.</German>
+            <Korean>임무 시작 시 이 식별자의 저장된 인벤토리를 지웁니다.</Korean>
+            <Japanese>ミッション開始時にこの識別子の保存済みインベントリを消去します。</Japanese>
+            <Chinese>任務開始時清除這個識別子的已儲存物品欄。</Chinese>
+            <Chinesesimp>任务开始时清除这个标识符的已保存物品栏。</Chinesesimp>
+            <Turkish>Görev başladığında bu tanımlayıcının kayıtlı envanterini temizler.</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInventorySync_DisplayName">
+            <English>Inventory Sync</English>
+            <Czech>Synchronizace inventáře</Czech>
+            <French>Synchronisation d'inventaire</French>
+            <Spanish>Sincronización de inventario</Spanish>
+            <Italian>Sincronizzazione inventario</Italian>
+            <Polish>Synchronizacja ekwipunku</Polish>
+            <Portuguese>Sincronização de inventário</Portuguese>
+            <Russian>Синхронизация инвентаря</Russian>
+            <German>Inventarsynchronisierung</German>
+            <Korean>인벤토리 동기화</Korean>
+            <Japanese>インベントリ同期</Japanese>
+            <Chinese>物品欄同步</Chinese>
+            <Chinesesimp>物品栏同步</Chinesesimp>
+            <Turkish>Envanter Eşitleme</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInventorySync_Identifier_DisplayName">
+            <English>Unique Identifier</English>
+            <Czech>Jedinečný identifikátor</Czech>
+            <French>Identifiant unique</French>
+            <Spanish>Identificador único</Spanish>
+            <Italian>Identificatore univoco</Italian>
+            <Polish>Unikalny identyfikator</Polish>
+            <Portuguese>Identificador único</Portuguese>
+            <Russian>Уникальный идентификатор</Russian>
+            <German>Eindeutige Kennung</German>
+            <Korean>고유 식별자</Korean>
+            <Japanese>一意の識別子</Japanese>
+            <Chinese>唯一識別子</Chinese>
+            <Chinesesimp>唯一标识符</Chinesesimp>
+            <Turkish>Benzersiz Tanımlayıcı</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInventorySync_Identifier_Tooltip">
+            <English>Crates with the same identifier share an inventory. Identifiers are case-sensitive.</English>
+            <Czech>Bedny se stejným identifikátorem sdílejí inventář. Rozlišují se velká a malá písmena.</Czech>
+            <French>Les caisses ayant le même identifiant partagent un inventaire. La casse est prise en compte.</French>
+            <Spanish>Las cajas con el mismo identificador comparten inventario. Se distinguen mayúsculas y minúsculas.</Spanish>
+            <Italian>Le casse con lo stesso identificatore condividono un inventario. Maiuscole e minuscole sono distinte.</Italian>
+            <Polish>Skrzynie z tym samym identyfikatorem współdzielą ekwipunek. Wielkość liter ma znaczenie.</Polish>
+            <Portuguese>Caixas com o mesmo identificador compartilham um inventário. Maiúsculas e minúsculas são diferenciadas.</Portuguese>
+            <Russian>Ящики с одинаковым идентификатором используют общий инвентарь. Регистр букв имеет значение.</Russian>
+            <German>Kisten mit derselben Kennung teilen sich ein Inventar. Groß- und Kleinschreibung wird unterschieden.</German>
+            <Korean>같은 식별자의 상자는 인벤토리를 공유합니다. 대소문자를 구분합니다.</Korean>
+            <Japanese>同じ識別子の箱はインベントリを共有します。大文字と小文字は区別されます。</Japanese>
+            <Chinese>具有相同識別子的箱子共用物品欄。識別子區分大小寫。</Chinese>
+            <Chinesesimp>具有相同标识符的箱子共享物品栏。标识符区分大小写。</Chinesesimp>
+            <Turkish>Aynı tanımlayıcıya sahip sandıklar bir envanteri paylaşır. Büyük/küçük harf ayrımı yapılır.</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleInventorySync_ModuleDescription_Description">
+            <English>Synchronizes cargo between linked crates and saves it on the server. Use the same identifier to share an inventory; clearing or adding items in one crate updates the others.</English>
+            <Czech>Synchronizuje obsah propojených beden a ukládá jej na serveru. Bedny se stejným identifikátorem sdílejí inventář; změny v jedné se projeví v ostatních.</Czech>
+            <French>Synchronise le contenu des caisses liées et le sauvegarde sur le serveur. Les caisses ayant le même identifiant partagent un inventaire et répercutent les changements.</French>
+            <Spanish>Sincroniza el contenido de las cajas vinculadas y lo guarda en el servidor. Las cajas con el mismo identificador comparten inventario y reflejan los cambios.</Spanish>
+            <Italian>Sincronizza il contenuto delle casse collegate e lo salva sul server. Le casse con lo stesso identificatore condividono l'inventario e le modifiche.</Italian>
+            <Polish>Synchronizuje zawartość połączonych skrzyń i zapisuje ją na serwerze. Skrzynie z tym samym identyfikatorem współdzielą ekwipunek i jego zmiany.</Polish>
+            <Portuguese>Sincroniza o conteúdo das caixas vinculadas e o salva no servidor. Caixas com o mesmo identificador compartilham o inventário e suas alterações.</Portuguese>
+            <Russian>Синхронизирует содержимое связанных ящиков и сохраняет его на сервере. Ящики с одним идентификатором используют общий инвентарь и отражают изменения.</Russian>
+            <German>Synchronisiert den Inhalt verbundener Kisten und speichert ihn auf dem Server. Kisten mit derselben Kennung teilen ein Inventar und übernehmen Änderungen.</German>
+            <Korean>연결된 상자의 내용물을 동기화하고 서버에 저장합니다. 같은 식별자의 상자는 인벤토리를 공유하며 변경 사항이 서로 반영됩니다.</Korean>
+            <Japanese>接続された箱の中身を同期し、サーバーに保存します。同じ識別子の箱はインベントリを共有し、変更が反映されます。</Japanese>
+            <Chinese>同步已連結箱子的內容並儲存在伺服器上。具有相同識別子的箱子共用物品欄，變更會同步至其他箱子。</Chinese>
+            <Chinesesimp>同步已连接箱子的内容并保存在服务器上。具有相同标识符的箱子共享物品栏，更改会同步到其他箱子。</Chinesesimp>
+            <Turkish>Bağlı sandıkların içeriğini eşitler ve sunucuda kaydeder. Aynı tanımlayıcıya sahip sandıklar bir envanteri paylaşır; değişiklikler diğerlerine yansır.</Turkish>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleLightningStorm_AreaDamage_DisplayName">
             <English>Damage Area</English>
@@ -437,7 +2319,7 @@
             <English>Lightning Storm</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleLightningStorm_ModuleDescription_Description">
-            <English>Module that creates a lightning storm in the designated area.</English>
+            <English>Creates repeated lightning strikes in the module area at the configured interval.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleLightningStorm_StrikeRandomness_DisplayName">
             <English>Strike Randomness</English>
@@ -460,8 +2342,40 @@
         <Key ID="STR_MEH_Modules_ModuleMPSync_MinPlayers_Tooltip">
             <English>Minimum players to start the game.</English>
         </Key>
+        <Key ID="STR_MEH_Modules_ModuleMPSync_MissionStarting">
+            <English>Mission starting...</English>
+            <Czech>Mise začíná...</Czech>
+            <French>Début de la mission...</French>
+            <Spanish>La misión comienza...</Spanish>
+            <Italian>La missione sta iniziando...</Italian>
+            <Polish>Misja się rozpoczyna...</Polish>
+            <Portuguese>A missão está começando...</Portuguese>
+            <Russian>Миссия начинается...</Russian>
+            <German>Mission beginnt...</German>
+            <Korean>임무를 시작합니다...</Korean>
+            <Japanese>ミッション開始...</Japanese>
+            <Chinese>任務即將開始……</Chinese>
+            <Chinesesimp>任务即将开始……</Chinesesimp>
+            <Turkish>Görev başlıyor...</Turkish>
+        </Key>
         <Key ID="STR_MEH_Modules_ModuleMPSync_ModuleDescription_Description">
-            <English>The Multiplayer Sync module disables players until the required player count is loaded and spawned. This is so any scripted elements can be experienced by all players, no matter their load times.</English>
+            <English>Holds multiplayer players until the required count has spawned or the timeout expires, then sets a mission variable.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMPSync_MultiplayerOnly">
+            <English>Multiplayer Sync is not available in single-player missions.</English>
+            <Czech>Synchronizace hráčů není dostupná v misích pro jednoho hráče.</Czech>
+            <French>La synchronisation multijoueur n'est pas disponible en mission solo.</French>
+            <Spanish>La sincronización multijugador no está disponible en misiones individuales.</Spanish>
+            <Italian>La sincronizzazione multigiocatore non è disponibile nelle missioni per giocatore singolo.</Italian>
+            <Polish>Synchronizacja graczy nie jest dostępna w misjach jednoosobowych.</Polish>
+            <Portuguese>A sincronização multijogador não está disponível em missões solo.</Portuguese>
+            <Russian>Синхронизация игроков недоступна в одиночных миссиях.</Russian>
+            <German>Die Mehrspieler-Synchronisierung ist in Einzelspieler-Missionen nicht verfügbar.</German>
+            <Korean>멀티플레이 동기화는 싱글플레이 임무에서 사용할 수 없습니다.</Korean>
+            <Japanese>マルチプレイ同期はシングルプレイのミッションでは使用できません。</Japanese>
+            <Chinese>多人同步功能無法用於單人任務。</Chinese>
+            <Chinesesimp>多人同步功能无法用于单人任务。</Chinesesimp>
+            <Turkish>Çok oyunculu eşitleme tek oyunculu görevlerde kullanılamaz.</Turkish>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleMPSync_Timeout_DisplayName">
             <English>Timeout</English>
@@ -475,6 +2389,110 @@
         <Key ID="STR_MEH_Modules_ModuleMPSync_VariableToPass_Tooltip">
             <English>The variable to set TRUE when sync is complete. Use this variable to start your mission scripts.\n\nExample:\n\nwaitUntil { myVariable }</English>
         </Key>
+        <Key ID="STR_MEH_Modules_ModuleMPSync_WaitingForPlayers">
+            <English>Modules Enhanced: Waiting for players...</English>
+            <Czech>Modules Enhanced: Čeká se na hráče...</Czech>
+            <French>Modules Enhanced : en attente des joueurs...</French>
+            <Spanish>Modules Enhanced: esperando a los jugadores...</Spanish>
+            <Italian>Modules Enhanced: in attesa dei giocatori...</Italian>
+            <Polish>Modules Enhanced: oczekiwanie na graczy...</Polish>
+            <Portuguese>Modules Enhanced: aguardando jogadores...</Portuguese>
+            <Russian>Modules Enhanced: ожидание игроков...</Russian>
+            <German>Modules Enhanced: Warten auf Spieler...</German>
+            <Korean>Modules Enhanced: 플레이어를 기다리는 중...</Korean>
+            <Japanese>Modules Enhanced: プレイヤーを待機中...</Japanese>
+            <Chinese>Modules Enhanced：等待玩家……</Chinese>
+            <Chinesesimp>Modules Enhanced：等待玩家……</Chinesesimp>
+            <Turkish>Modules Enhanced: Oyuncular bekleniyor...</Turkish>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationAdd_DisplayName">
+            <English>(DEV) Map Animation: Add</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationAdd_Expression_DisplayName">
+            <English>Expression</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationAdd_Expression_Tooltip">
+            <English>Code to execute when this animation starts.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationAdd_ModuleDescription_Description">
+            <English>Defines one step in a map-animation chain. Link steps after Map Animation Start; this module does not start a sequence by itself.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationAdd_TimeUntilStart_DisplayName">
+            <English>Animation Start Delay Time</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationAdd_TimeUntilStart_Tooltip">
+            <English>The elapsed time from when the previous Map Animation Add module begins running until this particular animation is triggered.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationAdd_Time_DisplayName">
+            <English>Animation Time</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationAdd_Time_Tooltip">
+            <English>Time it takes to complete animation.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationAdd_Zoom_DisplayName">
+            <English>Zoom</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationAdd_Zoom_Tooltip">
+            <English>Zoom of the map. Higher number means more zoomed out.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationStart_AffectedUnits_DisplayName">
+            <English>Affected Units</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationStart_AffectedUnits_Tooltip">
+            <English>Side or synced units to apply the map animation series to.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationStart_AffectedUnits_Values_Civilian_Name">
+            <English>Civilian</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationStart_AffectedUnits_Values_East_Name">
+            <English>OPFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationStart_AffectedUnits_Values_Everyone_Name">
+            <English>Everyone</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationStart_AffectedUnits_Values_Independent_Name">
+            <English>Independent</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationStart_AffectedUnits_Values_SyncedUnits_Name">
+            <English>Synced Units</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationStart_AffectedUnits_Values_West_Name">
+            <English>BLUFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationStart_DisplayName">
+            <English>(DEV) Map Animation: Start</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationStart_FinalDelay_DisplayName">
+            <English>Final Delay</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationStart_FinalDelay_Tooltip">
+            <English>Delay to keep map open after all animations have finished. Suggested to take &#x27;Time Until Start&#x27; value from last animation and add your delay to that for a final value.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationStart_Force_DisplayName">
+            <English>Forced</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationStart_Force_Tooltip">
+            <English>Forces the viewers to enter the map and disables movement on map and menus. Can cause a permanent map lock if you don&#x27;t set up the modules right. Suggested to use when you absolutely know your setup works and is reliable.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationStart_ModuleDescription_Description">
+            <English>Starts a map-animation sequence using linked Map Animation Add steps. Test the chain before enabling forced mode.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleMapAnimationStart_TooManyConnections">
+            <English>Map animation %1: too many connections. Connect only the preceding and following modules.</English>
+            <Czech>Animace mapy %1: příliš mnoho propojení. Propojte pouze předchozí a následující modul.</Czech>
+            <French>Animation de carte %1 : trop de connexions. Liez uniquement les modules précédent et suivant.</French>
+            <Spanish>Animación de mapa %1: demasiadas conexiones. Vincula solo los módulos anterior y siguiente.</Spanish>
+            <Italian>Animazione mappa %1: troppi collegamenti. Collega solo i moduli precedente e successivo.</Italian>
+            <Polish>Animacja mapy %1: zbyt wiele połączeń. Połącz tylko poprzedni i następny moduł.</Polish>
+            <Portuguese>Animação do mapa %1: conexões demais. Vincule apenas os módulos anterior e seguinte.</Portuguese>
+            <Russian>Анимация карты %1: слишком много связей. Подключите только предыдущий и следующий модули.</Russian>
+            <German>Kartenanimation %1: zu viele Verbindungen. Verbinde nur das vorherige und das nächste Modul.</German>
+            <Korean>지도 애니메이션 %1: 연결이 너무 많습니다. 이전 및 다음 모듈만 연결하세요.</Korean>
+            <Japanese>マップアニメーション%1: 接続が多すぎます。前後のモジュールのみ接続してください。</Japanese>
+            <Chinese>地圖動畫 %1：連結過多。只連結前一個與後一個模組。</Chinese>
+            <Chinesesimp>地图动画 %1：连接过多。只连接前一个和后一个模块。</Chinesesimp>
+            <Turkish>Harita animasyonu %1: Çok fazla bağlantı var. Yalnızca önceki ve sonraki modülü bağlayın.</Turkish>
+        </Key>
         <Key ID="STR_MEH_Modules_ModuleMoveOnCombat_Delay_DisplayName">
             <English>Movement Delay</English>
         </Key>
@@ -485,7 +2503,49 @@
             <English>Move On Combat</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleMoveOnCombat_ModuleDescription_Description">
-            <English>A module that instructs units to remain in their designated positions until combat initiates.&lt;br/&gt;&lt;br/&gt;Sync one or more groups to this module.</English>
+            <English>Changes the behavior of synchronized infantry when they enter combat.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleParadropTroopTransport_Action">
+            <English>Paradrop</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleParadropTroopTransport_ChuteOpenHeight_DisplayName">
+            <English>Chute Open Height (AGL)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleParadropTroopTransport_ChuteOpenHeight_Tooltip">
+            <English>Sets what height the chute opens AGL.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleParadropTroopTransport_ChuteType_DisplayName">
+            <English>Chute Type</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleParadropTroopTransport_ChuteType_Tooltip">
+            <English>Sets the type of chute used in the paradrop.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleParadropTroopTransport_ChuteType_Values_NonSteerable_Name">
+            <English>Non-Steerable Parachute</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleParadropTroopTransport_ChuteType_Values_Steerable_Name">
+            <English>Steerable Parachute</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleParadropTroopTransport_DisplayName">
+            <English>Create Paradrop Troop Transport</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleParadropTroopTransport_ModuleDescription_Description">
+            <English>Adds a safe paradrop action to a synchronized aircraft.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleParadropTroopTransport_TrailingSmoke_DisplayName">
+            <English>Trailing Smoke</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleParadropTroopTransport_TrailingSmoke_Tooltip">
+            <English>Options for trailing smoke.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleParadropTroopTransport_TrailingSmoke_Values_AllUnits_Name">
+            <English>All Units In Group</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleParadropTroopTransport_TrailingSmoke_Values_None_Name">
+            <English>None</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleParadropTroopTransport_TrailingSmoke_Values_SquadLeader_Name">
+            <English>Squad Leader Only</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleParadropVehicle_CreateCrew_DisplayName">
             <English>Create Crew</English>
@@ -518,7 +2578,7 @@
             <English>Code to pass to the object after its creation in scheduled space (spawned). Passed arguments are:\n[0: Vehicle - Object, 1: Crew - Group]</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleParadropVehicle_ModuleDescription_Description">
-            <English>A module that will paradrop a vehicle or crate.</English>
+            <English>Spawns a vehicle or supply crate into a parachute drop.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleParadropVehicle_ParachuteHeight_DisplayName">
             <English>Parachute Deployment Height</English>
@@ -548,7 +2608,7 @@
             <English>Register Teleporter</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleRegisterTeleporter_ModuleDescription_Description">
-            <English>Registers the synchronized object to the teleporter pool. Activates the teleporter system if it has not been activated yet. Synchronized objects can be static, or vehicle.</English>
+            <English>Registers an object as a teleporter endpoint for a selected side.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleRegisterTeleporter_Name_DisplayName">
             <English>Name</English>
@@ -580,6 +2640,33 @@
         <Key ID="STR_MEH_Modules_ModuleRegisterTeleporter_TravelTime_Tooltip">
             <English>Time in seconds of how long it takes to reach this destination.\n-1 to calculate based on distance\nNumber &gt;= 0</English>
         </Key>
+        <Key ID="STR_MEH_Modules_ModuleSpawnerWP_Chance_DisplayName">
+            <English>Branch Chance</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleSpawnerWP_Chance_Tooltip">
+            <English>Relative weight (0-100) when multiple waypoints are connected to the previous module. For example, 75 and 25 give a 75% / 25% split. Zero excludes this branch.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleSpawnerWP_DisplayName">
+            <English>Spawner Waypoint</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleSpawnerWP_ModuleDescription_Description">
+            <English>Defines a waypoint node for Infantry Spawner routes. Link nodes in order; branch weights choose the next destination.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleSpawnerWP_WaypointType_DisplayName">
+            <English>Waypoint Type</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleSpawnerWP_WaypointType_Tooltip">
+            <English>Type of waypoint to create for spawner group.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleSpawnerWP_WaypointType_Values_Move_Name">
+            <English>MOVE</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleSpawnerWP_WaypointType_Values_SAD_Name">
+            <English>SEEK AND DESTROY</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleSpawnerWP_WaypointType_Values_Sentry_Name">
+            <English>SENTRY</English>
+        </Key>
         <Key ID="STR_MEH_Modules_ModuleSpeedLimiter_AffectAI_DisplayName">
             <English>Affect AI</English>
         </Key>
@@ -596,7 +2683,7 @@
             <English>Speed Limiter</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleSpeedLimiter_ModuleDescription_Description">
-            <English>A module that limits the speeds of connected vehicles for either all players, all AI, or both.</English>
+            <English>Limits speed on synchronized ground, sea or air vehicles.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleSpeedLimiter_Speed_DisplayName">
             <English>Speed</English>
@@ -650,13 +2737,25 @@
             <English>Classname of CfgAmmo explosive. If using a grenade, the grenade fuse will have to burn before explosion (not instant).</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleTrapInventory_ModuleDescription_Description">
-            <English>This module causes inventories to have an explosive surprise. Can be used on crates, vehicles, units (armed when they die), etc</English>
+            <English>Arms synchronized inventories to detonate when accessed.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleTrapInventory_Persist_DisplayName">
             <English>Persist After Opening</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleTrapInventory_Persist_tooltip">
             <English>Does not remove the trap upon a successful opening of the inventory. Does not apply to disabled inventories.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleFuelCoef_Coef_DisplayName">
+            <English>Fuel Consumption Coefficient</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleFuelCoef_Coef_Tooltip">
+            <English>Values larger than 1 increase fuel consumption. Values between 0 and 1 decrease fuel consumption. 0 disables fuel consumption.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleFuelCoef_DisplayName">
+            <English>Vehicle Fuel Coefficient</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleFuelCoef_ModuleDescription_Description">
+            <English>Changes fuel consumption on synchronized vehicles.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleVehicleMineJammer_DisplayName">
             <English>Vehicle Mine Jammer</English>
@@ -668,7 +2767,7 @@
             <English>Detonates mines instead of jamming them.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleVehicleMineJammer_ModuleDescription_Description">
-            <English>A module that will turn a vehicle into a mine jamming vehicle.</English>
+            <English>Protects synchronized vehicles against nearby mines.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleVehicleMineJammer_Radius_DisplayName">
             <English>Radius</English>
@@ -680,7 +2779,19 @@
             <English>Vehicle Rearm</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleVehicleRearm_ModuleDescription_Description">
-            <English>A module that will either rearm the synchronized vehicles once, or on a repeatable timer.&lt;br/&gt;0 to disable.</English>
+            <English>Rearms synchronized vehicles on a configurable timer.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRearm_RearmCount_DisplayName">
+            <English>Rearm Tickets</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRearm_RearmCount_Tooltip">
+            <English>How many times this module will rearm the vehicle.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRearm_RunImmediately_DisplayName">
+            <English>Rearm Immediately When Triggered</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRearm_RunImmediately_Tooltip">
+            <English>When this module is triggered, it will immediately rearm the vehicle rather than waiting for the delay. Will then continue with delay if rearm count allows.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleVehicleRearm_TimeDelay_DisplayName">
             <English>Time Delay</English>
@@ -692,13 +2803,145 @@
             <English>Vehicle Refuel</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleVehicleRefuel_ModuleDescription_Description">
-            <English>A module that will either refuel the synchronized vehicles once, or on a repeatable timer.&lt;br/&gt;0 to disable.</English>
+            <English>Refuels synchronized vehicles on a configurable timer.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRefuel_Percent_DisplayName">
+            <English>Refuel Percent</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRefuel_Percent_Tooltip">
+            <English>Percent to add to the current fuel of the vehicle per tick.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRefuel_RefuelCount_DisplayName">
+            <English>Refuel Tickets</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRefuel_RefuelCount_Tooltip">
+            <English>How many times this module will refuel the vehicle.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRefuel_RunImmediately_DisplayName">
+            <English>Refuel Immediately When Triggered</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRefuel_RunImmediately_Tooltip">
+            <English>When this module is triggered, it will immediately refuel the vehicle rather than waiting for the delay. Will then continue with delay if refuel count allows. You should only use this if using large time delays.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleVehicleRefuel_TimeDelay_DisplayName">
             <English>Time Delay</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleVehicleRefuel_TimeDelay_Tooltip">
             <English>Time (seconds) between vehicle rearms.\n0 to disable repeating.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRepair_DisplayName">
+            <English>Vehicle Auto-Repair</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRepair_ModuleDescription_Description">
+            <English>Repairs synchronized vehicles on a configurable timer.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRepair_Percent_DisplayName">
+            <English>Repair Percent</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRepair_Percent_Tooltip">
+            <English>Percent to add to the current HP of vehicle parts per tick.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRepair_RepairCount_DisplayName">
+            <English>Repair Count</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRepair_RepairCount_Tooltip">
+            <English>How many times this module will repair the vehicle.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRepair_RunImmediately_DisplayName">
+            <English>Repair Immediately When Triggered</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRepair_RunImmediately_Tooltip">
+            <English>When this module is triggered, it will immediately repair the vehicle rather than waiting for the delay. Will then continue with delay if repair count allows. You should only use this if using large time delays.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRepair_TimeDelay_DisplayName">
+            <English>Vehicle Repair</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleRepair_TimeDelay_Tooltip">
+            <English>Time between repair ticks.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_DisplayName">
+            <English>Vehicle Service Station</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_ModuleDescription_Description">
+            <English>Repairs, rearms, and refuels permitted vehicles within the area. A linked trigger can toggle the station.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_Rearm_DisplayName">
+            <English>Rearm</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_Rearm_Tooltip">
+            <English>Enable vehicle rearming. Rearms fully per tick.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_RefuelPerTick_DisplayName">
+            <English>Refuel Per Tick</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_RefuelPerTick_Tooltip">
+            <English>Percent of vehicle to refuel per tick.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_Refuel_DisplayName">
+            <English>Refuel</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_Refuel_Tooltip">
+            <English>Enable vehicle refueling</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_RepairPerTick_DisplayName">
+            <English>Repair Per Tick</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_RepairPerTick_Tooltip">
+            <English>Percent of vehicle to repair per tick.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_Repair_DisplayName">
+            <English>Repair</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_Repair_Tooltip">
+            <English>Enable vehicle repairing</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_ShowMapMarker_DisplayName">
+            <English>Show Global Map Marker</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_ShowMapMarker_Tooltip">
+            <English>Show map marker on map for faction, or all factions.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_Side_DisplayName">
+            <English>Side</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_Side_Tooltip">
+            <English>Side that Vehicle Service Station belongs to.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_Side_Values_Civilian_Name">
+            <English>CIVILIAN</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_Side_Values_East_Name">
+            <English>OPFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_Side_Values_Independent_Name">
+            <English>INDEPENDENT</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_Side_Values_West_Name">
+            <English>BLUFOR</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_Tickrate_DisplayName">
+            <English>Tick Rate</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_Tickrate_Tooltip">
+            <English>Time (s) between each tick.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleWorldTimeScale_DayTimeScale_DisplayName">
+            <English>Day Duration (Real Hours)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleWorldTimeScale_DayTimeScale_Tooltip">
+            <English>How many REAL hours should the daytime period last?\nLower = faster day speed, Higher = slower day speed\nExample: 2 hours = 6x faster day, 24 hours = 0.5x slower day\nRange: 0.2 to 240 hours</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleWorldTimeScale_DisplayName">
+            <English>World Time Scale</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleWorldTimeScale_ModuleDescription_Description">
+            <English>Sets separate real-time durations for day and night. Activate another module to update the scale during the mission.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleWorldTimeScale_NightTimeScale_DisplayName">
+            <English>Night Duration (Real Hours)</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleWorldTimeScale_NightTimeScale_Tooltip">
+            <English>How many REAL hours should the nighttime period last?\nSet to 1-2 hours for fast nights on persistent servers!\nRange: 0.2 to 240 hours</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModulesEffectSmoke_Class_Values_Default_DisplayName">
             <English>Default</English>
@@ -720,6 +2963,22 @@
         </Key>
         <Key ID="STR_MEH_Modules_ModulesEffectSmoke_Class_Values_WoodSmall_DisplayName">
             <English>Wood - Small</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_TeamDamage_Punished">
+            <English>You have been punished for damaging a teammate!</English>
+            <Czech>Byl jsi potrestán za zranění spoluhráče!</Czech>
+            <French>Vous avez été sanctionné pour avoir blessé un coéquipier !</French>
+            <Spanish>¡Has sido castigado por dañar a un compañero!</Spanish>
+            <Italian>Sei stato punito per aver ferito un compagno di squadra!</Italian>
+            <Polish>Otrzymujesz karę za zranienie członka drużyny!</Polish>
+            <Portuguese>Você foi punido por ferir um colega de equipe!</Portuguese>
+            <Russian>Вы наказаны за ранение союзника!</Russian>
+            <German>Du wurdest für das Verletzen eines Teamkameraden bestraft!</German>
+            <Korean>팀원에게 피해를 입혀 처벌받았습니다!</Korean>
+            <Japanese>味方にダメージを与えたため処罰されました！</Japanese>
+            <Chinese>你因傷害隊友而受到懲罰！</Chinese>
+            <Chinesesimp>你因伤害队友而受到惩罚！</Chinesesimp>
+            <Turkish>Takım arkadaşına zarar verdiğin için cezalandırıldın!</Turkish>
         </Key>
         <Key ID="STR_MEH_Modules_TrapInventory_Action_DisableTrap">
             <English>Disable Trap</English>

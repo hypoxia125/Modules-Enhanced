@@ -82,10 +82,10 @@ private _3DENCreateMarkers = {
         // Warn users if large amount of mines
         if (_totalMarkers > MINECOUNTWARN && isNil "_skipWarning") then {
             [
-                format["You are about to simulate %1 mine markers. This can severely impact hang time. Use at own risk! Select no to skip simulation.", _totalMarkers],
-                "Warning!",
-                ["Yes", { missionNamespace setVariable [QGVAR(ModuleCreateMinefield_MakeMarkers), true] }],
-                ["No", { missionNamespace setVariable [QGVAR(ModuleCreateMinefield_MakeMarkers), true] }],
+                format [LLSTRING(ModuleCreateMinefield_MarkerWarning), _totalMarkers],
+                LLSTRING(ModuleCreateMinefield_WarningTitle),
+                [LLSTRING(ModuleCreateMinefield_Yes), { missionNamespace setVariable [QGVAR(ModuleCreateMinefield_MakeMarkers), true] }],
+                [LLSTRING(ModuleCreateMinefield_No), { missionNamespace setVariable [QGVAR(ModuleCreateMinefield_MakeMarkers), true] }],
                 "a3\ui_f\data\igui\cfg\actions\obsolete\ui_action_fire_in_flame_ca.paa",
                 findDisplay 313
             ] call BIS_fnc_3DENShowMessage;

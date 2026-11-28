@@ -1,6 +1,6 @@
 class MEH_ModuleMapAnimationAdd: MEH_ModuleBase {
     scope = 2;
-    displayName = "(DEV) Map Animation: Add";
+    displayName = CSTRING(ModuleMapAnimationAdd_DisplayName);
     // icon = "";
     category = "MEH_Cinematics";
 
@@ -14,8 +14,8 @@ class MEH_ModuleMapAnimationAdd: MEH_ModuleBase {
     class Attributes: AttributesBase {
         class Time: Edit {
             property = QGVAR(ModuleMapAnimationAdd_Time);
-            displayName = "Animation Time";
-            tooltip = "Time it takes to complete animation.";
+            displayName = CSTRING(ModuleMapAnimationAdd_Time_DisplayName);
+            tooltip = CSTRING(ModuleMapAnimationAdd_Time_Tooltip);
             defaultValue = 3;
             typeName = "NUMBER";
         };
@@ -23,17 +23,17 @@ class MEH_ModuleMapAnimationAdd: MEH_ModuleBase {
         class Zoom {
             control = "MEH_ModuleMapAnimationAdd_Zoom";
             property = QGVAR(ModuleMapAnimationAdd_Zoom);
-            displayName = "Zoom";
+            displayName = CSTRING(ModuleMapAnimationAdd_Zoom_DisplayName);
             expression = "_this setVariable ['%s', _value, true]";
-            tooltip = "Zoom of the map. Higher number means more zoomed out.";
+            tooltip = CSTRING(ModuleMapAnimationAdd_Zoom_Tooltip);
             defaultValue = 0.25;
             typeName = "NUMBER";
         };
 
         class TimeUntilStart: Edit {
             property = QGVAR(ModuleMapAnimationAdd_TimeUntilStart);
-            displayName = "Animation Start Delay Time";
-            tooltip = "The elapsed time from when the previous Map Animation Add module begins running until this particular animation is triggered.";
+            displayName = CSTRING(ModuleMapAnimationAdd_TimeUntilStart_DisplayName);
+            tooltip = CSTRING(ModuleMapAnimationAdd_TimeUntilStart_Tooltip);
             defaultValue = 5;
             typeName = "NUMBER";
         };
@@ -41,8 +41,8 @@ class MEH_ModuleMapAnimationAdd: MEH_ModuleBase {
         class Expression: Edit {
             control = "EditCodeMulti5";
             property = QGVAR(ModuleMapAnimationAdd_Expression);
-            displayName = "Expression";
-            tooltip = "Code to execute when this animation starts.";
+            displayName = CSTRING(ModuleMapAnimationAdd_Expression_DisplayName);
+            tooltip = CSTRING(ModuleMapAnimationAdd_Expression_Tooltip);
             defaultValue = """true""";
             typeName = "STRING";
             validate = "EXPRESSION";
@@ -53,10 +53,10 @@ class MEH_ModuleMapAnimationAdd: MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Adds an animation to a chain of animations, starting with Map Animation Start.",
-            "Setup: MapAnimationStart -> MapAnimationAdd -> MapAnimationAdd -> etc",
+            CSTRING(ModuleMapAnimationAdd_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_False),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_Global),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 1;

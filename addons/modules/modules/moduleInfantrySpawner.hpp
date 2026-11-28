@@ -1,6 +1,6 @@
 class MEH_ModuleInfantrySpawner: MEH_ModuleBase {
     scope = 2;
-    displayName = "Infantry Spawner";
+    displayName = CSTRING(ModuleInfantrySpawner_DisplayName);
     icon = "a3\ui_f_oldman\data\igui\cfg\holdactions\meet_ca.paa";
     category = "MEH_Spawners";
 
@@ -21,25 +21,25 @@ class MEH_ModuleInfantrySpawner: MEH_ModuleBase {
     class Attributes: AttributesBase {
         class Side: Combo {
             property = QGVAR(ModuleInfantrySpawner_Side);
-            displayName = "Side";
-            tooltip = "Side of the spawned units";
+            displayName = CSTRING(ModuleInfantrySpawner_Side_DisplayName);
+            tooltip = CSTRING(ModuleInfantrySpawner_Side_Tooltip);
             defaultValue = 0;
             typeName = "NUMBER";
             class Values {
                 class East {
-                    name = "OPFOR";
+                    name = CSTRING(ModuleInfantrySpawner_Side_Values_East_Name);
                     value = 0;
                 };
                 class West {
-                    name = "BLUFOR";
+                    name = CSTRING(ModuleInfantrySpawner_Side_Values_West_Name);
                     value = 1;
                 };
                 class Independent {
-                    name = "INDEPENDENT";
+                    name = CSTRING(ModuleInfantrySpawner_Side_Values_Independent_Name);
                     value = 2;
                 };
                 class Civilian {
-                    name = "CIVILIAN";
+                    name = CSTRING(ModuleInfantrySpawner_Side_Values_Civilian_Name);
                     value = 3;
                 };
             };
@@ -48,8 +48,8 @@ class MEH_ModuleInfantrySpawner: MEH_ModuleBase {
         class Units {
             control = "MEH_ModuleInputArray";
             defaultValue = "['O_Soldier_TL_F', 'O_Soldier_GL_F', 'O_Soldier_F', 'O_soldier_AR_F']";
-            displayName = "Units";
-            tooltip = "Array of units available to pick from. Increase unit selection weight by adding additional of the same type.";
+            displayName = CSTRING(ModuleInfantrySpawner_Units_DisplayName);
+            tooltip = CSTRING(ModuleInfantrySpawner_Units_Tooltip);
             expression = "_this setVariable ['%s', _value, true]";
             property = QGVAR(ModuleInfantrySpawner_Units);
             typeName = "ARRAY";
@@ -57,16 +57,16 @@ class MEH_ModuleInfantrySpawner: MEH_ModuleBase {
 
         class UnitLimit: Edit {
             property = QGVAR(ModuleInfantrySpawner_UnitLimit);
-            displayName = "Unit Limit";
-            tooltip = "Maximum amount of units this spawner creates. Will wait to spawn more if there are alive units greater than or equal to this value.";
+            displayName = CSTRING(ModuleInfantrySpawner_UnitLimit_DisplayName);
+            tooltip = CSTRING(ModuleInfantrySpawner_UnitLimit_Tooltip);
             defaultValue = 16;
             typeName = "NUMBER";
         };
 
         class UnitsPerSquad: Edit {
             property = QGVAR(ModuleInfantrySpawner_UnitsPerSquad);
-            displayName = "Units Per Squad";
-            tooltip = "Number of units per squad.";
+            displayName = CSTRING(ModuleInfantrySpawner_UnitsPerSquad_DisplayName);
+            tooltip = CSTRING(ModuleInfantrySpawner_UnitsPerSquad_Tooltip);
             defaultValue = 8;
             typeName = "NUMBER";
         };
@@ -74,8 +74,8 @@ class MEH_ModuleInfantrySpawner: MEH_ModuleBase {
         class UnitRespawnTime {
             control = "MEH_ModuleInfantrySpawner_UnitRespawnTime";
             defaultValue = 15*60;
-            displayName = "Unit Respawn Time";
-            tooltip = "Time until module spawns units.";
+            displayName = CSTRING(ModuleInfantrySpawner_UnitRespawnTime_DisplayName);
+            tooltip = CSTRING(ModuleInfantrySpawner_UnitRespawnTime_Tooltip);
             expression = "_this setVariable ['%s', _value, true]";
             typeName = "NUMBER";
             property = QGVAR(ModuleInfantrySpawner_UnitRespawnTime);
@@ -83,8 +83,8 @@ class MEH_ModuleInfantrySpawner: MEH_ModuleBase {
 
         class RespawnTickets: Edit {
             property = QGVAR(ModuleInfantrySpawner_RespawnTickets);
-            displayName = "Respawn Tickets";
-            tooltip = "Number of respawns the module will perform before shutting down. This is a total unit amount, not a respawn instance amount.";
+            displayName = CSTRING(ModuleInfantrySpawner_RespawnTickets_DisplayName);
+            tooltip = CSTRING(ModuleInfantrySpawner_RespawnTickets_Tooltip);
             defaultValue = 64;
             typeName = "NUMBER";
         };
@@ -92,8 +92,8 @@ class MEH_ModuleInfantrySpawner: MEH_ModuleBase {
         class DeactivationRadius {
             control = "MEH_ModuleInfantrySpawner_DeactivationRadius";
             defaultValue = 100;
-            displayName = "Deactivation Radius";
-            tooltip = "Radius (m) that a unit from a different side must be from the spawner center in order to deactivate the spawner.";
+            displayName = CSTRING(ModuleInfantrySpawner_DeactivationRadius_DisplayName);
+            tooltip = CSTRING(ModuleInfantrySpawner_DeactivationRadius_Tooltip);
             expression = "_this setVariable ['%s', _value, true]";
             typeName = "NUMBER";
             property = QGVAR(ModuleInfantrySpawner_DeactivationRadius);
@@ -101,33 +101,33 @@ class MEH_ModuleInfantrySpawner: MEH_ModuleBase {
 
         class WaitForFullSquad: Checkbox {
             property = QGVAR(ModuleInfantrySpawner_WaitForFullSquad);
-            displayName = "Wait For Full Squad";
-            tooltip = "Waits for the available unit limit to reach a point where a full squad can be spawned at once. Otherwise, it will continue to trickle in units as there are available slots.";
+            displayName = CSTRING(ModuleInfantrySpawner_WaitForFullSquad_DisplayName);
+            tooltip = CSTRING(ModuleInfantrySpawner_WaitForFullSquad_Tooltip);
             defaultValue = "true";
             typeName = "BOOL";
         };
 
         class UnitLogic: Combo {
             property = QGVAR(ModuleInfantrySpawner_UnitLogic);
-            displayName = "Unit Logic";
-            tooltip = "Logic that units perform upon spawning.";
+            displayName = CSTRING(ModuleInfantrySpawner_UnitLogic_DisplayName);
+            tooltip = CSTRING(ModuleInfantrySpawner_UnitLogic_Tooltip);
             defaultValue = 0;
             typeName = "NUMBER";
             class Values {
                 class PatrolPosition {
-                    name = "Patrol";
+                    name = CSTRING(ModuleInfantrySpawner_UnitLogic_Values_PatrolPosition_Name);
                     value = 0;
                 };
                 class Garrison {
-                    name = "Garrison";
+                    name = CSTRING(ModuleInfantrySpawner_UnitLogic_Values_Garrison_Name);
                     value = 1;
                 };
                 class UseConnectedWPModules {
-                    name = "Use Connected WP Modules";
+                    name = CSTRING(ModuleInfantrySpawner_UnitLogic_Values_UseConnectedWPModules_Name);
                     value = 2;
                 };
                 class None {
-                    name = "None";
+                    name = CSTRING(ModuleInfantrySpawner_UnitLogic_Values_None_Name);
                     value = 3;
                 };
             };
@@ -136,8 +136,8 @@ class MEH_ModuleInfantrySpawner: MEH_ModuleBase {
         class Expression: Edit {
             control = "EditCodeMulti5";
             property = QGVAR(ModuleInfantrySpawner_Expression);
-            displayName = "Expression";
-            tooltip = "Code to execute on each group that is spawned. Passed arguments are:\n[0: Group, 1: Waypoints]";
+            displayName = CSTRING(ModuleInfantrySpawner_Expression_DisplayName);
+            tooltip = CSTRING(ModuleInfantrySpawner_Expression_Tooltip);
             defaultValue = "'true'";
             typeName = "STRING";
         };
@@ -147,9 +147,10 @@ class MEH_ModuleInfantrySpawner: MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Acts as an infantry spawner, constantly creating units until disabled (enemy units nearby), or upon reaching no respawn tickets.",
+            CSTRING(ModuleInfantrySpawner_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_True),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 1;

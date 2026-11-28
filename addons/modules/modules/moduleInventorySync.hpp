@@ -1,6 +1,6 @@
 class MEH_ModuleInventorySync : MEH_ModuleBase {
     scope = 2;
-    displayName = "Inventory Sync";
+    displayName = CSTRING(ModuleInventorySync_DisplayName);
     icon = "a3\ui_f\data\map\vehicleicons\iconcrateammo_ca.paa";
     category = "MEH_Logistics";
     
@@ -14,24 +14,24 @@ class MEH_ModuleInventorySync : MEH_ModuleBase {
     class Attributes : AttributesBase {
         class Identifier : Edit {
             property = QGVAR(ModuleInventorySync_Identifier);
-            displayName = "Unique Identifier";
-            tooltip = "Unique identifier for this inventory. Will sync with other inventories that share the same identifier. This is CASE SENSITIVE!";
+            displayName = CSTRING(ModuleInventorySync_Identifier_DisplayName);
+            tooltip = CSTRING(ModuleInventorySync_Identifier_Tooltip);
             defaultValue = """myIdentifier""";
             typeName = "STRING";
         };
 
         class ClearIdentifier : Checkbox {
             property = QGVAR(ModuleInventorySync_ClearIdentifier);
-            displayName = "Clear Identifier";
-            tooltip = "Clears all data in the above identifier upon mission start.";
+            displayName = CSTRING(ModuleInventorySync_ClearIdentifier_DisplayName);
+            tooltip = CSTRING(ModuleInventorySync_ClearIdentifier_Tooltip);
             defaultValue = "false";
             typeName = "BOOL";
         };
 
         class AddEditorInventory : Checkbox {
             property = QGVAR(ModuleInventorySync_AddEditorInventory);
-            displayName = "Add Editor Inventory";
-            tooltip = "If unselected, the container will be cleared before sync happens of all editor placed items.";
+            displayName = CSTRING(ModuleInventorySync_AddEditorInventory_DisplayName);
+            tooltip = CSTRING(ModuleInventorySync_AddEditorInventory_Tooltip);
             defaultValue = "true";
             typeName = "BOOL";
         };
@@ -41,9 +41,10 @@ class MEH_ModuleInventorySync : MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Syncs crates together allowing items that are added/removed to be reflected in other crates.",
+            CSTRING(ModuleInventorySync_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_False),
+            CSTRING(ModuleDescription_Trigger_NotAccepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 0;

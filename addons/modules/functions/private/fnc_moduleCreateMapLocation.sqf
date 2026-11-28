@@ -28,7 +28,7 @@ _input params [
 
 // Variables
 //------------------------------------------------------------------------------------------------
-private _name = _module getVariable ["Name", format["Custom Location: %1", mapGridPosition getPosASL _module]];
+private _name = _module getVariable ["Name", format [LLSTRING(ModuleCreateMapLocation_DefaultName), mapGridPosition getPosASL _module]];
 private _type = _module getVariable "Type";
 private _importance = _module getVariable "Importance";
 private _area = _module getVariable "ObjectArea";

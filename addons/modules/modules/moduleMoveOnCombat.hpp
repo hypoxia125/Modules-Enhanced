@@ -27,7 +27,8 @@ class MEH_ModuleMoveOnCombat: MEH_ModuleBase {
         description[] = {
             CSTRING(ModuleMoveOnCombat_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_False),
+            CSTRING(ModuleDescription_Trigger_NotAccepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 0;

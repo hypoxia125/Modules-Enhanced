@@ -36,8 +36,8 @@ class MEH_ModuleVehicleMineJammer: MEH_ModuleBase {
         description[] = {
             CSTRING(ModuleVehicleMineJammer_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_Optional),
-            CSTRING(ModuleDescription_TriggerActivated_Server),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 0;

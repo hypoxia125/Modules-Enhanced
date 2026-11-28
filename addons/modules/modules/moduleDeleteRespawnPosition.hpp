@@ -19,8 +19,8 @@ class MEH_ModuleDeleteRespawnPosition: MEH_ModuleBase {
         description[] = {
             CSTRING(ModuleDeleteRespawnPosition_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_True),
-            CSTRING(ModuleDescription_TriggerActivated_Server),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         sync[] = {

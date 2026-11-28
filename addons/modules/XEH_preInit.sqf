@@ -260,7 +260,7 @@
 }] call CBA_fnc_addEventHandler;
 
 [QGVAR(punishmentMessage), {
-    hint "You have been punished for teamdamage!";
+    hint LLSTRING(TeamDamage_Punished);
 }] call CBA_fnc_addEventHandler;
 
 [QGVAR(addHitEventHandler), {

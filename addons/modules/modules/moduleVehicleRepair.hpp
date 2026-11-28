@@ -1,6 +1,6 @@
 class MEH_ModuleVehicleRepair: MEH_ModuleBase {
     scope = 2;
-    displayName = "Vehicle Auto-Repair";
+    displayName = CSTRING(ModuleVehicleRepair_DisplayName);
     icon = "a3\ui_f\data\igui\cfg\simpletasks\types\repair_ca.paa";
     category = "MEH_Logistics";
 
@@ -16,16 +16,16 @@ class MEH_ModuleVehicleRepair: MEH_ModuleBase {
             control = "MEH_ModuleRepairVehicle_Delay";
             expression = "_this setVariable ['%s', _value, true]";
             property = QGVAR(ModuleVehicleRepair_TimeDelay);
-            displayName = "Vehicle Repair";
-            tooltip = "Time between repair ticks.";
+            displayName = CSTRING(ModuleVehicleRepair_TimeDelay_DisplayName);
+            tooltip = CSTRING(ModuleVehicleRepair_TimeDelay_Tooltip);
             defaultValue = 15*60;
             typeName = "NUMBER";
         };
 
         class RepairCount: Edit {
             property = QGVAR(ModuleVehiclRepair_RepairCount);
-            displayName = "Repair Count";
-            tooltip = "How many times this module will repair the vehicle.";
+            displayName = CSTRING(ModuleVehicleRepair_RepairCount_DisplayName);
+            tooltip = CSTRING(ModuleVehicleRepair_RepairCount_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -34,16 +34,16 @@ class MEH_ModuleVehicleRepair: MEH_ModuleBase {
             control = "MEH_ModuleVehicleRepair_Percent";
             expression = "_this setVariable ['%s', _value, true]";
             property = QGVAR(ModuleVehicleRepair_Percent);
-            displayName = "Repair Percent";
-            tooltip = "Percent to add to the current HP of vehicle parts per tick.";
+            displayName = CSTRING(ModuleVehicleRepair_Percent_DisplayName);
+            tooltip = CSTRING(ModuleVehicleRepair_Percent_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
 
         class RunImmediately: Checkbox {
             property = QGVAR(ModuleVehicleRepair_RunImmediately);
-            displayName = "Repair Immediately When Triggered";
-            tooltip = "When this module is triggered, it will immediately repair the vehicle rather than waiting for the delay. Will then continue with delay if repair count allows. You should only use this if using large time delays.";
+            displayName = CSTRING(ModuleVehicleRepair_RunImmediately_DisplayName);
+            tooltip = CSTRING(ModuleVehicleRepair_RunImmediately_Tooltip);
             defaultValue = "false";
             typeName = "BOOL";
 
@@ -53,10 +53,10 @@ class MEH_ModuleVehicleRepair: MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Repairs the vehicle at regular intervals.",
+            CSTRING(ModuleVehicleRepair_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_Optional),
-            CSTRING(ModuleDescription_TriggerActivated_Server),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 0;

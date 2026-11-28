@@ -46,16 +46,16 @@ class MEH_ModuleHealingArea: MEH_ModuleBase {
 
         class ShowAreaMarker: Checkbox {
             property = QGVAR(ModuleHealingArea_ShowAreaMarker);
-            displayName = "Show Area Marker"; // TODO: localize
-            tooltip = "Draws map marker for healing area."; // TODO: localize
+            displayName = CSTRING(ModuleHealingArea_ShowAreaMarker_DisplayName);
+            tooltip = CSTRING(ModuleHealingArea_ShowAreaMarker_Tooltip);
             defaultValue = "true";
             typeName = "BOOL";
         };
 
         class ShowArea3D: Checkbox {
             property = QGVAR(ModuleHealingArea_ShowArea3D);
-            displayName = "Show Area 3D"; // TODO: localize
-            tooltip = "Shows physical area in 3D when in game."; // TODO: localize
+            displayName = CSTRING(ModuleHealingArea_ShowArea3D_DisplayName);
+            tooltip = CSTRING(ModuleHealingArea_ShowArea3D_Tooltip);
             defaultValue = "true";
             typeName = "BOOL";
         };
@@ -67,7 +67,8 @@ class MEH_ModuleHealingArea: MEH_ModuleBase {
         description[] = {
             CSTRING(ModuleHealingArea_ModuleDescription_Description),
             "",
-            CSTRING(MEH_Modules_ModuleDescription_TriggerActivated_False),
+            CSTRING(ModuleDescription_Trigger_NotAccepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 1;

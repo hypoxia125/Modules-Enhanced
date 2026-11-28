@@ -56,7 +56,7 @@ while {true} do {
         _x isKindOf "MEH_ModuleMapAnimationAdd" && {_x != _lastModule}
     };
     if (count _syncedModules > 1) exitWith {
-        systemChat format ["ModuleMapAnimationStart::FindAllModules | Too many modules connected to module: %1. You should only have a before and after MapAnimationStart module.", _currentModule];
+        systemChat format [LLSTRING(ModuleMapAnimationStart_TooManyConnections), _currentModule];
     };
     if (_syncedModules isEqualTo []) exitWith {};
 

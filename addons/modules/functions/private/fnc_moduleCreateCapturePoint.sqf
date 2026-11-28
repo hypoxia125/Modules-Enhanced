@@ -35,7 +35,7 @@ if (hasInterface && {!(missionNamespace getVariable [QGVAR(CapturePoint_EventIni
                 private _display = uiNamespace getVariable [QGVAR(CapturePointHUD), displayNull];
                 waitUntil {!isNull _display};
                 private _title = _display displayCtrl 900;
-                _title ctrlSetText format ["Capture Point: %1", _markerLetter];
+                _title ctrlSetText format [LLSTRING(ModuleCreateCapturePoint_HUD_Title), _markerLetter];
                 private _color = switch _owner do {
                     case east: {[0.5,0,0,1]};
                     case west: {[0,0.3,0.6,1]};

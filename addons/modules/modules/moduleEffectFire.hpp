@@ -1,6 +1,6 @@
 class MEH_ModuleEffectFire: MEH_ModuleBase {
     scope = 2;
-    displayName = "Fire";
+    displayName = CSTRING(ModuleEffectFire_DisplayName);
     icon = "a3\ui_f\data\igui\cfg\actions\obsolete\ui_action_fire_in_flame_ca.paa";
     category = "MEH_Effects";
 
@@ -107,8 +107,8 @@ class MEH_ModuleEffectFire: MEH_ModuleBase {
         description[] = {
             CSTRING(ModuleEffectFire_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_Optional),
-            CSTRING(ModuleDescription_TriggerActivated_Local),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_GlobalJIP),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 1;

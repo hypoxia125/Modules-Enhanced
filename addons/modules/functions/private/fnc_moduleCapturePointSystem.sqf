@@ -8,7 +8,7 @@ if !(missionNamespace getVariable [QGVAR(CapturePointSystemDebug), false]) then 
     if (_module getVariable ["Debug", false]) then {
         [QGVAR(CapturePoint_OwnerChanged), {
             params ["_module", "_currentOwner", "_newOwner", "_pointLetter"];
-            systemChat format ["Point: %1 - Ownership changed: %2", _pointLetter, _newOwner];
+            systemChat format [LLSTRING(ModuleCapturePointSystem_OwnerChanged), _pointLetter, _newOwner];
         }] call CBA_fnc_addEventHandler;
         missionNamespace setVariable [QGVAR(CapturePointSystemDebug), true];
     };

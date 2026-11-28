@@ -563,7 +563,7 @@ class Cfg3DEN {
 				{
 					idc=101;
 					text="+";
-					tooltip="Adds an entry to the list.";
+					tooltip = CSTRING(AddListEntry_Tooltip);
 					x="(	48 + 	82 - 5) * (pixelW * pixelGrid * 	0.50) - 2 * pixelW";
 					y="6 * (	5 * (pixelH * pixelGrid * 	0.50)) + 4 * pixelH";
 					w="5 * (pixelW * pixelGrid * 	0.50)";
@@ -582,7 +582,7 @@ class Cfg3DEN {
 				{
 					idc=101;
 					text="-";
-					tooltip="Removes an entry from the list.";
+					tooltip = CSTRING(RemoveListEntry_Tooltip);
 					y=0;
 					onButtonClick="\
                         params ['_ctrlButton'];\
@@ -619,19 +619,19 @@ class Cfg3DEN {
         class Scenario {
             class AttributeCategories {
                 class MEH_VersionControl {
-                    displayName = "Modules Enhanced Version Control";
+                    displayName = CSTRING(VersionControl_DisplayName);
                     class Attributes {
                         class MEH_MissionVersion {
                             control = "MEH_MissionVersionReadOnly";
                             defaultValue = """""";
-                            displayName = "Modules Enhanced - Mission Version";
+                            displayName = CSTRING(MissionVersion_DisplayName);
                             expression = "true";
                             property = QGVAR(MissionVersion);
                         };
                         class MEH_CurrentVersion {
                             control = "MEH_MissionVersionReadOnly";
                             defaultValue = QUOTE(QUOTE(CURRENT_VERSION));
-                            displayName = "Modules Enhanced - Current Version";
+                            displayName = CSTRING(CurrentVersion_DisplayName);
                             expression = "true";
                             property = QGVAR(CurrentVersion);
                         };

@@ -1,6 +1,6 @@
 class MEH_ModuleAntiTroll: MEH_ModuleBase {
     scope = 2;
-    displayName = "Anti-Troll";
+    displayName = CSTRING(ModuleAntiTroll_DisplayName);
     icon = "\z\meh\addons\modules\data\TrollFaceIcon_64x64.paa";
     category = "MEH_MultiplayerSystems";
 
@@ -14,33 +14,33 @@ class MEH_ModuleAntiTroll: MEH_ModuleBase {
     class Attributes: AttributesBase {
         class AffectedSide: Combo {
             property = QGVAR(ModuleAntiTroll_AffectedSide);
-            displayName = "Affected Side";
-            tooltip = "Sets the following rules for the selected side.";
+            displayName = CSTRING(ModuleAntiTroll_AffectedSide_DisplayName);
+            tooltip = CSTRING(ModuleAntiTroll_AffectedSide_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
             class Values {
                 class West {
-                    name = "BLUFOR";
+                    name = CSTRING(ModuleAntiTroll_AffectedSide_Values_West_Name);
                     value = 1;
                 };
                 class East {
-                    name = "OPFOR";
+                    name = CSTRING(ModuleAntiTroll_AffectedSide_Values_East_Name);
                     value = 0;
                 };
                 class Independent {
-                    name = "Independent";
+                    name = CSTRING(ModuleAntiTroll_AffectedSide_Values_Independent_Name);
                     value = 2;
                 };
                 class Civilian {
-                    name = "Civilian";
+                    name = CSTRING(ModuleAntiTroll_AffectedSide_Values_Civilian_Name);
                     value = 3;
                 };
                 class All {
-                    name = "All Sides";
+                    name = CSTRING(ModuleAntiTroll_AffectedSide_Values_All_Name);
                     value = 4;
                 };
                 class SyncedSides {
-                    name = "Synced Sides";
+                    name = CSTRING(ModuleAntiTroll_AffectedSide_Values_SyncedSides_Name);
                     value = 5;
                 };
             };
@@ -48,8 +48,8 @@ class MEH_ModuleAntiTroll: MEH_ModuleBase {
 
         class TeamkillThreshold: Edit {
             property = QGVAR(ModuleAntiTroll_TeamkillTreshold);
-            displayName = "Teamkill Threshold";
-            tooltip = "Number of teamkills needed for punishment.";
+            displayName = CSTRING(ModuleAntiTroll_TeamkillThreshold_DisplayName);
+            tooltip = CSTRING(ModuleAntiTroll_TeamkillThreshold_Tooltip);
             defaultValue = "1";
             typeName = "NUMBER";
             validate = "NUMBER";
@@ -57,17 +57,17 @@ class MEH_ModuleAntiTroll: MEH_ModuleBase {
 
         class TeamkillPunishType: Combo {
             property = QGVAR(ModuleAntiTroll_TeamkillPunishType);
-            displayName = "Teamkill Punish Type";
-            tooltip = "Type of punishment for teamkillers";
+            displayName = CSTRING(ModuleAntiTroll_TeamkillPunishType_DisplayName);
+            tooltip = CSTRING(ModuleAntiTroll_TeamkillPunishType_Tooltip);
             defaultValue = 0;
             typeName = "NUMBER";
             class Values {
                 class None {
-                    name = "None";
+                    name = CSTRING(ModuleAntiTroll_TeamkillPunishType_Values_None_Name);
                     value = -1;
                 };
                 class Kill {
-                    name = "Suicide";
+                    name = CSTRING(ModuleAntiTroll_TeamkillPunishType_Values_Kill_Name);
                     value = 0;
                 };
                 // class Prison {
@@ -75,15 +75,15 @@ class MEH_ModuleAntiTroll: MEH_ModuleBase {
                 //     value = 1;
                 // };
                 class Lightning {
-                    name = "Lightning Bolt";
+                    name = CSTRING(ModuleAntiTroll_TeamkillPunishType_Values_Lightning_Name);
                     value = 2;
                 };
                 class Throw {
-                    name = "Throw";
+                    name = CSTRING(ModuleAntiTroll_TeamkillPunishType_Values_Throw_Name);
                     value = 3;
                 };
                 class Launch {
-                    name = "Launch";
+                    name = CSTRING(ModuleAntiTroll_TeamkillPunishType_Values_Launch_Name);
                     value = 4;
                 };
             };
@@ -91,8 +91,8 @@ class MEH_ModuleAntiTroll: MEH_ModuleBase {
 
         class TeamDamageThreshold: Edit {
             property = QGVAR(ModuleAntiTroll_TeamDamageThreshold);
-            displayName = "Team Damage Threshold";
-            tooltip = "Number of team hits for punishment.";
+            displayName = CSTRING(ModuleAntiTroll_TeamDamageThreshold_DisplayName);
+            tooltip = CSTRING(ModuleAntiTroll_TeamDamageThreshold_Tooltip);
             defaultValue = "10";
             typeName = "NUMBER";
             validate = "NUMBER";
@@ -100,17 +100,17 @@ class MEH_ModuleAntiTroll: MEH_ModuleBase {
 
         class TeamDamagePunishType: Combo {
             property = QGVAR(ModuleAntiTroll_TeamDamagePunishType);
-            displayName = "Team Damage Punish Type";
-            tooltip = "Type of punishment for team damage";
+            displayName = CSTRING(ModuleAntiTroll_TeamDamagePunishType_DisplayName);
+            tooltip = CSTRING(ModuleAntiTroll_TeamDamagePunishType_Tooltip);
             defaultValue = 0;
             typeName = "NUMBER";
             class Values {
                 class None {
-                    name = "None";
+                    name = CSTRING(ModuleAntiTroll_TeamDamagePunishType_Values_None_Name);
                     value = -1;
                 };
                 class Kill {
-                    name = "Suicide";
+                    name = CSTRING(ModuleAntiTroll_TeamDamagePunishType_Values_Kill_Name);
                     value = 0;
                 };
                 // class Prison {
@@ -118,15 +118,15 @@ class MEH_ModuleAntiTroll: MEH_ModuleBase {
                 //     value = 1;
                 // };
                 class Lightning {
-                    name = "Lightning Bolt";
+                    name = CSTRING(ModuleAntiTroll_TeamDamagePunishType_Values_Lightning_Name);
                     value = 2;
                 };
                 class Throw {
-                    name = "Throw";
+                    name = CSTRING(ModuleAntiTroll_TeamDamagePunishType_Values_Throw_Name);
                     value = 3;
                 };
                 class Launch {
-                    name = "Launch";
+                    name = CSTRING(ModuleAntiTroll_TeamDamagePunishType_Values_Launch_Name);
                     value = 4;
                 };
             };
@@ -171,9 +171,10 @@ class MEH_ModuleAntiTroll: MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Enables teamkill/teamdamage punishment",
+            CSTRING(ModuleAntiTroll_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_False),
+            CSTRING(ModuleDescription_Trigger_NotAccepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 0;

@@ -16,11 +16,50 @@
         <Key ID="STR_MEH_Common_About_Credits">
             <English>Credits</English>
         </Key>
+        <Key ID="STR_MEH_Common_About_Discord">
+            <English>Discord</English>
+        </Key>
         <Key ID="STR_MEH_Common_About_Documentation">
             <English>Documentation</English>
         </Key>
         <Key ID="STR_MEH_Common_About_Steam">
             <English>Steam Workshop</English>
+        </Key>
+        <Key ID="STR_MEH_Common_AddListEntry_Tooltip">
+            <English>Adds an entry to the list.</English>
+        </Key>
+        <Key ID="STR_MEH_Common_BannerInverted_DisplayName">
+            <English>Banner (Modules Enhanced - Inverted)</English>
+        </Key>
+        <Key ID="STR_MEH_Common_Banner_DisplayName">
+            <English>Banner (Modules Enhanced)</English>
+        </Key>
+        <Key ID="STR_MEH_Common_CurrentVersion_DisplayName">
+            <English>Modules Enhanced - Current Version</English>
+        </Key>
+        <Key ID="STR_MEH_Common_FlagInverted_DisplayName">
+            <English>Flag (Modules Enhanced - Inverted)</English>
+        </Key>
+        <Key ID="STR_MEH_Common_Flag_DisplayName">
+            <English>Flag (Modules Enhanced)</English>
+        </Key>
+        <Key ID="STR_MEH_Common_MissionVersion_DisplayName">
+            <English>Modules Enhanced - Mission Version</English>
+        </Key>
+        <Key ID="STR_MEH_Common_ModuleMarkerColor">
+            <English>3D Marker Color</English>
+        </Key>
+        <Key ID="STR_MEH_Common_ModuleMarkerDistanceLimit">
+            <English>3D Marker Distance Limit</English>
+        </Key>
+        <Key ID="STR_MEH_Common_ModuleMarkerHide">
+            <English>Hide 3D Module Markers</English>
+        </Key>
+        <Key ID="STR_MEH_Common_RemoveListEntry_Tooltip">
+            <English>Removes an entry from the list.</English>
+        </Key>
+        <Key ID="STR_MEH_Common_VersionControl_DisplayName">
+            <English>Modules Enhanced Version Control</English>
         </Key>
     </Package>
 </Project>

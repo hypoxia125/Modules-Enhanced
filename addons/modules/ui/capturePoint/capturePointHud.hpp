@@ -53,7 +53,7 @@ class MEH_Modules_CapturePointHUD {
                     y = QUOTE(GRID_H(PROGRESS_Y(0)));
                     w = QUOTE(GRID_W(LABEL_WIDTH));
                     h = QUOTE(GRID_H(PROGRESS_BAR_HEIGHT));
-                    text = "BLUFOR";
+                    text = CSTRING(CapturePointHUD_BLUFOR);
                     colorText[] = COLOR_BLUFOR;
                     style = TEXT_STYLE_RIGHT;
                     sizeEx = TEXT_SIZE_SMALL;
@@ -66,7 +66,7 @@ class MEH_Modules_CapturePointHUD {
                     y = QUOTE(GRID_H(PROGRESS_Y(0)));
                     w = QUOTE(GRID_W(LABEL_WIDTH));
                     h = QUOTE(GRID_H(PROGRESS_BAR_HEIGHT));
-                    text = "0%";
+                    text = CSTRING(CapturePointHUD_DefaultProgress);
                     colorText[] = COLOR_PROGRESS_TEXT;
                     style = TEXT_STYLE_LEFT;
                     sizeEx = TEXT_SIZE_SMALL;
@@ -92,7 +92,7 @@ class MEH_Modules_CapturePointHUD {
                     y = QUOTE(GRID_H(PROGRESS_Y(1)));
                     w = QUOTE(GRID_W(LABEL_WIDTH));
                     h = QUOTE(GRID_H(PROGRESS_BAR_HEIGHT));
-                    text = "OPFOR";
+                    text = CSTRING(CapturePointHUD_OPFOR);
                     colorText[] = COLOR_OPFOR;
                     style = TEXT_STYLE_RIGHT;
                     sizeEx = TEXT_SIZE_SMALL;
@@ -105,7 +105,7 @@ class MEH_Modules_CapturePointHUD {
                     y = QUOTE(GRID_H(PROGRESS_Y(1)));
                     w = QUOTE(GRID_W(LABEL_WIDTH));
                     h = QUOTE(GRID_H(PROGRESS_BAR_HEIGHT));
-                    text = "0%";
+                    text = CSTRING(CapturePointHUD_DefaultProgress);
                     colorText[] = COLOR_PROGRESS_TEXT;
                     style = TEXT_STYLE_LEFT;
                     sizeEx = TEXT_SIZE_SMALL;
@@ -131,7 +131,7 @@ class MEH_Modules_CapturePointHUD {
                     y = QUOTE(GRID_H(PROGRESS_Y(2)));
                     w = QUOTE(GRID_W(LABEL_WIDTH));
                     h = QUOTE(GRID_H(PROGRESS_BAR_HEIGHT));
-                    text = "INDFOR";
+                    text = CSTRING(CapturePointHUD_INDFOR);
                     colorText[] = COLOR_INDFOR;
                     style = TEXT_STYLE_RIGHT;
                     sizeEx = TEXT_SIZE_SMALL;
@@ -144,7 +144,7 @@ class MEH_Modules_CapturePointHUD {
                     y = QUOTE(GRID_H(PROGRESS_Y(2)));
                     w = QUOTE(GRID_W(LABEL_WIDTH));
                     h = QUOTE(GRID_H(PROGRESS_BAR_HEIGHT));
-                    text = "0%";
+                    text = CSTRING(CapturePointHUD_DefaultProgress);
                     colorText[] = COLOR_PROGRESS_TEXT;
                     style = TEXT_STYLE_LEFT;
                     sizeEx = TEXT_SIZE_SMALL;
@@ -170,7 +170,7 @@ class MEH_Modules_CapturePointHUD {
                     y = QUOTE(GRID_H(PROGRESS_Y(3)));
                     w = QUOTE(GRID_W(LABEL_WIDTH));
                     h = QUOTE(GRID_H(PROGRESS_BAR_HEIGHT));
-                    text = "CIV";
+                    text = CSTRING(CapturePointHUD_CIV);
                     colorText[] = COLOR_CIV;
                     style = TEXT_STYLE_RIGHT;
                     sizeEx = TEXT_SIZE_SMALL;
@@ -183,7 +183,7 @@ class MEH_Modules_CapturePointHUD {
                     y = QUOTE(GRID_H(PROGRESS_Y(3)));
                     w = QUOTE(GRID_W(LABEL_WIDTH));
                     h = QUOTE(GRID_H(PROGRESS_BAR_HEIGHT));
-                    text = "0%";
+                    text = CSTRING(CapturePointHUD_DefaultProgress);
                     colorText[] = COLOR_PROGRESS_TEXT;
                     style = TEXT_STYLE_LEFT;
                     sizeEx = TEXT_SIZE_SMALL;

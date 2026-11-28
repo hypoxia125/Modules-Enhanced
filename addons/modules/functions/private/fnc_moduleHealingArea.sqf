@@ -49,7 +49,7 @@ private _buildHealingArea = {
         _marker setMarkerDirLocal _area#3;
         _marker setMarkerSizeLocal [_area#1, _area#2];
         _marker setMarkerShapeLocal "ELLIPSE";
-        _marker setMarkerText "Healing Area";
+            _marker setMarkerText LLSTRING(ModuleHealingArea_MarkerText);
 
         private _marker = createMarkerLocal [format[QGVAR(HealingArea_Marker_%1_Border), _module], _area#0];
         _marker setMarkerBrushLocal "Border";
@@ -114,10 +114,10 @@ switch _mode do {
             !(missionNamespace getVariable [QGVAR(ModuleHealingArea_ACEWarning), false])
         ) then {
             [
-                "ACE Medical has been detected. The healing area module is not currently implimenting ACE medical. It only heals based on Vanilla Arma 3.",
-                "Modules Enhanced - ACE Medical Detected",
+                LLSTRING(ModuleHealingArea_ACEWarning),
+                LLSTRING(ModuleHealingArea_ACEWarningTitle),
                 [
-                    "Ok",
+                    LLSTRING(ModuleHealingArea_Ok),
                     { missionNamespace setVariable [QGVAR(ModuleHealingArea_ACEWarning), true] }
                 ],
                 false,

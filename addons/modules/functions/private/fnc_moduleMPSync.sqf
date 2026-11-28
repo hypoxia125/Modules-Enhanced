@@ -125,7 +125,7 @@ if (isNil QFUNC(mpsync_clientConditionals)) then {
                     INFO("All previous steps completed, disabling player");
 
                     // Initialize blanks screen
-                    [1, "Modules Enhanced: Waiting for players..."] call FUNC(mpsync_blankScreen);
+                    [1, LLSTRING(ModuleMPSync_WaitingForPlayers)] call FUNC(mpsync_blankScreen);
                     // Mute client
                     [true] call FUNC(mpsync_muteClient);
 
@@ -169,7 +169,7 @@ if (isNil QFUNC(mpsync_init)) then {
         LOG("ModuleMPSync:: Initializing...");
 
         if (!isMultiplayer) exitWith {
-            systemChat format["ModuleMPSync:: Module not compatible with singleplayer. isMultiplayer=%1",isMultiplayer];
+            systemChat LLSTRING(ModuleMPSync_MultiplayerOnly);
         };
 
         // Initialize variable
@@ -206,7 +206,7 @@ if (isNil QFUNC(mpsync_initClient)) then {
                 (missionNamespace getVariable [_variableToPass, false]) || {time >= _deadline}
             };
             // Wake up player
-            [0, "Mission Starting..."] call FUNC(mpsync_blankScreen);
+            [0, LLSTRING(ModuleMPSync_MissionStarting)] call FUNC(mpsync_blankScreen);
             [false] call FUNC(mpsync_muteClient);
             // Allow shooting
             [player, "enable"] call FUNC(mpsync_playerLMB);
