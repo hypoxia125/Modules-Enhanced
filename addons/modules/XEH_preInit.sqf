@@ -389,8 +389,6 @@
     private _data = profileNamespace getVariable QGVAR(InventorySyncData);
     
     if (_identifier == "") exitWith {};
-    if (_inventoryData isEqualTo []) exitWith {};
-
     _data set [_identifier, _inventoryData];
     profileNamespace setVariable [QGVAR(InventorySyncData), _data];
 }] call CBA_fnc_addEventHandler;

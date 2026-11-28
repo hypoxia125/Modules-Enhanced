@@ -28,6 +28,8 @@ PREP_PRIVATE(infantrySpawner_taskPatrol);
 PREP_PRIVATE(infantrySpawner_buildWaypoints);
 PREP_PRIVATE(moduleIntroText);
 PREP_PRIVATE(moduleInventorySync);
+PREP_PRIVATE(inventorySync_registerInventory);
+PREP_PRIVATE(inventorySync_startPolling);
 PREP_PRIVATE(moduleLightningStorm);
 PREP_PRIVATE(moduleMapAnimationStart);
 PREP_PRIVATE(moduleMoveOnCombat);
@@ -51,6 +53,7 @@ PREP_PRIVATE(getSynchronizedObjectsFiltered);
 PREP_PRIVATE(clearMapLocationNames_getLocations);
 
 // Mission-maker APIs; all other registered functions are module callbacks/internal helpers.
+PREP_PUBLIC(inventorySync_addInventory);
 PREP_PUBLIC(ambientArtilleryVirtual_callArtillery);
 PREP_PUBLIC(ambientArtilleryVirtual_startArtillery);
 PREP_PUBLIC(antiTroll_punish);

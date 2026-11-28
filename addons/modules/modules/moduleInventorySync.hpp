@@ -33,6 +33,7 @@ class MEH_ModuleInventorySync : MEH_ModuleBase {
             displayName = "Save Location";
             tooltip = "In what namespace do we save this data?";
             defaultValue = 0;
+            typeName = "NUMBER";
             class Values {
                 class Server {
                     name = "Server";
@@ -51,14 +52,6 @@ class MEH_ModuleInventorySync : MEH_ModuleBase {
             tooltip = "If unselected, the container will be cleared before sync happens of all editor placed items.";
             defaultValue = "true";
             typeName = "BOOL";
-        };
-
-        class RefreshRate: Edit {
-            defaultValue = 0.5;
-            displayName = "Tick Rate For Inventory Sync";
-            tooltip = "Delay between Inventory Sync. Lower numbers update faster at a cost of performance.";
-            typeName = "NUMBER";
-            property = QGVAR(ModuleInventorySync_RefreshRate);
         };
 
         class ModuleDescription: ModuleDescription {};
