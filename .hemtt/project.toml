@@ -43,3 +43,7 @@ parameters = [
 
 # executable = "arma3_x64"
 executable = "arma3diag_x64"
+
+[hemtt.publish]
+description = "DESCRIPTION.md"
+changelog = "CHANGELOG.md"
