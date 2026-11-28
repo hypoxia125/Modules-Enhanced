@@ -101,9 +101,6 @@
         <Key ID="STR_MEH_Teleporter_TeleportMenu_TravelTime">
             <English>Travel Time:</English>
         </Key>
-        <Key ID="STR_MEH_Teleporter_TeleportMenu_Unavailable">
-            <English>Unavailable</English>
-        </Key>
         <Key ID="STR_MEH_Teleporter_TeleportMenu_ViewOnMap">
             <English>View On Map</English>
         </Key>

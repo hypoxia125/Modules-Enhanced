@@ -33,7 +33,7 @@ while {true} do {
     if (_totalWeight <= 0) exitWith {};
 
     private _roll = random _totalWeight;
-    private _next = _candidates#(count _candidates - 1);
+    private _next = _candidates select -1;
     {
         _roll = _roll - ((_x getVariable ["Chance", 100]) min 100 max 0);
         if (_roll < 0) exitWith {_next = _x};

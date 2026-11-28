@@ -1,5 +1,3 @@
-class ctrlDefault;
-class ctrlDefaultText;
 class ctrlListbox;
 class ctrlEdit;
 class ctrlButton;

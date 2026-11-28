@@ -104,7 +104,7 @@ private _trapInventory = {
                     } forEach _crew;
                 } else {
                     // Add vehicle to destruction array
-                    _crew = _crew + [vehicle _object];
+                    _crew pushBack vehicle _object;
                     {
                         [QGVAR(KillUnitServer), [_x]] call CBA_fnc_serverEvent;
                     } forEach _crew;

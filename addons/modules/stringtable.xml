@@ -1458,29 +1458,11 @@
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_FlareSize_Tooltip">
             <English>Size in meters of the flare.\n\nNumber &gt; 0</English>
         </Key>
-        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightConeAmbientColor_DisplayName">
-            <English>Lightcone Ambient Color</English>
-        </Key>
-        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightConeAmbientColor_Tooltip">
-            <English>Color of the ambient light around the lightcone.\n\nArray [R,G,B] - Values: 0-1</English>
-        </Key>
-        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightConeColor_DisplayName">
-            <English>Lightcone Color</English>
-        </Key>
-        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightConeColor_Tooltip">
-            <English>Color of the lightcone itself.\n\nArray [R,G,B] - Values: 0-1</English>
-        </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightConeIntensity_DisplayName">
             <English>Lightcone Intensity</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightConeIntensity_Tooltip">
             <English>Overall brightness of the lightcone.\n\nNumber &gt; 0</English>
-        </Key>
-        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightConePars_DisplayName">
-            <English>Lightcone Params</English>
-        </Key>
-        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightConePars_Tooltip">
-            <English>Sets the lightcone params.\n\nArray of Numbers [outerAngle, innerAngle, fadeCoef]</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightconeAmbientColorBlue_DisplayName">
             <English>Lightcone Ambient Color - Blue</English>
@@ -1554,12 +1536,6 @@
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointAmbientColorRed_Tooltip">
             <English>Red value for ambient color.</English>
         </Key>
-        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointAmbientColor_DisplayName">
-            <English>Lightpoint Ambient Color</English>
-        </Key>
-        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointAmbientColor_Tooltip">
-            <English>Color of the ambient light around the lightpoint.\n\nArray [R,G,B] - Values: 0-1</English>
-        </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointColorBlue_DisplayName">
             <English>Lightpoint Color - Blue</English>
         </Key>
@@ -1578,12 +1554,6 @@
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointColorRed_Tooltip">
             <English>Red value for lightpoint color.</English>
         </Key>
-        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointColor_DisplayName">
-            <English>Lightpoint Color</English>
-        </Key>
-        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointColor_Tooltip">
-            <English>Color of the lightpoint itself.\n\nArray [R,G,B] - Values: 0-1</English>
-        </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_LightpointIntensity_DisplayName">
             <English>Lightpoint Intensity</English>
         </Key>
@@ -1592,9 +1562,6 @@
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_ModuleDescription_Description">
             <English>Creates a configurable light at the module position, with an optional flare and directional cone.</English>
-        </Key>
-        <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_Reminder">
-            <English>Reminder: The Effect - Lightpoint Module is best seen when the scenario is set to a darker time of the day!</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleEffectLightpoint_ShowDaytime_DisplayName">
             <English>Show During Daylight</English>

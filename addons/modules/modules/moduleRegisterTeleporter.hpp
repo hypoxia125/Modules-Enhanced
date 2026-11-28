@@ -15,7 +15,7 @@ class MEH_ModuleRegisterTeleporter: MEH_ModuleBase {
         class Name: Edit {
             property = QGVAR(ModuleRegisterTeleporter_Name);
             displayName = CSTRING(ModuleRegisterTeleporter_Name_DisplayName);
-            tooltip = CSTRING(ModuleRegisterTeleporter_Name_DisplayName);
+            tooltip = CSTRING(ModuleRegisterTeleporter_Name_Tooltip);
             defaultValue = """""";
             typeName = "STRING";
             verify = "STRING";
