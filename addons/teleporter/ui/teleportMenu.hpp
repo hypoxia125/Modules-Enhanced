@@ -204,7 +204,7 @@ class MEH_TeleportMenu {
             w = QUOTE(GRID_W(5));
             h = QUOTE(GRID_H(1.5));
 
-            text = "Confirm";
+            text = CSTRING(TeleportMenu_Confirm);
             class TextPos {
                 left = QUOTE(GRID_W(0.5));
                 top = QUOTE(GRID_H(0.25));
@@ -237,7 +237,7 @@ class MEH_TeleportMenu {
             w = QUOTE(GRID_W(5));
             h = QUOTE(GRID_H(1.5));
 
-            text = "Cancel";
+            text = CSTRING(TeleportMenu_Cancel);
             class TextPos {
                 left = QUOTE(GRID_W(0.5));
                 top = QUOTE(GRID_H(0.25));

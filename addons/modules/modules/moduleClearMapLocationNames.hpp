@@ -1,6 +1,6 @@
 class MEH_ModuleClearMapLocationNames: MEH_ModuleBase {
     scope = 2;
-    displayName = "Clear Map Location Names";
+    displayName = CSTRING(ModuleClearMapLocationNames_DisplayName);
     icon = "a3\modules_f\data\iconstrategicmapimage_ca.paa";
     category = "MEH_Misc";
 
@@ -22,8 +22,8 @@ class MEH_ModuleClearMapLocationNames: MEH_ModuleBase {
         class LocationTypes {
             control = "MEH_ModuleInputArray";
             defaultValue = "['NameCity','NameCityCapital','NameLocal','NameVillage']";
-            displayName = "Location Types";
-            tooltip = "CfgLocationTypes entries to change. Leave empty to change everything.";
+            displayName = CSTRING(ModuleClearMapLocationNames_LocationTypes_DisplayName);
+            tooltip = CSTRING(ModuleClearMapLocationNames_LocationTypes_Tooltip);
             expression = "_this setVariable ['%s', _value, true]";
             typeName = "ARRAY";
             property = QGVAR(ModuleClearMapLocationNames_LocationTypes);
@@ -34,9 +34,10 @@ class MEH_ModuleClearMapLocationNames: MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Removes baked-in location text on map.",
+            CSTRING(ModuleClearMapLocationNames_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_False),
+            CSTRING(ModuleDescription_Trigger_NotAccepted),
+            CSTRING(ModuleDescription_Execution_GlobalJIP),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 1;

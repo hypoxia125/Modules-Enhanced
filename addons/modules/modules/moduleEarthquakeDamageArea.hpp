@@ -1,6 +1,6 @@
 class MEH_ModuleEarthquakeDamageArea: MEH_ModuleBase {
     scope = 2;
-    displayName = "Earthquake Damage Area";
+    displayName = CSTRING(ModuleEarthquakeDamageArea_DisplayName);
     icon = "a3\data_f_argo\logos\arma3_argo_logo_small_ca.paa";
     category = "MEH_Earthquakes";
 
@@ -21,40 +21,40 @@ class MEH_ModuleEarthquakeDamageArea: MEH_ModuleBase {
     class Attributes: AttributesBase {
         class TypeMissionBuilding: Checkbox {
             property = QGVAR(ModuleEarthquakeDamageArea_TypeMissionBuilding);
-            displayName = "Mission Buildings";
-            tooltip = "Add user placed buildings to the list of damage/destroyed buildings in this area.";
+            displayName = CSTRING(ModuleEarthquakeDamageArea_TypeMissionBuilding_DisplayName);
+            tooltip = CSTRING(ModuleEarthquakeDamageArea_TypeMissionBuilding_Tooltip);
             defaultValue = "true";
             typeName = "BOOL";
         };
 
         class TypeBuilding: Checkbox {
             property = QGVAR(ModuleEarthquakeDamageArea_TypeBuilding);
-            displayName = "Terrain Buildings";
-            tooltip = "Add terrain buildings to the list of damage/destroyed buildings in this area.";
+            displayName = CSTRING(ModuleEarthquakeDamageArea_TypeBuilding_DisplayName);
+            tooltip = CSTRING(ModuleEarthquakeDamageArea_TypeBuilding_Tooltip);
             defaultValue = "true";
             typeName = "BOOL";
         };
 
         class TypeWall: Checkbox {
             property = QGVAR(ModuleEarthquakeDamageArea_TypeWall);
-            displayName = "Terrain Walls";
-            tooltip = "Add terrain walls to the list of damage/destroyed buildings in this area.\n\n**RESOURCE INTENSIVE**";
+            displayName = CSTRING(ModuleEarthquakeDamageArea_TypeWall_DisplayName);
+            tooltip = CSTRING(ModuleEarthquakeDamageArea_TypeWall_Tooltip);
             defaultValue = "false";
             typeName = "BOOL";
         };
 
         class TypeTree: Checkbox {
             property = QGVAR(ModuleEarthquakeDamageArea_TypeTree);
-            displayName = "Terrain Trees";
-            tooltip = "Add terrain trees to the list of damage/destroyed buildings in this area.\n\n**RESOURCE INTENSIVE**";
+            displayName = CSTRING(ModuleEarthquakeDamageArea_TypeTree_DisplayName);
+            tooltip = CSTRING(ModuleEarthquakeDamageArea_TypeTree_Tooltip);
             defaultValue = "false";
             typeName = "BOOL";
         };
 
         class TypePowerlines: Checkbox {
             property = QGVAR(ModuleEarthquakeDamageArea_TypePowerlines);
-            displayName = "Terrain Powerlines";
-            tooltip = "Add terrain powerlines to the list of damage/destroyed buildings in this area.";
+            displayName = CSTRING(ModuleEarthquakeDamageArea_TypePowerlines_DisplayName);
+            tooltip = CSTRING(ModuleEarthquakeDamageArea_TypePowerlines_Tooltip);
             defaultValue = "false";
             typeName = "BOOL";
         };
@@ -64,9 +64,10 @@ class MEH_ModuleEarthquakeDamageArea: MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Defines an area for the connected Earthquake Epicenter module to damage buildings during the earthquake. Damage is directly related to the magnitude of the quake. A magnitude of 3 will result in all buildings being damaged 30% while also having 30% of those buildings be completely destroyed.",
+            CSTRING(ModuleEarthquakeDamageArea_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_False),
+            CSTRING(ModuleDescription_Trigger_NotAccepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 1;

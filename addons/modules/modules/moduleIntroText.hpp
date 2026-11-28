@@ -1,6 +1,6 @@
 class MEH_ModuleIntroText: MEH_ModuleBase {
     scope = 2;
-    displayName = "Intro Text";
+    displayName = CSTRING(ModuleIntroText_DisplayName);
     icon = "a3\ui_f\data\gui\rsc\rscdisplayarcademap\icon_clear_ca.paa";
     category = "MEH_Cinematics";
 
@@ -14,16 +14,16 @@ class MEH_ModuleIntroText: MEH_ModuleBase {
     class Attributes: AttributesBase {
         class Title: Edit {
             property = QGVAR(ModuleIntroText_Title);
-            displayName = "Title";
-            tooltip = "First line in sequence";
+            displayName = CSTRING(ModuleIntroText_Title_DisplayName);
+            tooltip = CSTRING(ModuleIntroText_Title_Tooltip);
             defaultValue = """Altis""";
             typeName = "STRING";
         };
 
         class TitleFont: Combo {
             property = QGVAR(ModuleIntroText_TitleFont);
-            displayName = "Title Font";
-            tooltip = "Font of the first line of the cinematic.";
+            displayName = CSTRING(ModuleIntroText_TitleFont_DisplayName);
+            tooltip = CSTRING(ModuleIntroText_TitleFont_Tooltip);
             defaultValue = 4;
             typeName = "NUMBER";
             class Values {
@@ -80,69 +80,69 @@ class MEH_ModuleIntroText: MEH_ModuleBase {
 
         class TitleFontSize: Edit {
             property = QGVAR(ModuleIntroText_TitleFontSize);
-            displayName = "Title Font Size";
-            tooltip = "Size of the first line of the cinematic.";
+            displayName = CSTRING(ModuleIntroText_TitleFontSize_DisplayName);
+            tooltip = CSTRING(ModuleIntroText_TitleFontSize_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
 
         class TitleFontColor: Combo {
             property = QGVAR(ModuleIntroText_TitleFontColor);
-            displayName = "Title Font Color";
-            tooltip = "Color of the first line of the cinematic.";
+            displayName = CSTRING(ModuleIntroText_TitleFontColor_DisplayName);
+            tooltip = CSTRING(ModuleIntroText_TitleFontColor_Tooltip);
             defaultValue = 0;
             typeName = "NUMBER";
             class Values {
                 class White {
-                    name = "White";
+                    name = CSTRING(ModuleIntroText_TitleFontColor_Values_White_Name);
                     value = 0;
                 };
                 class Black {
-                    name = "Black";
+                    name = CSTRING(ModuleIntroText_TitleFontColor_Values_Black_Name);
                     value = 1;
                 };
                 class Blue {
-                    name = "Blue";
+                    name = CSTRING(ModuleIntroText_TitleFontColor_Values_Blue_Name);
                     value = 2;
                 };
                 class Green {
-                    name = "Green";
+                    name = CSTRING(ModuleIntroText_TitleFontColor_Values_Green_Name);
                     value = 3;
                 };
                 class Yellow {
-                    name = "Yellow";
+                    name = CSTRING(ModuleIntroText_TitleFontColor_Values_Yellow_Name);
                     value = 4;
                 };
                 class Orange {
-                    name = "Orange";
+                    name = CSTRING(ModuleIntroText_TitleFontColor_Values_Orange_Name);
                     value = 5;
                 };
                 class Red {
-                    name = "Red";
+                    name = CSTRING(ModuleIntroText_TitleFontColor_Values_Red_Name);
                     value = 6;
                 };
                 class Purple {
-                    name = "Purple";
+                    name = CSTRING(ModuleIntroText_TitleFontColor_Values_Purple_Name);
                     value = 7;
                 };
                 class Blufor {
-                    name = "BLUFOR";
+                    name = CSTRING(ModuleIntroText_TitleFontColor_Values_Blufor_Name);
                     value = 8;
                 };
                 class Opfor {
-                    name = "OPFOR";
+                    name = CSTRING(ModuleIntroText_TitleFontColor_Values_Opfor_Name);
                     value = 9;
                 };
                 class Independent {
-                    name = "Independent";
+                    name = CSTRING(ModuleIntroText_TitleFontColor_Values_Independent_Name);
                     value = 10;
                 };
                 class Civilian {
-                    name = "Civilian";
+                    name = CSTRING(ModuleIntroText_TitleFontColor_Values_Civilian_Name);
                     value = 11;
                 };
                 class Unknown {
-                    name = "Unknown";
+                    name = CSTRING(ModuleIntroText_TitleFontColor_Values_Unknown_Name);
                     value = 12;
                 };
             };
@@ -150,16 +150,16 @@ class MEH_ModuleIntroText: MEH_ModuleBase {
 
         class SubTitle: Edit {
             property = QGVAR(ModuleIntroText_SubTitle);
-            displayName = "Subtitle";
-            tooltip = "Second line in sequence";
+            displayName = CSTRING(ModuleIntroText_SubTitle_DisplayName);
+            tooltip = CSTRING(ModuleIntroText_SubTitle_Tooltip);
             defaultValue = """Pyrgos Military Base""";
             typeName = "STRING";
         };
 
         class SubtitleFont: Combo {
             property = QGVAR(ModuleIntroText_SubtitleFont);
-            displayName = "Subtitle Font";
-            tooltip = "Font of the second line of the cinematic.";
+            displayName = CSTRING(ModuleIntroText_SubtitleFont_DisplayName);
+            tooltip = CSTRING(ModuleIntroText_SubtitleFont_Tooltip);
             defaultValue = 6;
             typeName = "NUMBER";
             class Values {
@@ -216,69 +216,69 @@ class MEH_ModuleIntroText: MEH_ModuleBase {
 
         class SubtitleFontSize: Edit {
             property = QGVAR(ModuleIntroText_SubtitleFontSize);
-            displayName = "Subtitle Font Size";
-            tooltip = "Size of the second line of the cinematic.";
+            displayName = CSTRING(ModuleIntroText_SubtitleFontSize_DisplayName);
+            tooltip = CSTRING(ModuleIntroText_SubtitleFontSize_Tooltip);
             defaultValue = 0.7;
             typeName = "NUMBER";
         };
 
         class SubtitleFontColor: Combo {
             property = QGVAR(ModuleIntroText_SubtitleFontColor);
-            displayName = "Subtitle Font Color";
-            tooltip = "Color of the second line of the cinematic.";
+            displayName = CSTRING(ModuleIntroText_SubtitleFontColor_DisplayName);
+            tooltip = CSTRING(ModuleIntroText_SubtitleFontColor_Tooltip);
             defaultValue = 0;
             typeName = "NUMBER";
             class Values {
                 class White {
-                    name = "White";
+                    name = CSTRING(ModuleIntroText_SubtitleFontColor_Values_White_Name);
                     value = 0;
                 };
                 class Black {
-                    name = "Black";
+                    name = CSTRING(ModuleIntroText_SubtitleFontColor_Values_Black_Name);
                     value = 1;
                 };
                 class Blue {
-                    name = "Blue";
+                    name = CSTRING(ModuleIntroText_SubtitleFontColor_Values_Blue_Name);
                     value = 2;
                 };
                 class Green {
-                    name = "Green";
+                    name = CSTRING(ModuleIntroText_SubtitleFontColor_Values_Green_Name);
                     value = 3;
                 };
                 class Yellow {
-                    name = "Yellow";
+                    name = CSTRING(ModuleIntroText_SubtitleFontColor_Values_Yellow_Name);
                     value = 4;
                 };
                 class Orange {
-                    name = "Orange";
+                    name = CSTRING(ModuleIntroText_SubtitleFontColor_Values_Orange_Name);
                     value = 5;
                 };
                 class Red {
-                    name = "Red";
+                    name = CSTRING(ModuleIntroText_SubtitleFontColor_Values_Red_Name);
                     value = 6;
                 };
                 class Purple {
-                    name = "Purple";
+                    name = CSTRING(ModuleIntroText_SubtitleFontColor_Values_Purple_Name);
                     value = 7;
                 };
                 class Blufor {
-                    name = "BLUFOR";
+                    name = CSTRING(ModuleIntroText_SubtitleFontColor_Values_Blufor_Name);
                     value = 8;
                 };
                 class Opfor {
-                    name = "OPFOR";
+                    name = CSTRING(ModuleIntroText_SubtitleFontColor_Values_Opfor_Name);
                     value = 9;
                 };
                 class Independent {
-                    name = "Independent";
+                    name = CSTRING(ModuleIntroText_SubtitleFontColor_Values_Independent_Name);
                     value = 10;
                 };
                 class Civilian {
-                    name = "Civilian";
+                    name = CSTRING(ModuleIntroText_SubtitleFontColor_Values_Civilian_Name);
                     value = 11;
                 };
                 class Unknown {
-                    name = "Unknown";
+                    name = CSTRING(ModuleIntroText_SubtitleFontColor_Values_Unknown_Name);
                     value = 12;
                 };
             };
@@ -286,16 +286,16 @@ class MEH_ModuleIntroText: MEH_ModuleBase {
 
         class Additional: Edit {
             property = QGVAR(ModuleIntroText_Additional);
-            displayName = "Additional Line";
-            tooltip = "Additional line in sequence";
+            displayName = CSTRING(ModuleIntroText_Additional_DisplayName);
+            tooltip = CSTRING(ModuleIntroText_Additional_Tooltip);
             defaultValue = """2 Hours Before Operation""";
             typeName = "STRING";
         };
 
         class AdditionalFont: Combo {
             property = QGVAR(ModuleIntroText_AdditionalFont);
-            displayName = "Additional Font";
-            tooltip = "Font of the third line of the cinematic.";
+            displayName = CSTRING(ModuleIntroText_AdditionalFont_DisplayName);
+            tooltip = CSTRING(ModuleIntroText_AdditionalFont_Tooltip);
             defaultValue = 6;
             typeName = "NUMBER";
             class Values {
@@ -352,69 +352,69 @@ class MEH_ModuleIntroText: MEH_ModuleBase {
 
         class AdditionalFontSize: Edit {
             property = QGVAR(ModuleIntroText_AdditionalFontSize);
-            displayName = "Additional Font Size";
-            tooltip = "Size of the third line of the cinematic.";
+            displayName = CSTRING(ModuleIntroText_AdditionalFontSize_DisplayName);
+            tooltip = CSTRING(ModuleIntroText_AdditionalFontSize_Tooltip);
             defaultValue = 0.5;
             typeName = "NUMBER";
         };
 
         class AdditionalFontColor: Combo {
             property = QGVAR(ModuleIntroText_AdditionalFontColor);
-            displayName = "Additional Font Color";
-            tooltip = "Color of the third line of the cinematic.";
+            displayName = CSTRING(ModuleIntroText_AdditionalFontColor_DisplayName);
+            tooltip = CSTRING(ModuleIntroText_AdditionalFontColor_Tooltip);
             defaultValue = 0;
             typeName = "NUMBER";
             class Values {
                 class White {
-                    name = "White";
+                    name = CSTRING(ModuleIntroText_AdditionalFontColor_Values_White_Name);
                     value = 0;
                 };
                 class Black {
-                    name = "Black";
+                    name = CSTRING(ModuleIntroText_AdditionalFontColor_Values_Black_Name);
                     value = 1;
                 };
                 class Blue {
-                    name = "Blue";
+                    name = CSTRING(ModuleIntroText_AdditionalFontColor_Values_Blue_Name);
                     value = 2;
                 };
                 class Green {
-                    name = "Green";
+                    name = CSTRING(ModuleIntroText_AdditionalFontColor_Values_Green_Name);
                     value = 3;
                 };
                 class Yellow {
-                    name = "Yellow";
+                    name = CSTRING(ModuleIntroText_AdditionalFontColor_Values_Yellow_Name);
                     value = 4;
                 };
                 class Orange {
-                    name = "Orange";
+                    name = CSTRING(ModuleIntroText_AdditionalFontColor_Values_Orange_Name);
                     value = 5;
                 };
                 class Red {
-                    name = "Red";
+                    name = CSTRING(ModuleIntroText_AdditionalFontColor_Values_Red_Name);
                     value = 6;
                 };
                 class Purple {
-                    name = "Purple";
+                    name = CSTRING(ModuleIntroText_AdditionalFontColor_Values_Purple_Name);
                     value = 7;
                 };
                 class Blufor {
-                    name = "BLUFOR";
+                    name = CSTRING(ModuleIntroText_AdditionalFontColor_Values_Blufor_Name);
                     value = 8;
                 };
                 class Opfor {
-                    name = "OPFOR";
+                    name = CSTRING(ModuleIntroText_AdditionalFontColor_Values_Opfor_Name);
                     value = 9;
                 };
                 class Independent {
-                    name = "Independent";
+                    name = CSTRING(ModuleIntroText_AdditionalFontColor_Values_Independent_Name);
                     value = 10;
                 };
                 class Civilian {
-                    name = "Civilian";
+                    name = CSTRING(ModuleIntroText_AdditionalFontColor_Values_Civilian_Name);
                     value = 11;
                 };
                 class Unknown {
-                    name = "Unknown";
+                    name = CSTRING(ModuleIntroText_AdditionalFontColor_Values_Unknown_Name);
                     value = 12;
                 };
             };
@@ -425,9 +425,10 @@ class MEH_ModuleIntroText: MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Creates an intro typing text at bottom right of screen. Title, subtitle, and current time.",
+            CSTRING(ModuleIntroText_ModuleDescription_Description),
             "",
-            CSTRING(MEH_Modules_ModuleDescription_TriggerActivated_True),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_Global),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 0;

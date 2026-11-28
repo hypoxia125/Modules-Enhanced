@@ -1,6 +1,6 @@
 class MEH_ModuleMapAnimationStart: MEH_ModuleBase {
     scope = 2;
-    displayName = "(DEV) Map Animation: Start";
+    displayName = CSTRING(ModuleMapAnimationStart_DisplayName);
     // icon = "";
     category = "MEH_Cinematics";
 
@@ -14,41 +14,41 @@ class MEH_ModuleMapAnimationStart: MEH_ModuleBase {
     class Attributes: AttributesBase {
         class Force: Checkbox {
             property = QGVAR(ModuleMapAnimationStart_Force);
-            displayName = "Forced";
-            tooltip = "Forces the viewers to enter the map and disables movement on map and menus. Can cause a permanent map lock if you don't set up the modules right. Suggested to use when you absolutely know your setup works and is reliable.";
+            displayName = CSTRING(ModuleMapAnimationStart_Force_DisplayName);
+            tooltip = CSTRING(ModuleMapAnimationStart_Force_Tooltip);
             defaultValue = "false";
             typeName = "BOOL";
         };
 
         class AffectedUnits: Combo {
             property = QGVAR(ModuleMapAnimationStart_Side);
-            displayName = "Affected Units";
-            tooltip = "Side or synced units to apply the map animation series to.";
+            displayName = CSTRING(ModuleMapAnimationStart_AffectedUnits_DisplayName);
+            tooltip = CSTRING(ModuleMapAnimationStart_AffectedUnits_Tooltip);
             defaultValue = 5;
             typeName = "NUMBER";
             class Values {
                 class West {
-                    name = "BLUFOR";
+                    name = CSTRING(ModuleMapAnimationStart_AffectedUnits_Values_West_Name);
                     value = 0;
                 };
                 class East {
-                    name = "OPFOR";
+                    name = CSTRING(ModuleMapAnimationStart_AffectedUnits_Values_East_Name);
                     value = 1;
                 };
                 class Independent {
-                    name = "Independent";
+                    name = CSTRING(ModuleMapAnimationStart_AffectedUnits_Values_Independent_Name);
                     value = 2;
                 };
                 class Civilian {
-                    name = "Civilian";
+                    name = CSTRING(ModuleMapAnimationStart_AffectedUnits_Values_Civilian_Name);
                     value = 3;
                 };
                 class Everyone {
-                    name = "Everyone";
+                    name = CSTRING(ModuleMapAnimationStart_AffectedUnits_Values_Everyone_Name);
                     value = 4;
                 };
                 class SyncedUnits {
-                    name = "Synced Units";
+                    name = CSTRING(ModuleMapAnimationStart_AffectedUnits_Values_SyncedUnits_Name);
                     value = 5;
                 };
             };
@@ -56,8 +56,8 @@ class MEH_ModuleMapAnimationStart: MEH_ModuleBase {
 
         class FinalDelay: Edit {
             property = QGVAR(ModuleMapAnimationStart_FinalDelay);
-            displayName = "Final Delay";
-            tooltip = "Delay to keep map open after all animations have finished. Suggested to take 'Time Until Start' value from last animation and add your delay to that for a final value.";
+            displayName = CSTRING(ModuleMapAnimationStart_FinalDelay_DisplayName);
+            tooltip = CSTRING(ModuleMapAnimationStart_FinalDelay_Tooltip);
             defaultValue = 3;
             typeName = "NUMBER";
         };
@@ -67,10 +67,10 @@ class MEH_ModuleMapAnimationStart: MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Starts a full map animation sequence with synced Map Animation Add modules chained together.",
-            "Setup: MapAnimationStart -> MapAnimationAdd -> MapAnimationAdd -> etc",
+            CSTRING(ModuleMapAnimationStart_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_True),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_Global),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 0;

@@ -1,5 +1,11 @@
 #include "script_component.hpp"
 
+#define PLACEMENT_RADIUS 5
+#define PLACEMENT_MAX_ATTEMPTS 1000
+#define PLACEMENT_OBJECT_CLEARANCE 3
+#define BUILDING_CHECK_HEIGHT 50
+#define BUILDING_WALL_CHECK_RADIUS 5
+
 params [
     ["_unit", objNull, [objNull]],
     ["_object", objNull, [objNull]],
@@ -20,8 +26,9 @@ _layer cutText [
     "BLACK OUT", 3, true, true
 ];
 
-[{
+[_unit, _object, _travelTime] spawn {
     params ["_unit", "_object", "_travelTime"];
+    sleep 4;
 
     [QGVAR(hideObjectForTeleport), [_unit, true]] call CBA_fnc_localEvent;
 
@@ -37,8 +44,7 @@ _layer cutText [
         };
     };
 
-    [{
-        params ["_unit", "_object", "_travelTime"];
+    sleep (_travelTime max 0);
 
         private _openCargo = [_object, "cargo"] call FUNC(findOpenVehiclePosition) > 0;
         private _openCommander = [_object, "commander"] call FUNC(findOpenVehiclePosition) > 0;
@@ -63,8 +69,8 @@ _layer cutText [
             private _pos = getPosASL _object;
             private _height = _pos select 2;
 
-            private _posRadius = 5;
-            for "_i" from 0 to 1000 do {
+            private _posRadius = PLACEMENT_RADIUS;
+            for "_i" from 0 to PLACEMENT_MAX_ATTEMPTS do {
                 private _candidate = getPosASL _object getPos [_posRadius * sqrt random 1, random 360];
                 _candidate set [2, _height];
 
@@ -72,18 +78,18 @@ _layer cutText [
 				private _onSurface = count (lineIntersectsSurfaces [_candidate vectorAdd [0,0,1], _candidate vectorAdd [0,0,-2], _unit, _object, true, 1, "GEOM", "NONE"]) > 0;
 
                 // Find if in building
-                private _inBuilding = (lineIntersectsSurfaces [_candidate vectorAdd [0,0,1],_candidate vectorAdd [0,0,50],_unit,_object,true,1,"GEOM","NONE"] apply {_x select 3}) select {_x isKindOf "House"} isNotEqualTo [];
+                private _inBuilding = (lineIntersectsSurfaces [_candidate vectorAdd [0,0,1],_candidate vectorAdd [0,0,BUILDING_CHECK_HEIGHT],_unit,_object,true,1,"GEOM","NONE"] apply {_x select 3}) select {_x isKindOf "House"} isNotEqualTo [];
 
                 // Find if near an object
-                private _nearToTerrainObjects = nearestTerrainObjects [_candidate,[],3,false,false] isNotEqualTo [];
-                private _nearToObjects = _candidate nearObjects 3 isNotEqualTo [];
+                private _nearToTerrainObjects = nearestTerrainObjects [_candidate,[],PLACEMENT_OBJECT_CLEARANCE,false,false] isNotEqualTo [];
+                private _nearToObjects = _candidate nearObjects PLACEMENT_OBJECT_CLEARANCE isNotEqualTo [];
 
                 if !(_onSurface) then {continue};
 
                 switch true do {
                     case (_inBuilding): {
-                        private _nearWallsX = count (lineIntersectsSurfaces [_candidate vectorAdd [-5,0,1], _candidate vectorAdd [5,0,1], _unit, _object, true, 1, "GEOM", "NONE"]) > 0;
-                        private _nearWallsY = count (lineIntersectsSurfaces [_candidate vectorAdd [0,-5,1], _candidate vectorAdd [0,5,1], _unit, _object, true, 1, "GEOM", "NONE"]) > 0;
+                        private _nearWallsX = count (lineIntersectsSurfaces [_candidate vectorAdd [-BUILDING_WALL_CHECK_RADIUS,0,1], _candidate vectorAdd [BUILDING_WALL_CHECK_RADIUS,0,1], _unit, _object, true, 1, "GEOM", "NONE"]) > 0;
+                        private _nearWallsY = count (lineIntersectsSurfaces [_candidate vectorAdd [0,-BUILDING_WALL_CHECK_RADIUS,1], _candidate vectorAdd [0,BUILDING_WALL_CHECK_RADIUS,1], _unit, _object, true, 1, "GEOM", "NONE"]) > 0;
 
                         if (_nearWallsX || _nearWallsY) then {
                             TRACE_1("MEH_Teleporter:: Position In Building Too Close To Walls: %1",_candidate);
@@ -126,5 +132,4 @@ _layer cutText [
             LLSTRING(teleportedNotification),
             "BLACK IN", 3, true, true
         ];
-    }, [_unit, _object, _travelTime], _travelTime] call CBA_fnc_waitAndExecute;
-}, [_unit, _object, _travelTime], 4] call CBA_fnc_waitAndExecute;
+};

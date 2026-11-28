@@ -1,6 +1,6 @@
 class MEH_ModuleVehicleServiceStation: MEH_ModuleBase {
     scope = 2;
-    displayName = "Vehicle Service Station";
+    displayName = CSTRING(ModuleVehicleServiceStation_DisplayName);
     icon = "a3\ui_f\data\igui\cfg\simpletasks\types\repair_ca.paa";
     category = "MEH_Logistics";
 
@@ -22,25 +22,25 @@ class MEH_ModuleVehicleServiceStation: MEH_ModuleBase {
     class Attributes: AttributesBase {
         class Side: Combo {
             property = QGVAR(ModuleVehicleServiceStation_Side);
-            displayName = "Side";
-            tooltip = "Side that Vehicle Service Station belongs to.";
+            displayName = CSTRING(ModuleVehicleServiceStation_Side_DisplayName);
+            tooltip = CSTRING(ModuleVehicleServiceStation_Side_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
             class Values {
                 class East {
-                    name = "OPFOR";
+                    name = CSTRING(ModuleVehicleServiceStation_Side_Values_East_Name);
                     value = 0;
                 };
                 class West {
-                    name = "BLUFOR";
+                    name = CSTRING(ModuleVehicleServiceStation_Side_Values_West_Name);
                     value = 1;
                 };
                 class Independent {
-                    name = "INDEPENDENT";
+                    name = CSTRING(ModuleVehicleServiceStation_Side_Values_Independent_Name);
                     value = 2;
                 };
                 class Civilian {
-                    name = "CIVILIAN";
+                    name = CSTRING(ModuleVehicleServiceStation_Side_Values_Civilian_Name);
                     value = 3;
                 };
             };
@@ -49,8 +49,8 @@ class MEH_ModuleVehicleServiceStation: MEH_ModuleBase {
         // Rearm
         class Rearm: Checkbox {
             property = QGVAR(ModuleVehicleServiceStation_Rearm);
-            displayName = "Rearm";
-            tooltip = "Enable vehicle rearming. Rearms fully per tick.";
+            displayName = CSTRING(ModuleVehicleServiceStation_Rearm_DisplayName);
+            tooltip = CSTRING(ModuleVehicleServiceStation_Rearm_Tooltip);
             defaultValue = "true";
             typeName = "BOOL";
         };
@@ -67,17 +67,17 @@ class MEH_ModuleVehicleServiceStation: MEH_ModuleBase {
         // Repair
         class Repair: Checkbox {
             property = QGVAR(ModuleVehicleServiceStation_Repair);
-            displayName = "Repair";
-            tooltip = "Enable vehicle repairing";
+            displayName = CSTRING(ModuleVehicleServiceStation_Repair_DisplayName);
+            tooltip = CSTRING(ModuleVehicleServiceStation_Repair_Tooltip);
             defaultValue = "true";
             typeName = "BOOL";
         };
         class RepairPerTick {
             control = "MEH_ModuleVehicleServiceStation_RepairPerTick";
             property = QGVAR(ModuleVehicleServiceStation_RepairPerTick);
-            displayName = "Repair Per Tick";
+            displayName = CSTRING(ModuleVehicleServiceStation_RepairPerTick_DisplayName);
             expression = "_this setVariable ['%s', _value, true]";
-            tooltip = "Percent of vehicle to repair per tick.";
+            tooltip = CSTRING(ModuleVehicleServiceStation_RepairPerTick_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -85,17 +85,17 @@ class MEH_ModuleVehicleServiceStation: MEH_ModuleBase {
         // Refuel
         class Refuel: Checkbox {
             property = QGVAR(ModuleVehicleServiceStation_Refuel);
-            displayName = "Refuel";
-            tooltip = "Enable vehicle refueling";
+            displayName = CSTRING(ModuleVehicleServiceStation_Refuel_DisplayName);
+            tooltip = CSTRING(ModuleVehicleServiceStation_Refuel_Tooltip);
             defaultValue = "true";
             typeName = "BOOL";
         };
         class RefuelPerTick {
             control = "MEH_ModuleVehicleServiceStation_RefuelPerTick";
             property = QGVAR(ModuleVehicleServiceStation_RefuelPerTick);
-            displayName = "Refuel Per Tick";
+            displayName = CSTRING(ModuleVehicleServiceStation_RefuelPerTick_DisplayName);
             expression = "_this setVariable ['%s', _value, true]";
-            tooltip = "Percent of vehicle to refuel per tick.";
+            tooltip = CSTRING(ModuleVehicleServiceStation_RefuelPerTick_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -103,8 +103,8 @@ class MEH_ModuleVehicleServiceStation: MEH_ModuleBase {
         class Tickrate {
             control = "MEH_ModuleVehicleServiceStation_Tickrate";
             property = QGVAR(ModuleVehicleServiceStation_Tickrate);
-            displayName = "Tick Rate";
-            tooltip = "Time (s) between each tick.";
+            displayName = CSTRING(ModuleVehicleServiceStation_Tickrate_DisplayName);
+            tooltip = CSTRING(ModuleVehicleServiceStation_Tickrate_Tooltip);
             expression = "_this setVariable ['%s', _value, true]";
             defaultValue = 1;
             typeName = "NUMBER";
@@ -112,8 +112,8 @@ class MEH_ModuleVehicleServiceStation: MEH_ModuleBase {
 
         class ShowMapMarker: Checkbox {
             property = QGVAR(ModuleVehicleServiceStation_ShowMapMarker);
-            displayName = "Show Global Map Marker";
-            tooltip = "Show map marker on map for faction, or all factions.";
+            displayName = CSTRING(ModuleVehicleServiceStation_ShowMapMarker_DisplayName);
+            tooltip = CSTRING(ModuleVehicleServiceStation_ShowMapMarker_Tooltip);
             defaultValue = "false";
             typeName = "BOOL";
         };
@@ -123,10 +123,10 @@ class MEH_ModuleVehicleServiceStation: MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Creates an area that can repair, rearm, and/or refuel vehicles within. Can be toggled with repeatable trigger.",
+            CSTRING(ModuleVehicleServiceStation_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_Optional),
-            CSTRING(ModuleDescription_TriggerActivated_Server),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_True)
         };
         position = 1;

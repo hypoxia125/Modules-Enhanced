@@ -1,6 +1,6 @@
 class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
     scope = 2;
-    displayName = "Lightpoint";
+    displayName = CSTRING(ModuleEffectLightpoint_DisplayName);
     icon = "a3\modules_f_curator\data\portraitflare_ca.paa";
     category = "MEH_Effects";
 
@@ -24,8 +24,8 @@ class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
             control = "MEH_ModuleEffectFire_Colors";
             property = QGVAR(ModuleEffectLightpoint_LightpointColorRed);
             expression = "_this setVariable ['%s', _value, true]";
-            displayName = "Lightpoint Color - Red";
-            tooltip = "Red value for lightpoint color.";
+            displayName = CSTRING(ModuleEffectLightpoint_LightpointColorRed_DisplayName);
+            tooltip = CSTRING(ModuleEffectLightpoint_LightpointColorRed_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -34,8 +34,8 @@ class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
             control = "MEH_ModuleEffectFire_Colors";
             property = QGVAR(ModuleEffectLightpoint_LightpointColorGreen);
             expression = "_this setVariable ['%s', _value, true]";
-            displayName = "Lightpoint Color - Green";
-            tooltip = "Green value for lightpoint color.";
+            displayName = CSTRING(ModuleEffectLightpoint_LightpointColorGreen_DisplayName);
+            tooltip = CSTRING(ModuleEffectLightpoint_LightpointColorGreen_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -44,8 +44,8 @@ class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
             control = "MEH_ModuleEffectFire_Colors";
             property = QGVAR(ModuleEffectLightpoint_LightpointColorBlue);
             expression = "_this setVariable ['%s', _value, true]";
-            displayName = "Lightpoint Color - Blue";
-            tooltip = "Blue value for lightpoint color.";
+            displayName = CSTRING(ModuleEffectLightpoint_LightpointColorBlue_DisplayName);
+            tooltip = CSTRING(ModuleEffectLightpoint_LightpointColorBlue_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -54,8 +54,8 @@ class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
             control = "MEH_ModuleEffectFire_Colors";
             property = QGVAR(ModuleEffectLightpoint_LightpointAmbientColorRed);
             expression = "_this setVariable ['%s', _value, true]";
-            displayName = "Lightpoint Ambient Color - Red";
-            tooltip = "Red value for ambient color.";
+            displayName = CSTRING(ModuleEffectLightpoint_LightpointAmbientColorRed_DisplayName);
+            tooltip = CSTRING(ModuleEffectLightpoint_LightpointAmbientColorRed_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -64,8 +64,8 @@ class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
             control = "MEH_ModuleEffectFire_Colors";
             property = QGVAR(ModuleEffectLightpoint_LightpointAmbientColorGreen);
             expression = "_this setVariable ['%s', _value, true]";
-            displayName = "Lightpoint Ambient Color - Green";
-            tooltip = "Green value for ambient color.";
+            displayName = CSTRING(ModuleEffectLightpoint_LightpointAmbientColorGreen_DisplayName);
+            tooltip = CSTRING(ModuleEffectLightpoint_LightpointAmbientColorGreen_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -74,8 +74,8 @@ class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
             control = "MEH_ModuleEffectFire_Colors";
             property = QGVAR(ModuleEffectLightpoint_LightpointAmbientColorBlue);
             expression = "_this setVariable ['%s', _value, true]";
-            displayName = "Lightpoint Ambient Color - Blue";
-            tooltip = "Blue value for ambient color.";
+            displayName = CSTRING(ModuleEffectLightpoint_LightpointAmbientColorBlue_DisplayName);
+            tooltip = CSTRING(ModuleEffectLightpoint_LightpointAmbientColorBlue_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -135,8 +135,8 @@ class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
             control = "MEH_ModuleEffectFire_Colors";
             property = QGVAR(ModuleEffectLightpoint_LightconeColorRed);
             expression = "_this setVariable ['%s', _value, true]";
-            displayName = "Lightcone Color - Red";
-            tooltip = "Red value for lightcone color.";
+            displayName = CSTRING(ModuleEffectLightpoint_LightconeColorRed_DisplayName);
+            tooltip = CSTRING(ModuleEffectLightpoint_LightconeColorRed_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -145,8 +145,8 @@ class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
             control = "MEH_ModuleEffectFire_Colors";
             property = QGVAR(ModuleEffectLightpoint_LightconeColorGreen);
             expression = "_this setVariable ['%s', _value, true]";
-            displayName = "Lightcone Color - Green";
-            tooltip = "Green value for lightcone color.";
+            displayName = CSTRING(ModuleEffectLightpoint_LightconeColorGreen_DisplayName);
+            tooltip = CSTRING(ModuleEffectLightpoint_LightconeColorGreen_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -155,8 +155,8 @@ class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
             control = "MEH_ModuleEffectFire_Colors";
             property = QGVAR(ModuleEffectLightpoint_LightconeColorBlue);
             expression = "_this setVariable ['%s', _value, true]";
-            displayName = "Lightcone Color - Blue";
-            tooltip = "Blue value for lightcone color.";
+            displayName = CSTRING(ModuleEffectLightpoint_LightconeColorBlue_DisplayName);
+            tooltip = CSTRING(ModuleEffectLightpoint_LightconeColorBlue_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -165,8 +165,8 @@ class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
             control = "MEH_ModuleEffectFire_Colors";
             property = QGVAR(ModuleEffectLightpoint_LightconeAmbientColorRed);
             expression = "_this setVariable ['%s', _value, true]";
-            displayName = "Lightcone Ambient Color - Red";
-            tooltip = "Red value for ambient color.";
+            displayName = CSTRING(ModuleEffectLightpoint_LightconeAmbientColorRed_DisplayName);
+            tooltip = CSTRING(ModuleEffectLightpoint_LightconeAmbientColorRed_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -175,8 +175,8 @@ class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
             control = "MEH_ModuleEffectFire_Colors";
             property = QGVAR(ModuleEffectLightpoint_LightconeAmbientColorGreen);
             expression = "_this setVariable ['%s', _value, true]";
-            displayName = "Lightcone Ambient Color - Green";
-            tooltip = "Green value for ambient color.";
+            displayName = CSTRING(ModuleEffectLightpoint_LightconeAmbientColorGreen_DisplayName);
+            tooltip = CSTRING(ModuleEffectLightpoint_LightconeAmbientColorGreen_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -185,8 +185,8 @@ class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
             control = "MEH_ModuleEffectFire_Colors";
             property = QGVAR(ModuleEffectLightpoint_LightconeAmbientColorBlue);
             expression = "_this setVariable ['%s', _value, true]";
-            displayName = "Lightcone Ambient Color - Blue";
-            tooltip = "Blue value for ambient color.";
+            displayName = CSTRING(ModuleEffectLightpoint_LightconeAmbientColorBlue_DisplayName);
+            tooltip = CSTRING(ModuleEffectLightpoint_LightconeAmbientColorBlue_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -204,8 +204,8 @@ class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
             control = "MEH_ModuleEffectLightpoint_LightconeParams";
             property = QGVAR(ModuleEffectLightpoint_LightconeOuter);
             expression = "_this setVariable ['%s', _value, true]";
-            displayName = "Lightcone Outer Angle";
-            tooltip = "The degrees of the outer edges from the center.";
+            displayName = CSTRING(ModuleEffectLightpoint_LightconeOuter_DisplayName);
+            tooltip = CSTRING(ModuleEffectLightpoint_LightconeOuter_Tooltip);
             defaultValue = 120;
             typeName = "NUMBER";
         };
@@ -214,16 +214,16 @@ class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
             control = "MEH_ModuleEffectLightpoint_LightconeParams";
             property = QGVAR(ModuleEffectLightpoint_LightconeInner);
             expression = "_this setVariable ['%s', _value, true]";
-            displayName = "Lightcone Inner Angle";
-            tooltip = "The degrees of the inner edges from the center.";
+            displayName = CSTRING(ModuleEffectLightpoint_LightconeInner_DisplayName);
+            tooltip = CSTRING(ModuleEffectLightpoint_LightconeInner_Tooltip);
             defaultValue = 30;
             typeName = "NUMBER";
         };
 
         class LightconeFade: Edit {
             property = QGVAR(ModuleEffectLightpoint_LightconeFade);
-            displayName = "Lightcone Fade Coef";
-            tooltip = "How much the lightcone fades per a distance.";
+            displayName = CSTRING(ModuleEffectLightpoint_LightconeFade_DisplayName);
+            tooltip = CSTRING(ModuleEffectLightpoint_LightconeFade_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -235,8 +235,8 @@ class MEH_ModuleEffectLightpoint: MEH_ModuleBase {
         description[] = {
             CSTRING(ModuleEffectLightpoint_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_Optional),
-            CSTRING(ModuleDescription_TriggerActivated_Local),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_GlobalJIP),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 1;

@@ -20,8 +20,8 @@ if (_travelTime == -1) then {
 // Set grid location
 (ctrlParent _control displayCtrl IDC_DESTGRID) ctrlSetText (str _gridLoc);
 // Set grid distance
-(ctrlParent _control displayCtrl IDC_DESTDIST) ctrlSetText (FORMAT_1("%1 meters",round _travelDistance));
+(ctrlParent _control displayCtrl IDC_DESTDIST) ctrlSetText (format [LLSTRING(TeleportMenu_DistanceValue), round _travelDistance]);
 // Set travel time
-(ctrlParent _control displayCtrl IDC_DESTTIME) ctrlSetText (FORMAT_1("%1 seconds",round _travelTime));
+(ctrlParent _control displayCtrl IDC_DESTTIME) ctrlSetText (format [LLSTRING(TeleportMenu_TimeValue), round _travelTime]);
 
 [QGVAR(teleportMenu_updateInfo), [_gridLoc, round _travelDistance, round _travelTime]] call CBA_fnc_localEvent;

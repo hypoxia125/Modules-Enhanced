@@ -1,6 +1,6 @@
 class MEH_ModuleFadeScreen: MEH_ModuleBase {
     scope = 2;
-    displayName = "Fade Screen";
+    displayName = CSTRING(ModuleFadeScreen_DisplayName);
     icon = "a3\data_f\flashgradient_ca.paa";
     category = "MEH_Cinematics";
 
@@ -14,17 +14,17 @@ class MEH_ModuleFadeScreen: MEH_ModuleBase {
     class Attributes: AttributesBase {
         class InOut: Combo {
             property = QGVAR(ModuleFadeScreen_InOut);
-            displayName = "In/Out";
-            tooltip = "Is the module going to fade in, or fade out?";
+            displayName = CSTRING(ModuleFadeScreen_InOut_DisplayName);
+            tooltip = CSTRING(ModuleFadeScreen_InOut_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
             class Values {
                 class In {
-                    name = "In";
+                    name = CSTRING(ModuleFadeScreen_InOut_Values_In_Name);
                     value = 0;
                 };
                 class Out {
-                    name = "Out";
+                    name = CSTRING(ModuleFadeScreen_InOut_Values_Out_Name);
                     value = 1;
                 };
             };
@@ -32,17 +32,17 @@ class MEH_ModuleFadeScreen: MEH_ModuleBase {
 
         class Color: Combo {
             property = QGVAR(ModuleFadeScreen_Color);
-            displayName = "Color";
-            tooltip = "Color of the fade";
+            displayName = CSTRING(ModuleFadeScreen_Color_DisplayName);
+            tooltip = CSTRING(ModuleFadeScreen_Color_Tooltip);
             defaultValue = 0;
             typeName = "NUMBER";
             class Values {
                 class Black {
-                    name = "Black";
+                    name = CSTRING(ModuleFadeScreen_Color_Values_Black_Name);
                     value = 0;
                 };
                 class White {
-                    name = "White";
+                    name = CSTRING(ModuleFadeScreen_Color_Values_White_Name);
                     value = 1;
                 };
             };
@@ -50,8 +50,8 @@ class MEH_ModuleFadeScreen: MEH_ModuleBase {
 
         class Duration: Edit {
             property = QGVAR(ModuleFadeScreen_Duration);
-            displayName = "Fade Duration (s)";
-            tooltip = "How long it takes for the screen to fade";
+            displayName = CSTRING(ModuleFadeScreen_Duration_DisplayName);
+            tooltip = CSTRING(ModuleFadeScreen_Duration_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -61,9 +61,10 @@ class MEH_ModuleFadeScreen: MEH_ModuleBase {
 
     class ModuleDescription: ModuleDescription {
         description[] = {
-            "Fades the screen in and out with choice of colors.",
+            CSTRING(ModuleFadeScreen_ModuleDescription_Description),
             "",
-            CSTRING(MEH_Modules_ModuleDescription_TriggerActivated_True),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_Global),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 0;

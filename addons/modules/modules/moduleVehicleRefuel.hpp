@@ -1,6 +1,6 @@
 class MEH_ModuleVehicleRefuel: MEH_ModuleBase {
     scope = 2;
-    displayName = "Vehicle Auto-Refuel";
+    displayName = CSTRING(ModuleVehicleRefuel_DisplayName);
     icon = "a3\ui_f\data\igui\cfg\simpletasks\types\refuel_ca.paa";
     category = "MEH_Logistics";
 
@@ -25,8 +25,8 @@ class MEH_ModuleVehicleRefuel: MEH_ModuleBase {
 
         class RefuelCount: Edit {
             property = QGVAR(ModuleVehicleRefuel_RefuelCount);
-            displayName = "Refuel Tickets";
-            tooltip = "How many times this module will refuel the vehicle.";
+            displayName = CSTRING(ModuleVehicleRefuel_RefuelCount_DisplayName);
+            tooltip = CSTRING(ModuleVehicleRefuel_RefuelCount_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
@@ -35,16 +35,16 @@ class MEH_ModuleVehicleRefuel: MEH_ModuleBase {
             control = "MEH_ModuleVehicleRepair_Percent";
             expression = "_this setVariable ['%s', _value, true]";
             property = QGVAR(ModuleVehicleRefuel_Percent);
-            displayName = "Refuel Percent";
-            tooltip = "Percent to add to the current fuel of the vehicle per tick.";
+            displayName = CSTRING(ModuleVehicleRefuel_Percent_DisplayName);
+            tooltip = CSTRING(ModuleVehicleRefuel_Percent_Tooltip);
             defaultValue = 1;
             typeName = "NUMBER";
         };
 
         class RunImmediately: Checkbox {
             property = QGVAR(ModuleVehicleRefuel_RunImmediately);
-            displayName = "Refuel Immediately When Triggered";
-            tooltip = "When this module is triggered, it will immediately refuel the vehicle rather than waiting for the delay. Will then continue with delay if refuel count allows. You should only use this if using large time delays.";
+            displayName = CSTRING(ModuleVehicleRefuel_RunImmediately_DisplayName);
+            tooltip = CSTRING(ModuleVehicleRefuel_RunImmediately_Tooltip);
             defaultValue = "false";
             typeName = "BOOL";
         };
@@ -56,8 +56,8 @@ class MEH_ModuleVehicleRefuel: MEH_ModuleBase {
         description[] = {
             CSTRING(ModuleVehicleRefuel_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_Optional),
-            CSTRING(ModuleDescription_TriggerActivated_Server),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_Server),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 0;

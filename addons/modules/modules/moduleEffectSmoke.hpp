@@ -1,6 +1,6 @@
 class MEH_ModuleEffectSmoke: MEH_ModuleBase {
     scope = 2;
-    displayName = "Smoke";
+    displayName = CSTRING(ModuleEffectSmoke_DisplayName);
     icon = "a3\modules_f_curator\data\iconsmoke_ca.paa";
     category = "MEH_Effects";
 
@@ -169,8 +169,8 @@ class MEH_ModuleEffectSmoke: MEH_ModuleBase {
         description[] = {
             CSTRING(ModuleEffectSmoke_ModuleDescription_Description),
             "",
-            CSTRING(ModuleDescription_TriggerActivated_Optional),
-            CSTRING(ModuleDescription_TriggerActivated_Local),
+            CSTRING(ModuleDescription_Trigger_Accepted),
+            CSTRING(ModuleDescription_Execution_GlobalJIP),
             CSTRING(ModuleDescription_Repeatable_False)
         };
         position = 1;
