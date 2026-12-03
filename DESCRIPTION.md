@@ -1,6 +1,6 @@
 ![Modules Enhanced preview](https://i.imgur.com/NrstAKw.gif)
 
-# Current Version - v2.0.0
+# Current Version - v2.0.1
 
 Join the [Modules Enhanced Discord](https://discord.gg/dn4eGEf4m8).
 

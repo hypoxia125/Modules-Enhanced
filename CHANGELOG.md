@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1]
+
+### Changed
+
+- Added a check for targetted event for vehicle repair to skip if a vehicle has
+  no hitpoints (this happens with a vehicle that can be alive, but has no physical model).
+
 ## [2.0.0]
 
 ### Added
