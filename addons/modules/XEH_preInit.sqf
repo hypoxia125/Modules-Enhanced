@@ -46,9 +46,12 @@
 // RepairVehicle
 //------------------------------------------------------------------------------------------------
 [QGVAR(repairVehicle), {
-    params ["_vehicle", ["_repairPercent", 1]];
+    params [["_vehicle", objNull], ["_repairPercent", 1]];
 
-    getAllHitPointsDamage _vehicle params ["_names", "_selections", "_damageVal"];
+    private _hitPoints = getAllHitPointsDamage _vehicle;
+    if (_hitPoints isEqualTo []) exitWith {};
+    
+    _hitPoints params ["_names", "_selections", "_damageVal"];
 
     if (_damageVal findIf {_x > 0} == -1) exitWith {};
     

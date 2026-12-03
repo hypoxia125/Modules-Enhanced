@@ -28,7 +28,9 @@ private _stopWithObject = !isNull _lifetimeObject;
 
         {
             private _unit = _x;
-            getAllHitPointsDamage _unit params ["_hitpoints", "_selections", "_values"];
+            private _hitPoints = getAllHitPointsDamage _unit;
+            if (_hitPoints isEqualTo []) then { continue };
+            _hitPoints params ["_hitpoints", "_selections", "_values"];
 
             for "_i" from 0 to (count _hitpoints - 1) do {
                 if (_values#_i < 1) then {
