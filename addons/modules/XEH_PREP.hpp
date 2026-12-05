@@ -45,6 +45,8 @@ PREP_PRIVATE(moduleVehicleMineJammer);
 PREP_PRIVATE(moduleVehicleRearm);
 PREP_PRIVATE(moduleVehicleRefuel);
 PREP_PRIVATE(moduleVehicleRepair);
+PREP_PRIVATE(moduleVehicleSpawner);
+PREP_PRIVATE(vehicleSpawner_taskPatrol);
 PREP_PRIVATE(moduleVehicleServiceStation);
 PREP_PRIVATE(moduleWorldTimeScale);
 

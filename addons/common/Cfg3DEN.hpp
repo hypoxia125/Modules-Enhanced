@@ -329,7 +329,7 @@ class Cfg3DEN {
             class Controls: Controls {
                 class Title: Title {};
                 class Value: Value {
-                    sliderRange[] = {60, 60*60};
+                    sliderRange[] = {10, 60*60};
                     sliderPosition = 15*60;
                     sliderStep = 60;
                 };
