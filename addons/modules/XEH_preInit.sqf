@@ -230,7 +230,7 @@
     private _forceVector = _unit vectorModelToWorld [0,THROW_FORWARD_FORCE,THROW_UPWARD_FORCE];
     _unit addForce [_forceVector, [0,0,0], false];
 
-    _player switchCamera "EXTERNAL";
+    _unit switchCamera "EXTERNAL";
 }] call CBA_fnc_addEventHandler;
 
 [QGVAR(startRagdoll), {
