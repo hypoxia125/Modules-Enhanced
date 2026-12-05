@@ -1,5 +1,24 @@
 # Changelog
 
+## [2.1.0]
+
+### Added
+
+- Added **Vehicle Spawner** with weighted vehicle and optional custom crew
+  class lists, crew side, alive-vehicle limit, spawn interval, respawn tickets,
+  enemy deactivation radius, and a custom expression for each spawn.
+- Added patrol, connected Spawner Waypoint, and no-waypoint vehicle behaviors.
+  Vehicles with a route face the first waypoint when spawned.
+
+### Changed
+
+- Allowed Spawner Waypoints to connect to Vehicle Spawner as well as Infantry
+  Spawner.
+
+### Fixed
+
+- Corrected the camera target when Anti-Troll throws a unit.
+
 ## [2.0.1]
 
 ### Changed
