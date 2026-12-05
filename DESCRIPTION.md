@@ -1,19 +1,16 @@
 ![Modules Enhanced preview](https://i.imgur.com/NrstAKw.gif)
 
-# Current Version - v2.0.1
+# Current Version - v2.1.0
 
 Join the [Modules Enhanced Discord](https://discord.gg/dn4eGEf4m8).
 
 [Module documentation](https://github.com/hypoxia125/Modules-Enhanced/wiki)
 
-## What's New in v2.0
+## What's New in v2.1
 
-- Module descriptions now explain trigger support and whether they run on the server, on clients, or for players joining later. Editor labels and many in-game messages use stringtables.
-- Infantry Spawner waypoints form linked chains with weighted branches instead of using waypoint indices.
-- Inventory Sync shares updates through one server-side handler every 0.25 seconds, including when a crate is emptied. Script-created containers can join a shared inventory with a public function.
-- 21 public scripting functions are available for artillery, lightning, map locations, vehicle service, and other mission systems. See the [Public Functions reference](https://github.com/hypoxia125/Modules-Enhanced/wiki/Public-Functions).
-
-**Mission compatibility:** Reconnect existing Infantry Spawner waypoint setups as chains and set their branch weights. Inventory Sync now saves on the server only; its Save Location and Refresh Rate attributes were removed.
+- **Vehicle Spawner** creates AI-crewed vehicles with configurable vehicle and crew classes, crew side, alive-vehicle limit, spawn interval, respawn tickets, and enemy deactivation radius. Use a vehicle's default crew or select custom crew classes, and run a custom expression on each spawn.
+- Vehicles can patrol the module area, follow linked Spawner Waypoints with weighted branches, or remain without waypoints. Vehicles with a route face their first waypoint when spawned.
+- Spawner Waypoints now accept connections from both Infantry Spawner and Vehicle Spawner modules.
 
 # Description
 
@@ -21,7 +18,7 @@ Modules Enhanced is an editor extension that seeks to provide useful new modules
 
 ## Features
 
-- Many new modules ranging from ambient artillery and paradropping vehicles to trapping inventories and creating mine jammers.
+- Many new modules ranging from ambient artillery and infantry/vehicle spawners to trapping inventories and creating mine jammers.
 - Uses CBA's event system and per-frame handlers, plus scheduled scripts for timed effects.
 
 For the full list, visit the [wiki](https://github.com/hypoxia125/Modules-Enhanced/wiki).
@@ -79,6 +76,7 @@ Visit the [GitHub Issues page](https://github.com/hypoxia125/Modules-Enhanced/is
 - [Vehicle Refuel](https://github.com/hypoxia125/Modules-Enhanced/wiki/Vehicle-Refuel)
 - [Vehicle Repair](https://github.com/hypoxia125/Modules-Enhanced/wiki/Vehicle-Repair)
 - [Vehicle Service Station](https://github.com/hypoxia125/Modules-Enhanced/wiki/Vehicle-Service-Station)
+- **Vehicle Spawner**
 - [World Time Scale](https://github.com/hypoxia125/Modules-Enhanced/wiki/World-Time-Scale)
 
 For module setup and examples, visit the [wiki](https://github.com/hypoxia125/Modules-Enhanced/wiki).
