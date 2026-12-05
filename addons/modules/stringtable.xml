@@ -2617,7 +2617,7 @@
             <English>Spawner Waypoint</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleSpawnerWP_ModuleDescription_Description">
-            <English>Defines a waypoint node for Infantry Spawner routes. Link nodes in order; branch weights choose the next destination.</English>
+            <English>Defines a waypoint node for Infantry and Vehicle Spawner routes. Link nodes in order; branch weights choose the next destination.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleSpawnerWP_WaypointType_DisplayName">
             <English>Waypoint Type</English>
@@ -2891,6 +2891,72 @@
         </Key>
         <Key ID="STR_MEH_Modules_ModuleVehicleServiceStation_Tickrate_Tooltip">
             <English>Time (s) between each tick.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_Crew_DisplayName">
+            <English>Crew</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_Crew_Tooltip">
+            <English>Array of unit classes for crew seats when Use Default Crew is disabled. Repeat a class to increase its selection weight.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_DeactivationRadius_DisplayName">
+            <English>Deactivation Radius</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_DeactivationRadius_Tooltip">
+            <English>Pause spawning while an opposing unit is within this distance (m) of the module.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_DisplayName">
+            <English>Vehicle Spawner</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_Expression_DisplayName">
+            <English>Expression</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_Expression_Tooltip">
+            <English>Code run on each spawned vehicle. Passed arguments: [0: Vehicle, 1: Crew group, 2: Waypoints].</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_ModuleDescription_Description">
+            <English>Spawns crewed vehicles up to the configured limit. Tickets, nearby enemies and vehicle logic control spawning.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_RespawnTickets_DisplayName">
+            <English>Respawn Tickets</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_RespawnTickets_Tooltip">
+            <English>Total number of vehicles this module can spawn, including the initial vehicles.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_Side_DisplayName">
+            <English>Side</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_Side_Tooltip">
+            <English>Side of the spawned vehicle crews.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_UseDefaultCrew_DisplayName">
+            <English>Use Default Crew</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_UseDefaultCrew_Tooltip">
+            <English>Use each vehicle's configured crew instead of picking units from Crew.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_VehicleLimit_DisplayName">
+            <English>Vehicle Limit</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_VehicleLimit_Tooltip">
+            <English>Maximum number of spawned vehicles alive at a time.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_VehicleLogic_DisplayName">
+            <English>Vehicle Logic</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_VehicleLogic_Tooltip">
+            <English>Choose patrol, synchronized spawner waypoints, or no waypoints for the crew.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_VehicleRespawnTime_DisplayName">
+            <English>Vehicle Respawn Time</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_VehicleRespawnTime_Tooltip">
+            <English>Minimum time in seconds between vehicle spawns.</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_Vehicles_DisplayName">
+            <English>Vehicles</English>
+        </Key>
+        <Key ID="STR_MEH_Modules_ModuleVehicleSpawner_Vehicles_Tooltip">
+            <English>Array of vehicle classes to choose from. Repeat a class to increase its selection weight.</English>
         </Key>
         <Key ID="STR_MEH_Modules_ModuleWorldTimeScale_DayTimeScale_DisplayName">
             <English>Day Duration (Real Hours)</English>
