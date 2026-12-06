@@ -11,6 +11,8 @@ Description:
 
 #include "script_component.hpp"
 
+#define JAMMER_TICKRATE 0.25
+
 // Parameters
 //------------------------------------------------------------------------------------------------
 params [
@@ -31,56 +33,10 @@ if (_mode in ["dragged3DEN", "unregisteredFromWorld3DEN"]) exitWith {};
 
 // Variables
 //------------------------------------------------------------------------------------------------
-private _distance = _module getVariable [QUOTE(Distance), 10];
+private _distance = (_module getVariable [QUOTE(Radius), 10]) max 0;
 private _explode = _module getVariable [QUOTE(Explode), false];
 
 private _vehicles = synchronizedObjects _module select {!(_x isKindOf "EmptyDetector" || _x isKindOf "Module_F")};
-if (_distance < 0) then {_distance = 0};
-
-// Functions
-//------------------------------------------------------------------------------------------------
-private _createJammers = {
-    params [
-        ["_vehicles", [], [[], objNull]],
-        ["_distance", 10, [-1]],
-        ["_explode", false, [true]]
-    ];
-
-    if (_vehicles isEqualType objNull) then {_vehicles = [_vehicles]};
-    if (_distance < 0) then {_distance = 0};
-
-    _vehicles apply {
-        private _vehicle = _x;
-        // Frame handler for mines
-        [{
-            params ["_args", "_handle"];
-            _args params ["_vehicle", "_distance", "_explode"];
-
-            if (!alive _vehicle) exitWith {_handle call CBA_fnc_removePerFrameHandler};
-            if (allMines isEqualTo []) exitWith {};
-            
-            private _nearMines = allMines select {_x distance _vehicle <= _distance};
-
-            // Deactivate near mines
-            _nearMines apply {
-                if (_explode) then {
-                    _x setDamage 1;
-                    continue;
-                };
-                if (simulationEnabled _x) then {
-                    [QGVAR(enableMine), [_x, false]] call CBA_fnc_serverEvent;
-                };
-            };
-
-            // Reactivate distant mines
-            allMines - _nearMines apply {
-                if (!simulationEnabled _x) then {
-                    [QGVAR(enableMine), [_x, true]] call CBA_fnc_serverEvent;
-                };
-            };
-        }, 0, [_vehicle, _distance, _explode]] call CBA_fnc_addPerFrameHandler;
-    };
-};
 
 // Code Start
 //------------------------------------------------------------------------------------------------
@@ -88,8 +44,77 @@ switch _mode do {
     case "init": {
         if (is3DEN) exitWith {};
 
-        if (_vehicles isEqualTo []) then {[typeOf _module] call EFUNC(Error,requiresSync)};
-        [_vehicles, _distance, _explode] call _createJammers;
+        if (_vehicles isEqualTo []) exitWith {[typeOf _module] call EFUNC(Error,requiresSync)};
+
+        private _jammers = missionNamespace getVariable [QGVAR(VehicleMineJammer_Jammers), []];
+        {
+            _jammers pushBackUnique [_x, _distance * _distance, _explode];
+        } forEach _vehicles;
+        missionNamespace setVariable [QGVAR(VehicleMineJammer_Jammers), _jammers];
+
+        if (!isNil {missionNamespace getVariable QGVAR(VehicleMineJammer_Handle)}) exitWith {};
+
+        private _handle = [{
+            params ["_args", "_handle"];
+
+            private _jammers = (missionNamespace getVariable [QGVAR(VehicleMineJammer_Jammers), []]) select {alive (_x#0)};
+            missionNamespace setVariable [QGVAR(VehicleMineJammer_Jammers), _jammers];
+            private _managedMines = missionNamespace getVariable [QGVAR(VehicleMineJammer_ManagedMines), []];
+
+            if (_jammers isEqualTo []) exitWith {
+                {if (!isNull _x) then {_x enableSimulationGlobal true}} forEach _managedMines;
+                missionNamespace setVariable [QGVAR(VehicleMineJammer_ManagedMines), nil];
+                missionNamespace setVariable [QGVAR(VehicleMineJammer_Handle), nil];
+                _handle call CBA_fnc_removePerFrameHandler;
+            };
+
+            private _protectedMines = [];
+            {
+                private _mine = _x;
+                private _shouldDisable = false;
+                private _shouldExplode = false;
+                {
+                    _x params ["_vehicle", "_radiusSquared", "_explode"];
+                    if (_mine distanceSqr _vehicle <= _radiusSquared) then {
+                        if (_explode) then {_shouldExplode = true} else {_shouldDisable = true};
+                    };
+                    if (_shouldExplode) exitWith {};
+                } forEach _jammers;
+
+                // Explosion takes priority when both types of jammer cover a mine.
+                if (_shouldExplode) then {
+                    if (_mine in _managedMines) then {
+                        _mine enableSimulationGlobal true;
+                        _managedMines = _managedMines - [_mine];
+                    };
+                    _mine setDamage 1;
+                    continue;
+                };
+
+                if (_shouldDisable) then {
+                    if (_mine in _managedMines) then {
+                        if (simulationEnabled _mine) then {_mine enableSimulationGlobal false};
+                        _protectedMines pushBack _mine;
+                    } else {
+                        // Leave mines disabled by other systems alone.
+                        if (simulationEnabled _mine) then {
+                            _mine enableSimulationGlobal false;
+                            _managedMines pushBack _mine;
+                            _protectedMines pushBack _mine;
+                        };
+                    };
+                };
+            } forEach allMines;
+
+            // Only restore mines this system disabled and no active jammer covers.
+            {
+                if (!(_x in _protectedMines) && {!isNull _x}) then {
+                    _x enableSimulationGlobal true;
+                };
+            } forEach _managedMines;
+            missionNamespace setVariable [QGVAR(VehicleMineJammer_ManagedMines), _managedMines select {_x in _protectedMines}];
+        }, JAMMER_TICKRATE] call CBA_fnc_addPerFrameHandler;
+        missionNamespace setVariable [QGVAR(VehicleMineJammer_Handle), _handle];
     };
 
     case "connectionChanged3DEN": {
