@@ -22,6 +22,7 @@ _input params [
     ["_isCuratorPlaced", false, [true]]
 ];
 if (!isServer || {is3DEN} || {_mode != "init"} || {!_isActivated}) exitWith {};
+if (_module getVariable [QGVAR(InfantrySpawner_Deactivated), false]) exitWith {};
 
 private _position = getPosATL _module;
 private _area = _module getVariable "ObjectArea";
@@ -53,12 +54,14 @@ private _deactivationRadius = _module getVariable "DeactivationRadius";
         if (!alive _module) exitWith {
             LOG_1("ModuleInfantrySpawner:: Module %1 is no longer alive... stopping backend.",_module);
         };
-        private _enemySides = [_side, civilian];
-        if (allUnits findIf {!(side group _x in _enemySides) && {_x distance _position <= _deactivationRadius}} != -1) exitWith {
-            LOG("ModuleInfantrySpawner:: Enemies too close to spawner... disabling...");
-        };
+        if (_module getVariable [QGVAR(InfantrySpawner_Deactivated), false]) exitWith {};
         if (_respawnTickets <= 0) exitWith {
             LOG_1("ModuleInfantrySpawner:: Module %1 no longer has respawn tickets... Destroying system.",_module);
+        };
+        private _enemySides = [_side, civilian];
+        if (allUnits findIf {alive _x && {!(side group _x in _enemySides)} && {_x distance _position <= _deactivationRadius}} != -1) exitWith {
+            _module setVariable [QGVAR(InfantrySpawner_Deactivated), true];
+            LOG_1("ModuleInfantrySpawner:: Opposing unit entered deactivation radius... stopping module %1.",_module);
         };
         if (_unitRespawnTimeLeft > 0) then {
             _unitRespawnTimeLeft = _unitRespawnTimeLeft - TICKRATE;
@@ -72,6 +75,9 @@ private _deactivationRadius = _module getVariable "DeactivationRadius";
         } else {
             _numSlots min _unitsPerSquad max 0
         };
+        _numToSpawn = _numToSpawn min _respawnTickets;
+        if (_numToSpawn <= 0) then {continue};
+
         private _unitsToSpawn = [];
         for "_i" from 1 to _numToSpawn do {
             _unitsToSpawn pushBack (selectRandom _unitList);
@@ -79,11 +85,19 @@ private _deactivationRadius = _module getVariable "DeactivationRadius";
 
         private _group = createGroup [_side, true];
         {deleteWaypoint _x} forEach waypoints _group;
+        private _spawned = 0;
         {
             private _unit = _group createUnit [_x, _position, [], _minimumRadius, "NONE"];
+            if (isNull _unit) then {continue};
             [_unit] joinSilent _group;
             _activeUnits pushBackUnique _unit;
+            _spawned = _spawned + 1;
         } forEach _unitsToSpawn;
+        if (_spawned == 0) then {
+            if (!isNull _group) then {deleteGroup _group};
+            continue;
+        };
+        _respawnTickets = _respawnTickets - _spawned;
         _group setVariable [QGVAR(InfantrySpawner_Module), _module];
 
         private _waypoints = [];

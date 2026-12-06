@@ -20,6 +20,7 @@ _input params [
     ["_isCuratorPlaced", false, [true]]
 ];
 if (!isServer || {is3DEN} || {_mode != "init"} || {!_isActivated}) exitWith {};
+if (_module getVariable [QGVAR(VehicleSpawner_Deactivated), false]) exitWith {};
 
 private _position = getPosATL _module;
 private _area = _module getVariable "ObjectArea";
@@ -57,12 +58,15 @@ if (
     while {true} do {
         sleep TICKRATE;
         if (isGamePaused) then {continue};
-        if (!alive _module || {_respawnTickets <= 0}) exitWith {};
+        if (!alive _module || {_respawnTickets <= 0} || {_module getVariable [QGVAR(VehicleSpawner_Deactivated), false]}) exitWith {};
 
-        // Nearby opposing units suspend spawning; existing vehicles are left alone.
+        // An opposing unit permanently disables spawning; existing vehicles are left alone.
         if (allUnits findIf {
             alive _x && {!(side group _x in [_side, civilian])} && {_x distance _position <= _deactivationRadius}
-        } != -1) then {continue};
+        } != -1) exitWith {
+            _module setVariable [QGVAR(VehicleSpawner_Deactivated), true];
+            LOG_1("ModuleVehicleSpawner:: Opposing unit entered deactivation radius... stopping module %1.",_module);
+        };
 
         if (_respawnTimeLeft > 0) then {
             _respawnTimeLeft = _respawnTimeLeft - TICKRATE;
