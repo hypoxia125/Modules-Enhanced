@@ -23,18 +23,25 @@ _rearmCountMax = _rearmCountMax max 1;
 
 if (_runImmediately) then {
     {
-        [_x] call FUNC(vehicleRearm_rearm);
-        _x setVariable [QGVAR(VehicleRearm_RearmCount), 1];
+        private _vehicle = _x;
+        if (!alive _vehicle) then {continue};
+        private _count = _vehicle getVariable [QGVAR(VehicleRearm_RearmCount), 0];
+        if (_count >= _rearmCountMax) then {continue};
+
+        [_vehicle] call FUNC(vehicleRearm_rearm);
+        _vehicle setVariable [QGVAR(VehicleRearm_RearmCount), _count + 1];
     } forEach _vehicles;
 };
+
+if (_vehicles findIf {alive _x && {(_x getVariable [QGVAR(VehicleRearm_RearmCount), 0]) < _rearmCountMax}} == -1) exitWith {scriptNull};
 
 private _stopWithObject = !isNull _lifetimeObject;
 [_vehicles, _timeDelay, _rearmCountMax, _lifetimeObject, _stopWithObject] spawn {
     params ["_vehicles", "_timeDelay", "_rearmCountMax", "_lifetimeObject", "_stopWithObject"];
 
-    while {(!_stopWithObject || {alive _lifetimeObject}) && {_vehicles findIf {alive _x} != -1}} do {
+    while {(!_stopWithObject || {alive _lifetimeObject}) && {_vehicles findIf {alive _x && {(_x getVariable [QGVAR(VehicleRearm_RearmCount), 0]) < _rearmCountMax}} != -1}} do {
         sleep (_timeDelay max 0.1);
-        if ((_stopWithObject && {!alive _lifetimeObject}) || {_vehicles findIf {alive _x} == -1}) exitWith {};
+        if ((_stopWithObject && {!alive _lifetimeObject}) || {_vehicles findIf {alive _x && {(_x getVariable [QGVAR(VehicleRearm_RearmCount), 0]) < _rearmCountMax}} == -1}) exitWith {};
         if (isGamePaused) then { continue };
 
         {
