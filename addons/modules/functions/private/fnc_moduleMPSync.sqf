@@ -63,6 +63,13 @@ if (isNil QFUNC(mpsync_blankScreen)) then {
 
                 _layer cutText [_text, "BLACK OUT", INSTANT_FADE_DURATION, true, true];
             };
+
+            case 2: {
+                private _layer = uiNamespace getVariable QGVAR(mpsync_blankScreen);
+                if (isNil "_layer") exitWith {};
+
+                _layer cutText [_text, "BLACK FADED", 0, true, true];
+            };
         };
     };
 };
@@ -70,12 +77,12 @@ if (isNil QFUNC(mpsync_blankScreen)) then {
 if (isNil QFUNC(mpsync_clientConditionals)) then {
     FUNC(mpsync_clientConditionals) = compileFinal {
         params [["_mode", ""], "_args"];
-        _args params ["_respawnOnStart", "_templates", "_timeout"];
+        _args params ["_respawnOnStart", "_templates", "_timeout", "_variableToPass"];
 
         switch _mode do {
             case "register": {
                 _args spawn {
-                    params ["_respawnOnStart", "_templates", "_timeout"];
+                    params ["_respawnOnStart", "_templates", "_timeout", "_variableToPass"];
                     private _deadline = time + _timeout;
                     waitUntil {sleep 0.1; !isNull player || {time >= _deadline}};
                     if (isNull player) exitWith {};
@@ -120,7 +127,9 @@ if (isNil QFUNC(mpsync_clientConditionals)) then {
                 _args spawn {
                     private _deadline = time + (_this#2);
                     waitUntil {sleep 0.1; alive player || {time >= _deadline}};
-                    if (!alive player) exitWith {};
+                    if (!alive player ||
+                        {missionNamespace getVariable [_this#3, false]} ||
+                        {missionNamespace getVariable [QGVAR(mpsync_clientReleased), false]}) exitWith {};
 
                     INFO("All previous steps completed, disabling player");
 
@@ -129,10 +138,11 @@ if (isNil QFUNC(mpsync_clientConditionals)) then {
                     // Mute client
                     [true] call FUNC(mpsync_muteClient);
 
-                    player setVariable [QGVAR(mpsync_playerSpawned), true, true];
                     // Disable shooting
                     [player, "disable"] call FUNC(mpsync_playerLMB);
                     player enableSimulation false;
+                    // Report readiness only after the waiting screen and player lock are active.
+                    player setVariable [QGVAR(mpsync_playerSpawned), true, true];
 
                 };
             };
@@ -195,16 +205,33 @@ if (isNil QFUNC(mpsync_initClient)) then {
         _respawnCfg params ["_respawnOnStart", "_templates"];
 
         // Start client conditionals
-        ["register", [_respawnOnStart, _templates, _timeout]] call FUNC(mpsync_clientConditionals);
+        ["register", [_respawnOnStart, _templates, _timeout, _variableToPass]] call FUNC(mpsync_clientConditionals);
 
         // Wait for server response
-        [_timeout, _variableToPass] spawn {
-            params ["_timeout", "_variableToPass"];
-            private _deadline = time + _timeout;
+        [_variableToPass] spawn {
+            params ["_variableToPass"];
+            private _lastSeconds = -1;
             waitUntil {
                 sleep 0.1;
-                (missionNamespace getVariable [_variableToPass, false]) || {time >= _deadline}
+                private _complete = missionNamespace getVariable [_variableToPass, false];
+                private _deadline = missionNamespace getVariable [QGVAR(mpsync_TimeoutDeadline), -1];
+
+                if (!_complete && {_deadline >= 0} && {player getVariable [QGVAR(mpsync_playerSpawned), false]}) then {
+                    private _remaining = ceil ((_deadline - serverTime) max 0);
+                    if (_remaining != _lastSeconds) then {
+                        _lastSeconds = _remaining;
+                        private _minutes = floor (_remaining / 60);
+                        private _seconds = _remaining mod 60;
+                        private _clock = format ["%1:%2", _minutes, (["0", ""] select (_seconds >= 10)) + str _seconds];
+                        private _text = format ["%1%2%3", LLSTRING(ModuleMPSync_WaitingForPlayers), endl, format [LLSTRING(ModuleMPSync_Timeout_Remaining), _clock]];
+                        [2, _text] call FUNC(mpsync_blankScreen);
+                    };
+                };
+
+                _complete || {_deadline >= 0 && {serverTime >= _deadline}}
             };
+            missionNamespace setVariable [QGVAR(mpsync_clientReleased), true];
+            if !(player getVariable [QGVAR(mpsync_playerSpawned), false]) exitWith {};
             // Wake up player
             [0, LLSTRING(ModuleMPSync_MissionStarting)] call FUNC(mpsync_blankScreen);
             [false] call FUNC(mpsync_muteClient);
@@ -222,16 +249,16 @@ if (isNil QFUNC(mpsync_initServer)) then {
 
         LOG("ModuleMPSync:: Initializing server...");
 
-        [_minPlayers, _timeout, _variableToPass] spawn {
-            params ["_minPlayers", "_timeout", "_variableToPass"];
-            private _deadline = time + _timeout;
+        private _deadline = serverTime + (_timeout max 0);
+        missionNamespace setVariable [QGVAR(mpsync_TimeoutDeadline), _deadline, true];
+        [_minPlayers, _variableToPass, _deadline] spawn {
+            params ["_minPlayers", "_variableToPass", "_deadline"];
             waitUntil {
                 sleep 0.1;
                 private _players = (allUnits + allDead) select {isPlayer _x};
                 (_players isNotEqualTo [] &&
-                    {_players findIf {_x getVariable [QGVAR(mpsync_layerSpawned), false]} != -1} &&
                     {{_x getVariable [QGVAR(mpsync_playerSpawned), false]} count _players >= _minPlayers}) ||
-                    {time >= _deadline}
+                    {serverTime >= _deadline}
             };
             missionNamespace setVariable [_variableToPass, true, true];
         };
