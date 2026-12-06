@@ -25,18 +25,25 @@ _repairCountMax = _repairCountMax max 1;
 
 if (_runImmediately) then {
     {
-        [_x, _repairPercent] call FUNC(vehicleRepair_repair);
-        _x setVariable [QGVAR(VehicleRepair_RepairCount), 1];
+        private _vehicle = _x;
+        if (!alive _vehicle) then {continue};
+        private _count = _vehicle getVariable [QGVAR(VehicleRepair_RepairCount), 0];
+        if (_count >= _repairCountMax) then {continue};
+
+        [_vehicle, _repairPercent] call FUNC(vehicleRepair_repair);
+        _vehicle setVariable [QGVAR(VehicleRepair_RepairCount), _count + 1];
     } forEach _vehicles;
 };
+
+if (_vehicles findIf {alive _x && {(_x getVariable [QGVAR(VehicleRepair_RepairCount), 0]) < _repairCountMax}} == -1) exitWith {scriptNull};
 
 private _stopWithObject = !isNull _lifetimeObject;
 [_vehicles, _timeDelay, _repairCountMax, _repairPercent, _lifetimeObject, _stopWithObject] spawn {
     params ["_vehicles", "_timeDelay", "_repairCountMax", "_repairPercent", "_lifetimeObject", "_stopWithObject"];
 
-    while {(!_stopWithObject || {alive _lifetimeObject}) && {_vehicles findIf {alive _x} != -1}} do {
+    while {(!_stopWithObject || {alive _lifetimeObject}) && {_vehicles findIf {alive _x && {(_x getVariable [QGVAR(VehicleRepair_RepairCount), 0]) < _repairCountMax}} != -1}} do {
         sleep (_timeDelay max 0.1);
-        if ((_stopWithObject && {!alive _lifetimeObject}) || {_vehicles findIf {alive _x} == -1}) exitWith {};
+        if ((_stopWithObject && {!alive _lifetimeObject}) || {_vehicles findIf {alive _x && {(_x getVariable [QGVAR(VehicleRepair_RepairCount), 0]) < _repairCountMax}} == -1}) exitWith {};
         if (isGamePaused) then { continue };
 
         LOG_1("ModuleVehicleRepair:: Repairing vehicles: %1",_vehicles);
