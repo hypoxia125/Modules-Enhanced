@@ -1,5 +1,30 @@
 # Changelog
 
+## [2.2.1]
+
+### Added
+
+- Added a server-synchronized timeout countdown to the Multiplayer Sync waiting screen.
+
+### Changed
+
+- Stopped vehicle repair, refuel, and rearm workers when no living vehicles have
+  service tickets remaining. Immediate service now respects existing ticket counts.
+- Consolidated Vehicle Mine Jammer checks into one shared handler instead of
+  scanning all mines every frame for each synchronized vehicle.
+
+### Fixed
+
+- Fixed Multiplayer Sync waiting for an unset readiness flag and prevented late
+  clients from being locked after the start gate releases.
+- Fixed Infantry Spawner exceeding its respawn ticket count and creating empty
+  groups when no slots are available. Both spawners now permanently stop when
+  an opposing unit enters their deactivation radius.
+- Fixed Vehicle Mine Jammer ignoring its Radius setting and overlapping jammers
+  re-enabling each other's mines.
+- Fixed **No** in the Create Minefield editor warning still creating the large
+  preview; subsequent previews no longer reuse the previous response.
+
 ## [2.1.0]
 
 ### Added
