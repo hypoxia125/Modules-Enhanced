@@ -2347,6 +2347,9 @@
         <Key ID="STR_MEH_Modules_ModuleMPSync_Timeout_DisplayName">
             <English>Timeout</English>
         </Key>
+        <Key ID="STR_MEH_Modules_ModuleMPSync_Timeout_Remaining">
+            <English>Time remaining: %1</English>
+        </Key>
         <Key ID="STR_MEH_Modules_ModuleMPSync_Timeout_Tooltip">
             <English>Max time (s) to wait before starting mission.</English>
         </Key>
