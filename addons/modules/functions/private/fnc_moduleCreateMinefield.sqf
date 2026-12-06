@@ -85,7 +85,7 @@ private _3DENCreateMarkers = {
                 format [LLSTRING(ModuleCreateMinefield_MarkerWarning), _totalMarkers],
                 LLSTRING(ModuleCreateMinefield_WarningTitle),
                 [LLSTRING(ModuleCreateMinefield_Yes), { missionNamespace setVariable [QGVAR(ModuleCreateMinefield_MakeMarkers), true] }],
-                [LLSTRING(ModuleCreateMinefield_No), { missionNamespace setVariable [QGVAR(ModuleCreateMinefield_MakeMarkers), true] }],
+                [LLSTRING(ModuleCreateMinefield_No), { missionNamespace setVariable [QGVAR(ModuleCreateMinefield_MakeMarkers), false] }],
                 "a3\ui_f\data\igui\cfg\actions\obsolete\ui_action_fire_in_flame_ca.paa",
                 findDisplay 313
             ] call BIS_fnc_3DENShowMessage;
@@ -94,7 +94,9 @@ private _3DENCreateMarkers = {
         };
 
         waitUntil {!isNil {missionNamespace getVariable QGVAR(ModuleCreateMinefield_MakeMarkers)}};
-        if !(missionNamespace getVariable [QGVAR(ModuleCreateMinefield_MakeMarkers), true]) exitWith {};
+        private _makeMarkers = missionNamespace getVariable [QGVAR(ModuleCreateMinefield_MakeMarkers), false];
+        missionNamespace setVariable [QGVAR(ModuleCreateMinefield_MakeMarkers), nil];
+        if (!_makeMarkers || {isNull _module}) exitWith {};
 
         // switch back to unscheduled
         isNil {
@@ -112,8 +114,6 @@ private _3DENCreateMarkers = {
             };
 
             _module setVariable [QGVAR(moduleCreateMinefield_3DEN_Markers), _createdMarkers];
-
-            missionNamespace setVariable [QGVAR(ModuleCreateMinefield_MakeMarkers), nil];
         };
     };
 };

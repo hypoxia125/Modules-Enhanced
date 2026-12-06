@@ -1,16 +1,18 @@
 ![Modules Enhanced preview](https://i.imgur.com/NrstAKw.gif)
 
-# Current Version - v2.1.0
+# Current Version - v2.2.1
 
 Join the [Modules Enhanced Discord](https://discord.gg/dn4eGEf4m8).
 
 [Module documentation](https://github.com/hypoxia125/Modules-Enhanced/wiki)
 
-## What's New in v2.1
+## What's New in v2.2.1
 
-- **Vehicle Spawner** creates AI-crewed vehicles with configurable vehicle and crew classes, crew side, alive-vehicle limit, spawn interval, respawn tickets, and enemy deactivation radius. Use a vehicle's default crew or select custom crew classes, and run a custom expression on each spawn.
-- Vehicles can patrol the module area, follow linked Spawner Waypoints with weighted branches, or remain without waypoints. Vehicles with a route face their first waypoint when spawned.
-- Spawner Waypoints now accept connections from both Infantry Spawner and Vehicle Spawner modules.
+- **Multiplayer Sync** releases when enough players are ready and shows a server-synchronized timeout countdown while waiting.
+- **Infantry Spawner** now respects its unit tickets and avoids empty groups. Both infantry and vehicle spawners permanently stop spawning when an opposing unit enters their deactivation radius.
+- **Vehicle Mine Jammer** uses its configured radius and coordinates overlapping jammers without repeatedly scanning all mines for each vehicle every frame.
+- **Vehicle Repair, Refuel, and Rearm** stop polling after their tickets run out and preserve ticket counts when triggered again.
+- **Create Minefield** honors **No** when warning about a large editor preview.
 
 # Description
 
